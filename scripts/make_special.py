@@ -33,7 +33,7 @@ def sp(species, key, ru, en, aliases_ru=(), aliases_en=()):
 RECORDS = [
     rec("mix", "mix", "other", "Метис", "Mixed breed",
         aliases_ru=["беспородная", "беспородный", "без породы", "микс", "полукровка", "б/п", "дворняга", "дворняжка", "помесь", "домашняя", "домашняя кошка",
-                    "домашняя короткошёрстная", "домашняя длинношёрстная", "полуперс"],
+                    "домашняя короткошёрстная", "домашняя длинношёрстная"],
         aliases_en=["mongrel", "mutt", "crossbreed", "mixed", "mix", "cross", "domestic shorthair", "domestic longhair", "house cat", "moggy"]),
     rec("unknown", "unknown", "other", "Порода не указана", "Unknown",
         aliases_ru=["не указана", "не указано", "неизвестно", "неизвестна", "нет данных"], aliases_en=["not specified", "n/a"]),
