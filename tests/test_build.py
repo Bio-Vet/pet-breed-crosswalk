@@ -165,6 +165,9 @@ class Built(unittest.TestCase):
         self.assertEqual(len(own), 21)  # перевод БиоВет, а не название из реестра: помечен в источнике
         self.assertTrue(all("translated by BioVet" in self.by[i]["sources"]["name_ru"] for i in own))
 
+    def test_rkf_typos_fixed(self):
+        self.assertEqual([self.by[i]["name_ru"] for i in ("dog-hygen-hound", "dog-little-lion-dog")], ["Хигенская гончая", "Малая львиная собака"])
+
     def test_alias_never_repeats_the_name(self):
         rep = [i for i, b in self.by.items() if b["name_ru"] and B.canon(b["name_ru"]) in {B.canon(a) for a in b["aliases_ru"]}]
         self.assertEqual(rep, [])

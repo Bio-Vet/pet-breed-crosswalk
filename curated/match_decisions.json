@@ -3557,5 +3557,19 @@
   "name_ru": "Стандартный ксолоитцкуинтли",
   "source": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f",
   "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-hygen-hound",
+  "name_ru": "Хигенская гончая",
+  "source": "https://info.rkf.online/article/c4bc468d-561c-51a8-ad59-cf74543da351",
+  "reason": "В заголовке страницы РКФ опечатка «гочая»."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-little-lion-dog",
+  "name_ru": "Малая львиная собака",
+  "source": "https://info.rkf.online/article/a669d948-1ec3-58c1-9442-7c56387be6f3",
+  "reason": "В заголовке страницы РКФ опечатка «львинная»."
  }
 ]

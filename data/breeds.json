@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "pet-breed-crosswalk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "CC-BY-4.0",
   "generated": "2026-12-11",
   "sources": [
@@ -14646,7 +14646,7 @@
    "id": "dog-hygen-hound",
    "kind": "breed",
    "species": "dog",
-   "name_ru": "Хигенская гочая",
+   "name_ru": "Хигенская гончая",
    "name_en": "Hygen Hound",
    "name_orig": "Hygenhund",
    "parent": null,
@@ -16623,7 +16623,7 @@
    "id": "dog-little-lion-dog",
    "kind": "breed",
    "species": "dog",
-   "name_ru": "Малая львинная собака",
+   "name_ru": "Малая львиная собака",
    "name_en": "Little Lion Dog",
    "name_orig": "Petit Chien Lion",
    "parent": null,

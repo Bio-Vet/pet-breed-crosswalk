@@ -27,7 +27,7 @@ from normalize import canon  # noqa: E402
 
 BUILD, CUR, DATA = ROOT / "build", ROOT / "curated", ROOT / "data"
 HEALTH = ROOT.parent / "breed-health-reference" / "data" / "breed-health.json"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 WD = "https://www.wikidata.org/wiki/"
 SMALL = {"of", "de", "du", "da", "do", "del", "della", "dell", "di", "and", "et", "the", "a", "von", "van", "des", "la", "le"}
 ELISION = {"l", "d", "dell"}
