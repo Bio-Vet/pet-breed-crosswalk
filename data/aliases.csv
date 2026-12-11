@@ -95,7 +95,9 @@ Wild bird,en,bird,bird-wild-bird
 Абиссинская кошка,ru,cat,cat-abyssinian
 абиссинец,ru,cat,cat-abyssinian
 Abyssinian,en,cat,cat-abyssinian
+Американский бобтейл длинношёрстный,ru,cat,cat-american-bobtail-longhair
 American Bobtail Longhair,en,cat,cat-american-bobtail-longhair
+Американский бобтейл короткошёрстный,ru,cat,cat-american-bobtail-shorthair
 American Bobtail Shorthair,en,cat,cat-american-bobtail-shorthair
 Американский кёрл,ru,cat,cat-american-curl
 American Curl,en,cat,cat-american-curl
@@ -107,20 +109,24 @@ American Shorthair,en,cat,cat-american-shorthair
 American Wirehair,en,cat,cat-american-wirehair
 Анатолийская кошка,ru,cat,cat-anatoli
 Anatoli,en,cat,cat-anatoli
+Гигант Афродиты длинношёрстный,ru,cat,cat-aphrodites-giant-longhair
 Aphrodite's Giant Longhair,en,cat,cat-aphrodites-giant-longhair
 Aphrodite's Giant,en,cat,cat-aphrodites-giant-longhair
+Гигант Афродиты короткошёрстный,ru,cat,cat-aphrodites-giant-shorthair
 Aphrodite's Giant Shorthair,en,cat,cat-aphrodites-giant-shorthair
 Аравийский мау,ru,cat,cat-arabian-mau
 арабский мау,ru,cat,cat-arabian-mau
 Arabian Mau,en,cat,cat-arabian-mau
 Азиатская кошка,ru,cat,cat-asian
 Asian,en,cat,cat-asian
+Азиатская длинношёрстная кошка,ru,cat,cat-asian-longhair
 Азиатская длинношёрстная,ru,cat,cat-asian-longhair
 Asian Longhair,en,cat,cat-asian-longhair
 Tiffanie,en,cat,cat-asian-longhair
 Австралийская дымчатая кошка,ru,cat,cat-australian-mist
 австралийский мист,ru,cat,cat-australian-mist
 Australian Mist,en,cat,cat-australian-mist
+Ацтек,ru,cat,cat-aztek
 Aztek,en,cat,cat-aztek
 Балинезийская кошка,ru,cat,cat-balinese
 Сиамская длинношёрстная,ru,cat,cat-balinese
@@ -131,6 +137,7 @@ Siamese Longhair,en,cat,cat-balinese
 Бенгальская кошка,ru,cat,cat-bengal
 бенгал,ru,cat,cat-bengal
 Bengal,en,cat,cat-bengal
+Бенгальская длинношёрстная кошка,ru,cat,cat-bengal-longhair
 Бенгальская длинношёрстная,ru,cat,cat-bengal-longhair
 Bengal Longhair,en,cat,cat-bengal-longhair
 Cashmere,en,cat,cat-bengal-longhair
@@ -145,9 +152,12 @@ British Longhair,en,cat,cat-british-longhair
 Британская короткошёрстная кошка,ru,cat,cat-british-shorthair
 British Shorthair,en,cat,cat-british-shorthair
 British Blue,en,cat,cat-british-shorthair
+Американская бурма,ru,cat,cat-burmese-american
 Burmese American,en,cat,cat-burmese-american
+Европейская бурма,ru,cat,cat-burmese-european
 Burmese European,en,cat,cat-burmese-european
 British Burmese,en,cat,cat-burmese-european
+Бурма длинношёрстная,ru,cat,cat-burmese-longhair
 Burmese Longhair,en,cat,cat-burmese-longhair
 Tiffany,en,cat,cat-burmese-longhair
 Бурмилла,ru,cat,cat-burmilla
@@ -165,7 +175,9 @@ Chartreux,en,cat,cat-chartreux
 Хауси,ru,cat,cat-chausie
 чаузи,ru,cat,cat-chausie
 Chausie,en,cat,cat-chausie
+Шиншилла длинношёрстная,ru,cat,cat-chinchilla-longhair
 Chinchilla Longhair,en,cat,cat-chinchilla-longhair
+Колорпойнт короткошёрстный,ru,cat,cat-colourpoint-shorthair
 Colourpoint Shorthair,en,cat,cat-colourpoint-shorthair
 Colorpoint Shorthair,en,cat,cat-colourpoint-shorthair
 Корниш-рекс,ru,cat,cat-cornish-rex
@@ -178,6 +190,7 @@ Californian Rex,en,cat,cat-cornish-rex-longhair
 кимрик,ru,cat,cat-cymric
 Cymric,en,cat,cat-cymric
 Manx Longhair,en,cat,cat-cymric
+Немецкая длинношёрстная кошка,ru,cat,cat-deutsch-langhaar
 Deutsch Langhaar,en,cat,cat-deutsch-langhaar
 Девон-рекс,ru,cat,cat-devon-rex
 Devon Rex,en,cat,cat-devon-rex
@@ -235,6 +248,7 @@ Havana Brown,en,cat,cat-havana
 Шотландская вислоухая длинношёрстная,ru,cat,cat-highland-fold
 Highland Fold,en,cat,cat-highland-fold
 Scottish Fold Longhair,en,cat,cat-highland-fold
+Хайленд-страйт,ru,cat,cat-highland-straight
 Highland Straight,en,cat,cat-highland-straight
 Scottish Straight LH,en,cat,cat-highland-straight
 Гималайская кошка,ru,cat,cat-himalayan
@@ -254,6 +268,7 @@ Karelian Bobtail Longhair,en,cat,cat-karelian-bobtail-longhair
 Кхао-мани,ru,cat,cat-khao-manee
 Khao Manee,en,cat,cat-khao-manee
 Diamond Eye,en,cat,cat-khao-manee
+Конджа,ru,cat,cat-konja
 Konja,en,cat,cat-konja
 Корат,ru,cat,cat-korat
 Korat,en,cat,cat-korat
@@ -273,6 +288,7 @@ werewolf cat,en,cat,cat-lykoi
 мейнская енотовая кошка,ru,cat,cat-maine-coon
 мэйн-кун,ru,cat,cat-maine-coon
 Maine Coon,en,cat,cat-maine-coon
+Мейн-кун полидакт,ru,cat,cat-maine-coon-polydactyl
 Maine Coon Polydactyl,en,cat,cat-maine-coon-polydactyl
 Мэнкс,ru,cat,cat-manx
 мэнская кошка,ru,cat,cat-manx
@@ -301,6 +317,7 @@ Norwegian Forest Cat,en,cat,cat-norwegian-forest
 Wegie,en,cat,cat-norwegian-forest
 Оцикет,ru,cat,cat-ocicat
 Ocicat,en,cat,cat-ocicat
+Ориентальная длинношёрстная кошка,ru,cat,cat-oriental-longhair
 Ориентальная длинношёрстная,ru,cat,cat-oriental-longhair
 Oriental Longhair,en,cat,cat-oriental-longhair
 Mandarin,en,cat,cat-oriental-longhair
@@ -308,6 +325,7 @@ Mandarin,en,cat,cat-oriental-longhair
 Ориентальная короткошёрстная,ru,cat,cat-oriental-shorthair
 ориентал,ru,cat,cat-oriental-shorthair
 Oriental Shorthair,en,cat,cat-oriental-shorthair
+Оригинальная длинношёрстная кошка,ru,cat,cat-original-longhair
 Original Longhair,en,cat,cat-original-longhair
 Traditional Longhair,en,cat,cat-original-longhair
 Персидская кошка,ru,cat,cat-persian
@@ -367,6 +385,7 @@ Sokoke,en,cat,cat-sokoke
 Сомали,ru,cat,cat-somali
 сомалийская кошка,ru,cat,cat-somali
 Somali,en,cat,cat-somali
+Супхалак,ru,cat,cat-suphalak
 Suphalak,en,cat,cat-suphalak
 Тайская кошка,ru,cat,cat-thai
 Thai,en,cat,cat-thai
@@ -376,6 +395,7 @@ Wichien Maat,en,cat,cat-thai
 Тонкинская кошка,ru,cat,cat-tonkinese
 тонкинез,ru,cat,cat-tonkinese
 Tonkinese,en,cat,cat-tonkinese
+Тонкинская длинношёрстная кошка,ru,cat,cat-tonkinese-longhair
 Тонкинская длинношёрстная,ru,cat,cat-tonkinese-longhair
 Tonkinese Longhair,en,cat,cat-tonkinese-longhair
 Tibetan,en,cat,cat-tonkinese-longhair
@@ -384,6 +404,7 @@ Tibetan,en,cat,cat-tonkinese-longhair
 Toy Bob,en,cat,cat-toy-bob
 Тойгер,ru,cat,cat-toyger
 Toyger,en,cat,cat-toyger
+Трансильванская кошка,ru,cat,cat-transylvanian
 Transylvanian,en,cat,cat-transylvanian
 Ангорская кошка,ru,cat,cat-turkish-angora
 турецкая ангора,ru,cat,cat-turkish-angora
@@ -936,8 +957,11 @@ Schapendoes,en,dog,dog-dutch-schapendoes
 Голландский хердер,ru,dog,dog-dutch-shepherd-dog
 Хердер,ru,dog,dog-dutch-shepherd-dog
 Dutch Shepherd Dog,en,dog,dog-dutch-shepherd-dog
+Длинношёрстная голландская овчарка,ru,dog,dog-dutch-shepherd-dog-long-haired
 Dutch Shepherd Dog (Long-haired),en,dog,dog-dutch-shepherd-dog-long-haired
+Жесткошёрстная голландская овчарка,ru,dog,dog-dutch-shepherd-dog-rough-haired
 Dutch Shepherd Dog (Rough-haired),en,dog,dog-dutch-shepherd-dog-rough-haired
+Короткошёрстная голландская овчарка,ru,dog,dog-dutch-shepherd-dog-short-haired
 Dutch Shepherd Dog (Short-haired),en,dog,dog-dutch-shepherd-dog-short-haired
 Голландский смаусхонд,ru,dog,dog-dutch-smoushond
 Dutch Smoushond,en,dog,dog-dutch-smoushond
@@ -977,7 +1001,9 @@ Estonian Hound,en,dog,dog-estonian-hound
 Эштрельская горная собака,ru,dog,dog-estrela-mountain-dog
 Эштрельская овчарка,ru,dog,dog-estrela-mountain-dog
 Estrela Mountain Dog,en,dog,dog-estrela-mountain-dog
+Длинношёрстная эштрельская горная собака,ru,dog,dog-estrela-mountain-dog-long-haired
 Estrela Mountain Dog (Long-haired),en,dog,dog-estrela-mountain-dog-long-haired
+Короткошёрстная эштрельская горная собака,ru,dog,dog-estrela-mountain-dog-short-haired
 Estrela Mountain Dog (Short-haired),en,dog,dog-estrela-mountain-dog-short-haired
 Евразиер,ru,dog,dog-eurasian
 Ойразиер,ru,dog,dog-eurasian
@@ -1031,7 +1057,9 @@ French White and Orange Hound,en,dog,dog-french-white-and-orange-hound
 Chien Français Blanc et Orange,en,dog,dog-french-white-and-orange-hound
 Гасконский сентонжуа,ru,dog,dog-gascon-saintongeois
 Gascon Saintongeois,en,dog,dog-gascon-saintongeois
+Большой гасконский сентонжуа,ru,dog,dog-gascon-saintongeois-great
 Gascon Saintongeois (Great),en,dog,dog-gascon-saintongeois-great
+Малый гасконский сентонжуа,ru,dog,dog-gascon-saintongeois-small
 Gascon Saintongeois (Small),en,dog,dog-gascon-saintongeois-small
 Картули нагази,ru,dog,dog-georgian-mountain-dog
 Грузинский волкодав,ru,dog,dog-georgian-mountain-dog
@@ -1054,6 +1082,7 @@ German Pinscher,en,dog,dog-german-pinscher
 German Shepherd Dog,en,dog,dog-german-shepherd-dog
 Alsatian,en,dog,dog-german-shepherd-dog
 GSD,en,dog,dog-german-shepherd-dog
+Короткошёрстная немецкая овчарка,ru,dog,dog-german-shepherd-dog-double-coat
 German Shepherd Dog (Double coat),en,dog,dog-german-shepherd-dog-double-coat
 Длинношёрстная немецкая овчарка,ru,dog,dog-german-shepherd-dog-long-and-harsh-outer-coat
 German Shepherd Dog (Long and harsh outer coat),en,dog,dog-german-shepherd-dog-long-and-harsh-outer-coat
@@ -1308,7 +1337,9 @@ Hygen Hound,en,dog,dog-hygen-hound
 ивисская борзая,ru,dog,dog-ibizan-podenco
 Ibizan Podenco,en,dog,dog-ibizan-podenco
 Ibizan Hound,en,dog,dog-ibizan-podenco
+Жесткошёрстный поденко ибиценко,ru,dog,dog-ibizan-podenco-rough-haired
 Ibizan Podenco (rough-haired),en,dog,dog-ibizan-podenco-rough-haired
+Гладкошёрстный поденко ибиценко,ru,dog,dog-ibizan-podenco-smooth-haired
 Ibizan Podenco (smooth-haired),en,dog,dog-ibizan-podenco-smooth-haired
 Исландская овчарка,ru,dog,dog-icelandic-sheepdog
 Исландская собака,ru,dog,dog-icelandic-sheepdog
@@ -1487,7 +1518,9 @@ Perro de Presa Mallorquin,en,dog,dog-majorca-mastiff
 Ка де Бестиар,ru,dog,dog-majorca-shepherd-dog
 Майорская пастушья собака,ru,dog,dog-majorca-shepherd-dog
 Majorca Shepherd Dog,en,dog,dog-majorca-shepherd-dog
+Длинношёрстная майоркская овчарка,ru,dog,dog-majorca-shepherd-dog-long-haired
 Majorca Shepherd Dog (Long-Haired),en,dog,dog-majorca-shepherd-dog-long-haired
+Короткошёрстная майоркская овчарка,ru,dog,dog-majorca-shepherd-dog-short-haired
 Majorca Shepherd Dog (Short-Haired),en,dog,dog-majorca-shepherd-dog-short-haired
 Мальтезе,ru,dog,dog-maltese
 Мальтийская болонка,ru,dog,dog-maltese
@@ -1610,8 +1643,11 @@ Perro Majorero,en,dog,dog-perro-majorero
 перуанская орхидея инков,ru,dog,dog-peruvian-hairless-dog
 Peruvian Hairless Dog,en,dog,dog-peruvian-hairless-dog
 Peruvian Inca Orchid,en,dog,dog-peruvian-hairless-dog
+Большая перуанская голая собака,ru,dog,dog-peruvian-hairless-dog-large
 Peruvian Hairless Dog (Large),en,dog,dog-peruvian-hairless-dog-large
+Средняя перуанская голая собака,ru,dog,dog-peruvian-hairless-dog-medium-sized
 Peruvian Hairless Dog (Medium-sized),en,dog,dog-peruvian-hairless-dog-medium-sized
+Малая перуанская голая собака,ru,dog,dog-peruvian-hairless-dog-miniature
 Peruvian Hairless Dog (Miniature),en,dog,dog-peruvian-hairless-dog-miniature
 Малый вандейский бассет гриффон,ru,dog,dog-petit-basset-griffon-vendeen
 Petit Basset Griffon Vendeen,en,dog,dog-petit-basset-griffon-vendeen
@@ -1685,12 +1721,17 @@ Portuguese Sheepdog,en,dog,dog-portuguese-sheepdog
 Portuguese Warren Hound-Portuguese Podengo,en,dog,dog-portuguese-warren-hound-portuguese-podengo
 Portuguese Podengo,en,dog,dog-portuguese-warren-hound-portuguese-podengo
 Portuguese Warren Hound,en,dog,dog-portuguese-warren-hound-portuguese-podengo
+Большой португальский поденгу,ru,dog,dog-portuguese-warren-hound-portuguese-podengo-large
 Portuguese Warren Hound-Portuguese Podengo (large),en,dog,dog-portuguese-warren-hound-portuguese-podengo-large
+Средний португальский поденгу,ru,dog,dog-portuguese-warren-hound-portuguese-podengo-medium-sized
 Portuguese Warren Hound-Portuguese Podengo (medium-sized),en,dog,dog-portuguese-warren-hound-portuguese-podengo-medium-sized
+Малый португальский поденгу,ru,dog,dog-portuguese-warren-hound-portuguese-podengo-small
 Portuguese Warren Hound-Portuguese Podengo (small),en,dog,dog-portuguese-warren-hound-portuguese-podengo-small
 Португальская водяная собака,ru,dog,dog-portuguese-water-dog
 Portuguese Water Dog,en,dog,dog-portuguese-water-dog
+Португальская водяная собака с длинной волнистой шерстью,ru,dog,dog-portuguese-water-dog-long-and-wavy
 Portuguese Water Dog (Long and Wavy),en,dog,dog-portuguese-water-dog-long-and-wavy
+Португальская водяная собака с короткой курчавой шерстью,ru,dog,dog-portuguese-water-dog-shorter-and-curly
 Portuguese Water Dog (Shorter and Curly),en,dog,dog-portuguese-water-dog-shorter-and-curly
 Посавская гончая,ru,dog,dog-posavatz-hound
 Posavatz Hound,en,dog,dog-posavatz-hound
@@ -1766,9 +1807,11 @@ Russian Spaniel,en,dog,dog-russian-spaniel
 Русский той,ru,dog,dog-russian-toy
 Русский тойтерьер,ru,dog,dog-russian-toy
 Russian Toy,en,dog,dog-russian-toy
+Длинношёрстный русский той,ru,dog,dog-russian-toy-longhaired
 Длинношёрстный тойтерьер,ru,dog,dog-russian-toy-longhaired
 Московский длинношёрстный тойтерьер,ru,dog,dog-russian-toy-longhaired
 Russian Toy (Longhaired),en,dog,dog-russian-toy-longhaired
+Гладкошёрстный русский той,ru,dog,dog-russian-toy-smooth-haired
 Гладкошёрстный тойтерьер,ru,dog,dog-russian-toy-smooth-haired
 Русский гладкошёрстный тойтерьер,ru,dog,dog-russian-toy-smooth-haired
 Russian Toy (Smooth-haired),en,dog,dog-russian-toy-smooth-haired
@@ -1795,7 +1838,9 @@ São Miguel Cattle Dog,en,dog,dog-saint-miguel-cattle-dog
 Персидская борзая,ru,dog,dog-saluki
 Saluki,en,dog,dog-saluki
 Persian Greyhound,en,dog,dog-saluki
+Салюки с очёсами,ru,dog,dog-saluki-fringed
 Saluki (Fringed),en,dog,dog-saluki-fringed
+Гладкошёрстная салюки,ru,dog,dog-saluki-smooth
 Saluki (Smooth),en,dog,dog-saluki-smooth
 Самоед,ru,dog,dog-samoyed
 Самоедская лайка,ru,dog,dog-samoyed
@@ -1870,9 +1915,13 @@ Small Blue Gascony,en,dog,dog-small-blue-gascony
 Малая швейцарская гончая,ru,dog,dog-small-swiss-hound
 Small Swiss Hound,en,dog,dog-small-swiss-hound
 Schweizerischer Niederlaufhund,en,dog,dog-small-swiss-hound
+Бернская малая гончая,ru,dog,dog-small-swiss-hound-small-bernese-hound
 Small bernese Hound,en,dog,dog-small-swiss-hound-small-bernese-hound
+Юрская малая гончая,ru,dog,dog-small-swiss-hound-small-jura-hound
 Small Jura Hound,en,dog,dog-small-swiss-hound-small-jura-hound
+Люцернская малая гончая,ru,dog,dog-small-swiss-hound-small-lucerne-hound
 Small Lucerne Hound,en,dog,dog-small-swiss-hound-small-lucerne-hound
+Швицкая малая гончая,ru,dog,dog-small-swiss-hound-small-schwyz-hound
 Small Schwyz Hound,en,dog,dog-small-swiss-hound-small-schwyz-hound
 Южноафриканский бурбуль,ru,dog,dog-south-african-boerboel
 бурбуль,ru,dog,dog-south-african-boerboel
@@ -1901,6 +1950,7 @@ Bernhardiner,en,dog,dog-st-bernard
 Saint Bernard,en,dog,dog-st-bernard
 Длинношёрстный сенбернар,ru,dog,dog-st-bernard-long-haired
 St. Bernard (Long-haired),en,dog,dog-st-bernard-long-haired
+Короткошёрстный сенбернар,ru,dog,dog-st-bernard-short-haired
 St. Bernard (Short-haired),en,dog,dog-st-bernard-short-haired
 Стабихун,ru,dog,dog-stabijhoun
 Stabijhoun,en,dog,dog-stabijhoun
@@ -1934,7 +1984,9 @@ Schweizer Laufhund,en,dog,dog-swiss-hound
 Bernese Hound,en,dog,dog-swiss-hound-bernese-hound
 Юрская гончая,ru,dog,dog-swiss-hound-jura-hound
 Jura Hound,en,dog,dog-swiss-hound-jura-hound
+Люцернская гончая,ru,dog,dog-swiss-hound-lucerne-hound
 Lucerne Hound,en,dog,dog-swiss-hound-lucerne-hound
+Швицкая гончая,ru,dog,dog-swiss-hound-schwyz-hound
 Schwyz Hound,en,dog,dog-swiss-hound-schwyz-hound
 Тайган,ru,dog,dog-taigan
 Киргизская борзая,ru,dog,dog-taigan
@@ -1986,7 +2038,9 @@ Ratonero Valenciano,en,dog,dog-valencian-terrier
 Веймаранер,ru,dog,dog-weimaraner
 Веймарская легавая,ru,dog,dog-weimaraner
 Weimaraner,en,dog,dog-weimaraner
+Длинношёрстный веймаранер,ru,dog,dog-weimaraner-long-haired
 Weimaraner (Long-haired),en,dog,dog-weimaraner-long-haired
+Короткошёрстный веймаранер,ru,dog,dog-weimaraner-short-haired
 Weimaraner (Short-haired),en,dog,dog-weimaraner-short-haired
 Вельш корги кардиган,ru,dog,dog-welsh-corgi-cardigan
 Welsh Corgi (Cardigan),en,dog,dog-welsh-corgi-cardigan
@@ -2040,8 +2094,11 @@ Slovakian Rough-haired Pointer,en,dog,dog-wirehaired-slovakian-pointer
 Xoloitzcuintle,en,dog,dog-xoloitzcuintle
 Mexican Hairless Dog,en,dog,dog-xoloitzcuintle
 Xolo,en,dog,dog-xoloitzcuintle
+Средний ксолоитцкуинтли,ru,dog,dog-xoloitzcuintle-intermediate
 Xoloitzcuintle (Intermediate),en,dog,dog-xoloitzcuintle-intermediate
+Миниатюрный ксолоитцкуинтли,ru,dog,dog-xoloitzcuintle-miniature
 Xoloitzcuintle (Miniature),en,dog,dog-xoloitzcuintle-miniature
+Стандартный ксолоитцкуинтли,ru,dog,dog-xoloitzcuintle-standard
 Xoloitzcuintle (Standard),en,dog,dog-xoloitzcuintle-standard
 Якутская лайка,ru,dog,dog-yakutian-laika
 Yakutian Laika,en,dog,dog-yakutian-laika

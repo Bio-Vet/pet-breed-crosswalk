@@ -399,7 +399,7 @@ def build(extra_decisions=()):
             base = n[:-9] if n.endswith(" Longhair") else None
             s = short.get(base) or short.get("%s Shorthair" % base)
             if s and s is not r:
-                ru = re.sub(r"\s+(короткошёрстная\s+)?кошка$", "", s["name_ru"])
+                ru = re.sub(r"\s+короткошёрстн(ая|ый)|\s+кошка$", "", s["name_ru"])
                 r["aliases_ru"].append(ru + (" длинношёрстная" if ru.endswith("ая") else " длинношёрстный"))
     if HEALTH.exists():
         ru_idx = {}
@@ -423,7 +423,7 @@ def build(extra_decisions=()):
                 by_id[i]["health_ref"] = hs.pop()
 
     for r in recs:
-        r["aliases_ru"] = sorted(set(r["aliases_ru"]))
+        r["aliases_ru"] = sorted(a for a in set(r["aliases_ru"]) if canon(a) != canon(r["name_ru"] or ""))
         r["aliases_en"] = sorted(set(r["aliases_en"]))
         r["sources"] = dict(sorted(r["sources"].items()))
     dup = sorted({r["id"] for r in recs if sum(1 for x in recs if x["id"] == r["id"]) > 1})

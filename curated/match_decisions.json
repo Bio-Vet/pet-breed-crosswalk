@@ -3074,5 +3074,488 @@
   "id": "dog-basque-shepherd-dog",
   "country": null,
   "reason": "Wikidata называет одну страну, английская Википедия — Испания и Франция"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-american-bobtail-longhair",
+  "name_ru": "Американский бобтейл длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-american-bobtail-shorthair",
+  "name_ru": "Американский бобтейл короткошёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-american-curl-longhair",
+  "name_ru": "Американский кёрл длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-aphrodites-giant-longhair",
+  "name_ru": "Гигант Афродиты длинношёрстный",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-aphrodites-giant-shorthair",
+  "name_ru": "Гигант Афродиты короткошёрстный",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-asian-longhair",
+  "name_ru": "Азиатская длинношёрстная кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-aztek",
+  "name_ru": "Ацтек",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-bengal-longhair",
+  "name_ru": "Бенгальская длинношёрстная кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-burmese-american",
+  "name_ru": "Американская бурма",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-burmese-european",
+  "name_ru": "Европейская бурма",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-burmese-longhair",
+  "name_ru": "Бурма длинношёрстная",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-burmilla-longhair",
+  "name_ru": "Бурмилла длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-chinchilla-longhair",
+  "name_ru": "Шиншилла длинношёрстная",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-colourpoint-shorthair",
+  "name_ru": "Колорпойнт короткошёрстный",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-cornish-rex-longhair",
+  "name_ru": "Корниш-рекс длинношёрстный",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-deutsch-langhaar",
+  "name_ru": "Немецкая длинношёрстная кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-highland-straight",
+  "name_ru": "Хайленд-страйт",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-japanese-bobtail-longhair",
+  "name_ru": "Японский бобтейл длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-karelian-bobtail-longhair",
+  "name_ru": "Карельский бобтейл длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-konja",
+  "name_ru": "Конджа",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-kurilian-bobtail-longhair",
+  "name_ru": "Курильский бобтейл длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-laperm-longhair",
+  "name_ru": "Лаперм длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-maine-coon-polydactyl",
+  "name_ru": "Мейн-кун полидакт",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-minuet-longhair",
+  "name_ru": "Менуэт длинношёрстный",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-munchkin-longhair",
+  "name_ru": "Манчкин длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-oriental-longhair",
+  "name_ru": "Ориентальная длинношёрстная кошка",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-original-longhair",
+  "name_ru": "Оригинальная длинношёрстная кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-pixiebob-longhair",
+  "name_ru": "Пиксибоб длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-selkirk-rex-longhair",
+  "name_ru": "Селкирк-рекс длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-suphalak",
+  "name_ru": "Супхалак",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-tonkinese-longhair",
+  "name_ru": "Тонкинская длинношёрстная кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-transylvanian",
+  "name_ru": "Трансильванская кошка",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-ural-rex-longhair",
+  "name_ru": "Уральский рекс длинношёрстный",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
+  "reason": "Так строка названа в списке пород русской Википедии."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dutch-shepherd-dog-long-haired",
+  "name_ru": "Длинношёрстная голландская овчарка",
+  "source": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dutch-shepherd-dog-rough-haired",
+  "name_ru": "Жесткошёрстная голландская овчарка",
+  "source": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dutch-shepherd-dog-short-haired",
+  "name_ru": "Короткошёрстная голландская овчарка",
+  "source": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-estrela-mountain-dog-long-haired",
+  "name_ru": "Длинношёрстная эштрельская горная собака",
+  "source": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-estrela-mountain-dog-short-haired",
+  "name_ru": "Короткошёрстная эштрельская горная собака",
+  "source": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-gascon-saintongeois-great",
+  "name_ru": "Большой гасконский сентонжуа",
+  "source": "https://info.rkf.online/article/c49c16b6-fc47-57a0-9ab2-2f6c28a9a093",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-gascon-saintongeois-small",
+  "name_ru": "Малый гасконский сентонжуа",
+  "source": "https://info.rkf.online/article/c49c16b6-fc47-57a0-9ab2-2f6c28a9a093",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-german-shepherd-dog-double-coat",
+  "name_ru": "Короткошёрстная немецкая овчарка",
+  "source": "https://info.rkf.online/article/abe3f859-72ae-5c60-a4d9-4602b1de08ad",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-ibizan-podenco-rough-haired",
+  "name_ru": "Жесткошёрстный поденко ибиценко",
+  "source": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-ibizan-podenco-smooth-haired",
+  "name_ru": "Гладкошёрстный поденко ибиценко",
+  "source": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-majorca-shepherd-dog-long-haired",
+  "name_ru": "Длинношёрстная майоркская овчарка",
+  "source": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-majorca-shepherd-dog-short-haired",
+  "name_ru": "Короткошёрстная майоркская овчарка",
+  "source": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-peruvian-hairless-dog-large",
+  "name_ru": "Большая перуанская голая собака",
+  "source": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-peruvian-hairless-dog-medium-sized",
+  "name_ru": "Средняя перуанская голая собака",
+  "source": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-peruvian-hairless-dog-miniature",
+  "name_ru": "Малая перуанская голая собака",
+  "source": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-portuguese-warren-hound-portuguese-podengo-large",
+  "name_ru": "Большой португальский поденгу",
+  "source": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-portuguese-warren-hound-portuguese-podengo-medium-sized",
+  "name_ru": "Средний португальский поденгу",
+  "source": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-portuguese-warren-hound-portuguese-podengo-small",
+  "name_ru": "Малый португальский поденгу",
+  "source": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-portuguese-water-dog-long-and-wavy",
+  "name_ru": "Португальская водяная собака с длинной волнистой шерстью",
+  "source": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-portuguese-water-dog-shorter-and-curly",
+  "name_ru": "Португальская водяная собака с короткой курчавой шерстью",
+  "source": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-russian-toy-longhaired",
+  "name_ru": "Длинношёрстный русский той",
+  "source": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-russian-toy-smooth-haired",
+  "name_ru": "Гладкошёрстный русский той",
+  "source": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-saluki-fringed",
+  "name_ru": "Салюки с очёсами",
+  "source": "https://info.rkf.online/article/b5b2078f-3594-55b6-b04f-a1e9fc6a42cb",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-saluki-smooth",
+  "name_ru": "Гладкошёрстная салюки",
+  "source": "https://info.rkf.online/article/b5b2078f-3594-55b6-b04f-a1e9fc6a42cb",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-small-swiss-hound-small-bernese-hound",
+  "name_ru": "Бернская малая гончая",
+  "source": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-small-swiss-hound-small-jura-hound",
+  "name_ru": "Юрская малая гончая",
+  "source": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-small-swiss-hound-small-lucerne-hound",
+  "name_ru": "Люцернская малая гончая",
+  "source": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-small-swiss-hound-small-schwyz-hound",
+  "name_ru": "Швицкая малая гончая",
+  "source": "translated by BioVet (no published Russian name found)",
+  "reason": "Опубликованного русского названия не нашли, перевод составителя."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-st-bernard-short-haired",
+  "name_ru": "Короткошёрстный сенбернар",
+  "source": "https://info.rkf.online/article/5cbe161f-1eb1-5bcb-bc4e-3bed7df44a8b",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-swiss-hound-lucerne-hound",
+  "name_ru": "Люцернская гончая",
+  "source": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-swiss-hound-schwyz-hound",
+  "name_ru": "Швицкая гончая",
+  "source": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-weimaraner-long-haired",
+  "name_ru": "Длинношёрстный веймаранер",
+  "source": "https://info.rkf.online/article/6a428a44-e78c-5656-aa44-b3d01facaaf2",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-weimaraner-short-haired",
+  "name_ru": "Короткошёрстный веймаранер",
+  "source": "https://info.rkf.online/article/6a428a44-e78c-5656-aa44-b3d01facaaf2",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-xoloitzcuintle-intermediate",
+  "name_ru": "Средний ксолоитцкуинтли",
+  "source": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-xoloitzcuintle-miniature",
+  "name_ru": "Миниатюрный ксолоитцкуинтли",
+  "source": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-xoloitzcuintle-standard",
+  "name_ru": "Стандартный ксолоитцкуинтли",
+  "source": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f",
+  "reason": "Разновидность названа в тексте стандарта РКФ; название составлено из его слов и имени породы."
  }
 ]

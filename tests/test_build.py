@@ -157,6 +157,19 @@ class Built(unittest.TestCase):
         again, _ = B.build()
         self.assertEqual(json.dumps(again, ensure_ascii=False, sort_keys=True), json.dumps(self.doc, ensure_ascii=False, sort_keys=True))
 
+    def test_every_breed_has_russian_name(self):
+        self.assertEqual([i for i, b in self.by.items() if not b["name_ru"]], [])
+        self.assertEqual(self.by["dog-swiss-hound-schwyz-hound"]["name_ru"], "Швицкая гончая")
+        own = [i for i, b in self.by.items() if b["species"] in ("dog", "cat") and b["kind"] in ("breed", "variety")
+               and not b["sources"]["name_ru"].startswith("http")]
+        self.assertEqual(len(own), 21)  # перевод БиоВет, а не название из реестра: помечен в источнике
+        self.assertTrue(all("translated by BioVet" in self.by[i]["sources"]["name_ru"] for i in own))
+
+    def test_alias_never_repeats_the_name(self):
+        rep = [i for i, b in self.by.items() if b["name_ru"] and B.canon(b["name_ru"]) in {B.canon(a) for a in b["aliases_ru"]}]
+        self.assertEqual(rep, [])
+        self.assertEqual([a for b in self.by.values() for a in b["aliases_ru"] if "короткошёрст" in a and "длинношёрст" in a], [])
+
     def test_name_ru_decision_overrides(self):
         doc, _ = B.build(extra_decisions=[{"type": "name-ru", "id": "dog-german-spitz", "name_ru": "Шпиц немецкий", "source": "https://example.org/x"}])
         b = {r["id"]: r for r in doc["breeds"]}["dog-german-spitz"]

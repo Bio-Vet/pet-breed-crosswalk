@@ -81,17 +81,17 @@ normalize("йорк", "dog"); // { id: "dog-yorkshire-terrier", kind: "breed", h
 ## Правила
 
 - **Номера не меняются и не удаляются.** Ошибочная запись получает `deprecated: true` и `replaced_by`.
-- **У каждого факта есть источник** в `sources`: у названий, номера и признания, страны, элемента Wikidata. Не нашли источник — поле пустое. Русского названия нет у 36 разновидностей собак и 33 пород кошек: берите `name_en` или название родительской породы. Разошлись источники — поле тоже пустое: у турецкого вана, например, нет страны.
+- **У каждого факта есть источник** в `sources`: у названий, номера и признания, страны, элемента Wikidata. Не нашли источник — поле пустое. Исключение — русское название: у 20 кошачьих записей и одной собачьей опубликованного нет, мы перевели сами и пометили источник словами `translated by BioVet`. Разошлись источники — поле тоже пустое: у турецкого вана, например, нет страны.
 - **`cat_registries`**: `true` — реестр признаёт породу, `false` — породы нет в его списке, `null` — неизвестно. FIFe и CFA сверены по их собственным спискам, WCF — по её таблице кодов. Сайт TICA закрыт для автоматических запросов, поэтому её признание известно только из таблицы WCF, а `false` у TICA не бывает.
 - **`members`** у групп — самые вероятные породы, а не полный перечень: терьеров десятки.
-- **Написания** (`aliases_ru`, `aliases_en`) взяты из трёх мест. У 693 из 920 указано в [`curated/aliases.json`](curated/aliases.json), где они встречаются: Wikidata, Википедия, поиск нашего сайта. 30 — вторые названия из самих реестров. Остальные 197 добавил составитель: обиходные слова у групп, видов и метисов и русские формы вроде «манчкин длинношёрстный». В `aliases_en` лежат все написания латиницей, включая немецкие и чешские.
+- **Написания** (`aliases_ru`, `aliases_en`) взяты из трёх мест. У 693 из 908 указано в [`curated/aliases.json`](curated/aliases.json), где они встречаются: Wikidata, Википедия, поиск нашего сайта. 30 — вторые названия из самих реестров. Остальные 185 добавил составитель: обиходные слова у групп, видов и метисов и русские формы вроде «бенгальская длинношёрстная». В `aliases_en` лежат все написания латиницей, включая немецкие и чешские.
 - **Длинношёрстные и короткошёрстные кошки** — отдельные записи там, где они отдельные у WCF. `-longhair` в номере — длинношёрстная, номер без уточнения — короткошёрстная. У American Bobtail и Aphrodite's Giant шерсть указана в обоих номерах, потому что у WCF так, без уточнения, названа и длинношёрстная.
 - **Медицинских данных здесь нет.** `health_ref` ведёт в [breed-health-reference](https://github.com/Bio-Vet/breed-health-reference), где предрасположенности проверены врачами.
 - Помета `curated by BioVet` в источниках стоит у служебных записей: групп, помесей и видов. Это удобные корзины, а не факты из реестров.
 
 ## Как собрано
 
-Источники на 11 декабря 2026 года: [номенклатура FCI](https://www.fci.be/en/Nomenclature/), [стандарты пород РКФ](https://info.rkf.online/), [таблица кодов WCF](https://wcf.de/pdf-en/WCF-EMS_EN.pdf), [список пород FIFe](https://fifeweb.org/cats/breeds/), [породы CFA](https://cfa.org/breeds/), [Wikidata](https://www.wikidata.org/), перенаправления и статьи русской и английской Википедии.
+Источники на 11 декабря 2026 года: [номенклатура FCI](https://www.fci.be/en/Nomenclature/), [стандарты пород РКФ](https://info.rkf.online/), [таблица кодов WCF](https://wcf.de/pdf-en/WCF-EMS_EN.pdf), [список пород FIFe](https://fifeweb.org/cats/breeds/), [породы CFA](https://cfa.org/breeds/), [Wikidata](https://www.wikidata.org/), перенаправления и статьи русской и английской Википедии. Сам набор в Wikidata — [Q142468422](https://www.wikidata.org/wiki/Q142468422).
 
 Собаки FCI и РКФ сведены по номеру FCI. Страну пород FCI берём только у FCI, пород РКФ — со страницы стандарта РКФ, если она там названа, остальных — из Wikidata. Карточки английской Википедии просмотрены для сверки: другая страна или несколько стран — поле пустое. Там, где совпадения по названию не хватало, решение принималось вручную и затем проверялось вторым, независимым проходом по первоисточникам; все решения с обоснованиями лежат в [`curated/match_decisions.json`](curated/match_decisions.json). 
 
@@ -133,7 +133,7 @@ npm run validate && npm test
 
 **One breed, one id.** 697 records: all 364 FCI breeds (20 provisional), 29 breeds recognised only by the Russian Kynological Federation (RKF), 39 breeds of other kennel clubs, 62 dog varieties, 106 cat breeds and 2 varieties from the WCF EMS table cross-checked with FIFe, 24 “breed not specified” groups, 9 designer crosses, 60 species-level records for other pets, plus `mix` and `unknown`.
 
-Each record carries the FCI number, group and section, RKF / WCF / FIFe / TICA / CFA recognition, country of origin, Wikidata QID, Russian and English names, and common spellings. Names, numbers, recognition, country and Wikidata links each have a source URL in `sources`. Nothing is guessed: no source means `null`. Of the 920 spellings, 693 have a source in `curated/aliases.json`, 30 come from the registries themselves and 197 were added by the curator. Where sources disagree the field is `null` too. In `cat_registries`, `false` means the breed is missing from that registry's own list and `null` means unknown; TICA blocks automated access, so its recognition comes from the WCF table and is never `false`. `members` of a group lists the likeliest breeds, not all of them. `aliases_en` holds every Latin-script spelling, including German or Czech ones.
+Each record carries the FCI number, group and section, RKF / WCF / FIFe / TICA / CFA recognition, country of origin, Wikidata QID, Russian and English names, and common spellings. Names, numbers, recognition, country and Wikidata links each have a source in `sources`, and no source means `null`. The one exception is the Russian name: 21 records had none published, so we translated them and marked the source `translated by BioVet`. Of the 908 spellings, 693 have a source in `curated/aliases.json`, 30 come from the registries themselves and 185 were added by the curator. Where sources disagree the field is `null` too. In `cat_registries`, `false` means the breed is missing from that registry's own list and `null` means unknown; TICA blocks automated access, so its recognition comes from the WCF table and is never `false`. `members` of a group lists the likeliest breeds, not all of them. `aliases_en` holds every Latin-script spelling, including German or Czech ones.
 
 Ids are permanent. A wrong record is marked `deprecated` with `replaced_by`, never renamed or removed.
 
@@ -143,4 +143,4 @@ Not complete for breeds outside FCI and RKF: several AKC coonhounds and curs, am
 
 No medical data here: `health_ref` links to the vet-reviewed [breed-health-reference](https://github.com/Bio-Vet/breed-health-reference).
 
-Data: CC BY 4.0. Code: MIT. Maintained by [BioVet](https://bio.vet), a veterinary clinic network in Moscow.
+Data: CC BY 4.0. Code: MIT. Maintained by [BioVet](https://bio.vet), a veterinary clinic network in Moscow. Wikidata item: [Q142468422](https://www.wikidata.org/wiki/Q142468422).

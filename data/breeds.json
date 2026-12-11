@@ -766,7 +766,7 @@
    "id": "cat-american-bobtail-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Американский бобтейл длинношёрстный",
    "name_en": "American Bobtail Longhair",
    "name_orig": null,
    "parent": null,
@@ -787,7 +787,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/american-bobtail/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -796,7 +797,7 @@
    "id": "cat-american-bobtail-shorthair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Американский бобтейл короткошёрстный",
    "name_en": "American Bobtail Shorthair",
    "name_orig": null,
    "parent": null,
@@ -819,6 +820,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/american-bobtail/",
     "country": "https://www.wikidata.org/wiki/Q7874",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
     "wikidata": "https://www.wikidata.org/wiki/Q7874"
    },
    "deprecated": false,
@@ -861,7 +863,7 @@
    "id": "cat-american-curl-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Американский кёрл длинношёрстный",
    "name_en": "American Curl Longhair",
    "name_orig": null,
    "parent": null,
@@ -878,13 +880,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Американский кёрл длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/american-curl/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -990,7 +991,7 @@
    "id": "cat-aphrodites-giant-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Гигант Афродиты длинношёрстный",
    "name_en": "Aphrodite's Giant Longhair",
    "name_orig": null,
    "parent": null,
@@ -1015,6 +1016,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "country": "https://www.wikidata.org/wiki/Q5200515",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q5200515"
    },
    "deprecated": false,
@@ -1024,7 +1026,7 @@
    "id": "cat-aphrodites-giant-shorthair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Гигант Афродиты короткошёрстный",
    "name_en": "Aphrodite's Giant Shorthair",
    "name_orig": null,
    "parent": null,
@@ -1045,7 +1047,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1120,7 +1123,7 @@
    "id": "cat-asian-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Азиатская длинношёрстная кошка",
    "name_en": "Asian Longhair",
    "name_orig": null,
    "parent": null,
@@ -1147,6 +1150,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "country": "https://www.wikidata.org/wiki/Q7986",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q7986"
    },
    "deprecated": false,
@@ -1191,7 +1195,7 @@
    "id": "cat-aztek",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Ацтек",
    "name_en": "Aztek",
    "name_orig": null,
    "parent": null,
@@ -1212,7 +1216,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1294,7 +1299,7 @@
    "id": "cat-bengal-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Бенгальская длинношёрстная кошка",
    "name_en": "Bengal Longhair",
    "name_orig": null,
    "parent": null,
@@ -1319,7 +1324,8 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/bengal/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1466,7 +1472,7 @@
    "id": "cat-burmese-american",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Американская бурма",
    "name_en": "Burmese American",
    "name_orig": null,
    "parent": null,
@@ -1489,6 +1495,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/burmese/",
     "country": "https://www.wikidata.org/wiki/Q2928526",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q2928526"
    },
    "deprecated": false,
@@ -1498,7 +1505,7 @@
    "id": "cat-burmese-european",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Европейская бурма",
    "name_en": "Burmese European",
    "name_orig": null,
    "parent": null,
@@ -1523,6 +1530,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/european-burmese/",
     "country": "https://www.wikidata.org/wiki/Q2928528",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q2928528"
    },
    "deprecated": false,
@@ -1532,7 +1540,7 @@
    "id": "cat-burmese-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Бурма длинношёрстная",
    "name_en": "Burmese Longhair",
    "name_orig": null,
    "parent": null,
@@ -1555,7 +1563,8 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1597,7 +1606,7 @@
    "id": "cat-burmilla-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Бурмилла длинношёрстный",
    "name_en": "Burmilla Longhair",
    "name_orig": null,
    "parent": null,
@@ -1614,13 +1623,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Бурмилла длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/burmilla/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1766,7 +1774,7 @@
    "id": "cat-chinchilla-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Шиншилла длинношёрстная",
    "name_en": "Chinchilla Longhair",
    "name_orig": null,
    "parent": null,
@@ -1787,7 +1795,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1796,7 +1805,7 @@
    "id": "cat-colourpoint-shorthair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Колорпойнт короткошёрстный",
    "name_en": "Colourpoint Shorthair",
    "name_orig": null,
    "parent": null,
@@ -1820,6 +1829,7 @@
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/colorpoint-shorthair/",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q4115865"
    },
    "deprecated": false,
@@ -1861,7 +1871,7 @@
    "id": "cat-cornish-rex-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Корниш-рекс длинношёрстный",
    "name_en": "Cornish Rex Longhair",
    "name_orig": null,
    "parent": null,
@@ -1878,15 +1888,14 @@
    "country": null,
    "wikidata": "Q2933986",
    "health_ref": null,
-   "aliases_ru": [
-    "Корниш-рекс длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [
     "Californian Rex"
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q2933986"
    },
    "deprecated": false,
@@ -1933,7 +1942,7 @@
    "id": "cat-deutsch-langhaar",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Немецкая длинношёрстная кошка",
    "name_en": "Deutsch Langhaar",
    "name_orig": null,
    "parent": null,
@@ -1955,6 +1964,7 @@
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q1203311"
    },
    "deprecated": false,
@@ -2423,7 +2433,7 @@
    "id": "cat-highland-straight",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Хайленд-страйт",
    "name_en": "Highland Straight",
    "name_orig": null,
    "parent": null,
@@ -2446,7 +2456,8 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/scottish-fold/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2524,7 +2535,7 @@
    "id": "cat-japanese-bobtail-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Японский бобтейл длинношёрстный",
    "name_en": "Japanese Bobtail Longhair",
    "name_orig": null,
    "parent": null,
@@ -2541,13 +2552,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Японский бобтейл длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/japanese-bobtail/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2621,7 +2631,7 @@
    "id": "cat-karelian-bobtail-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Карельский бобтейл длинношёрстный",
    "name_en": "Karelian Bobtail Longhair",
    "name_orig": null,
    "parent": null,
@@ -2638,13 +2648,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Карельский бобтейл длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2688,7 +2697,7 @@
    "id": "cat-konja",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Конджа",
    "name_en": "Konja",
    "name_orig": null,
    "parent": null,
@@ -2709,7 +2718,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2784,7 +2794,7 @@
    "id": "cat-kurilian-bobtail-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Курильский бобтейл длинношёрстный",
    "name_en": "Kurilian Bobtail Longhair",
    "name_orig": null,
    "parent": null,
@@ -2801,13 +2811,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Курильский бобтейл длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2851,7 +2860,7 @@
    "id": "cat-laperm-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Лаперм длинношёрстный",
    "name_en": "LaPerm Longhair",
    "name_orig": null,
    "parent": null,
@@ -2868,13 +2877,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": "la-perm",
-   "aliases_ru": [
-    "Лаперм длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/laperm/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -2954,7 +2962,7 @@
    "id": "cat-maine-coon-polydactyl",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Мейн-кун полидакт",
    "name_en": "Maine Coon Polydactyl",
    "name_orig": null,
    "parent": null,
@@ -2975,7 +2983,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -3090,7 +3099,7 @@
    "id": "cat-minuet-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Менуэт длинношёрстный",
    "name_en": "Minuet Longhair",
    "name_orig": null,
    "parent": null,
@@ -3107,13 +3116,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Менуэт длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -3155,7 +3163,7 @@
    "id": "cat-munchkin-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Манчкин длинношёрстный",
    "name_en": "Munchkin Longhair",
    "name_orig": null,
    "parent": null,
@@ -3172,13 +3180,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Манчкин длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -3324,7 +3331,7 @@
    "id": "cat-oriental-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Ориентальная длинношёрстная кошка",
    "name_en": "Oriental Longhair",
    "name_orig": null,
    "parent": null,
@@ -3350,6 +3357,7 @@
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/oriental/",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
     "wikidata": "https://www.wikidata.org/wiki/Q2099338"
    },
    "deprecated": false,
@@ -3394,7 +3402,7 @@
    "id": "cat-original-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Оригинальная длинношёрстная кошка",
    "name_en": "Original Longhair",
    "name_orig": null,
    "parent": null,
@@ -3418,6 +3426,7 @@
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q7832303"
    },
    "deprecated": false,
@@ -3529,7 +3538,7 @@
    "id": "cat-pixiebob-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Пиксибоб длинношёрстный",
    "name_en": "Pixiebob Longhair",
    "name_orig": null,
    "parent": null,
@@ -3546,13 +3555,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Пиксибоб длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -3835,7 +3843,7 @@
    "id": "cat-selkirk-rex-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Селкирк-рекс длинношёрстный",
    "name_en": "Selkirk Rex Longhair",
    "name_orig": null,
    "parent": null,
@@ -3852,13 +3860,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Селкирк-рекс длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/selkirk-rex/",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -4098,7 +4105,7 @@
    "id": "cat-suphalak",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Супхалак",
    "name_en": "Suphalak",
    "name_orig": null,
    "parent": null,
@@ -4121,6 +4128,7 @@
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "country": "https://www.wikidata.org/wiki/Q21002394",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)",
     "wikidata": "https://www.wikidata.org/wiki/Q21002394"
    },
    "deprecated": false,
@@ -4200,7 +4208,7 @@
    "id": "cat-tonkinese-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Тонкинская длинношёрстная кошка",
    "name_en": "Tonkinese Longhair",
    "name_orig": null,
    "parent": null,
@@ -4225,7 +4233,8 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -4301,7 +4310,7 @@
    "id": "cat-transylvanian",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Трансильванская кошка",
    "name_en": "Transylvanian",
    "name_orig": null,
    "parent": null,
@@ -4322,7 +4331,8 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -4459,7 +4469,7 @@
    "id": "cat-ural-rex-longhair",
    "kind": "breed",
    "species": "cat",
-   "name_ru": null,
+   "name_ru": "Уральский рекс длинношёрстный",
    "name_en": "Ural Rex Longhair",
    "name_orig": null,
    "parent": null,
@@ -4476,13 +4486,12 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [
-    "Уральский рекс длинношёрстный"
-   ],
+   "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
    },
    "deprecated": false,
    "replaced_by": null
@@ -10645,7 +10654,7 @@
    "id": "dog-dutch-shepherd-dog-long-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Длинношёрстная голландская овчарка",
    "name_en": "Dutch Shepherd Dog (Long-haired)",
    "name_orig": null,
    "parent": "dog-dutch-shepherd-dog",
@@ -10667,7 +10676,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
-    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html"
+    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
+    "name_ru": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7"
    },
    "deprecated": false,
    "replaced_by": null
@@ -10676,7 +10686,7 @@
    "id": "dog-dutch-shepherd-dog-rough-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Жесткошёрстная голландская овчарка",
    "name_en": "Dutch Shepherd Dog (Rough-haired)",
    "name_orig": null,
    "parent": "dog-dutch-shepherd-dog",
@@ -10698,7 +10708,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
-    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html"
+    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
+    "name_ru": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7"
    },
    "deprecated": false,
    "replaced_by": null
@@ -10707,7 +10718,7 @@
    "id": "dog-dutch-shepherd-dog-short-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстная голландская овчарка",
    "name_en": "Dutch Shepherd Dog (Short-haired)",
    "name_orig": null,
    "parent": "dog-dutch-shepherd-dog",
@@ -10729,7 +10740,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
-    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html"
+    "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
+    "name_ru": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7"
    },
    "deprecated": false,
    "replaced_by": null
@@ -11231,7 +11243,7 @@
    "id": "dog-estrela-mountain-dog-long-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Длинношёрстная эштрельская горная собака",
    "name_en": "Estrela Mountain Dog (Long-haired)",
    "name_orig": null,
    "parent": "dog-estrela-mountain-dog",
@@ -11253,7 +11265,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
     "fci": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
-    "name_en": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html"
+    "name_en": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
+    "name_ru": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2"
    },
    "deprecated": false,
    "replaced_by": null
@@ -11262,7 +11275,7 @@
    "id": "dog-estrela-mountain-dog-short-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстная эштрельская горная собака",
    "name_en": "Estrela Mountain Dog (Short-haired)",
    "name_orig": null,
    "parent": "dog-estrela-mountain-dog",
@@ -11284,7 +11297,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
     "fci": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
-    "name_en": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html"
+    "name_en": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
+    "name_ru": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2"
    },
    "deprecated": false,
    "replaced_by": null
@@ -12031,7 +12045,7 @@
    "id": "dog-gascon-saintongeois-great",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Большой гасконский сентонжуа",
    "name_en": "Gascon Saintongeois (Great)",
    "name_orig": null,
    "parent": "dog-gascon-saintongeois",
@@ -12053,7 +12067,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
     "fci": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
-    "name_en": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html"
+    "name_en": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
+    "name_ru": "https://info.rkf.online/article/c49c16b6-fc47-57a0-9ab2-2f6c28a9a093"
    },
    "deprecated": false,
    "replaced_by": null
@@ -12062,7 +12077,7 @@
    "id": "dog-gascon-saintongeois-small",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Малый гасконский сентонжуа",
    "name_en": "Gascon Saintongeois (Small)",
    "name_orig": null,
    "parent": "dog-gascon-saintongeois",
@@ -12084,7 +12099,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
     "fci": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
-    "name_en": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html"
+    "name_en": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html",
+    "name_ru": "https://info.rkf.online/article/c49c16b6-fc47-57a0-9ab2-2f6c28a9a093"
    },
    "deprecated": false,
    "replaced_by": null
@@ -12293,7 +12309,7 @@
    "id": "dog-german-shepherd-dog-double-coat",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстная немецкая овчарка",
    "name_en": "German Shepherd Dog (Double coat)",
    "name_orig": null,
    "parent": "dog-german-shepherd-dog",
@@ -12315,7 +12331,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
-    "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html"
+    "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
+    "name_ru": "https://info.rkf.online/article/abe3f859-72ae-5c60-a4d9-4602b1de08ad"
    },
    "deprecated": false,
    "replaced_by": null
@@ -14709,7 +14726,7 @@
    "id": "dog-ibizan-podenco-rough-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Жесткошёрстный поденко ибиценко",
    "name_en": "Ibizan Podenco (rough-haired)",
    "name_orig": null,
    "parent": "dog-ibizan-podenco",
@@ -14731,7 +14748,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
     "fci": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
-    "name_en": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html"
+    "name_en": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
+    "name_ru": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662"
    },
    "deprecated": false,
    "replaced_by": null
@@ -14740,7 +14758,7 @@
    "id": "dog-ibizan-podenco-smooth-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Гладкошёрстный поденко ибиценко",
    "name_en": "Ibizan Podenco (smooth-haired)",
    "name_orig": null,
    "parent": "dog-ibizan-podenco",
@@ -14762,7 +14780,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
     "fci": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
-    "name_en": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html"
+    "name_en": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
+    "name_ru": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662"
    },
    "deprecated": false,
    "replaced_by": null
@@ -16814,7 +16833,7 @@
    "id": "dog-majorca-shepherd-dog-long-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Длинношёрстная майоркская овчарка",
    "name_en": "Majorca Shepherd Dog (Long-Haired)",
    "name_orig": null,
    "parent": "dog-majorca-shepherd-dog",
@@ -16836,7 +16855,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
     "fci": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
-    "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html"
+    "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
+    "name_ru": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4"
    },
    "deprecated": false,
    "replaced_by": null
@@ -16845,7 +16865,7 @@
    "id": "dog-majorca-shepherd-dog-short-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстная майоркская овчарка",
    "name_en": "Majorca Shepherd Dog (Short-Haired)",
    "name_orig": null,
    "parent": "dog-majorca-shepherd-dog",
@@ -16867,7 +16887,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
     "fci": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
-    "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html"
+    "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
+    "name_ru": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4"
    },
    "deprecated": false,
    "replaced_by": null
@@ -18217,7 +18238,7 @@
    "id": "dog-peruvian-hairless-dog-large",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Большая перуанская голая собака",
    "name_en": "Peruvian Hairless Dog (Large)",
    "name_orig": null,
    "parent": "dog-peruvian-hairless-dog",
@@ -18239,7 +18260,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "fci": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
+    "name_ru": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967"
    },
    "deprecated": false,
    "replaced_by": null
@@ -18248,7 +18270,7 @@
    "id": "dog-peruvian-hairless-dog-medium-sized",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Средняя перуанская голая собака",
    "name_en": "Peruvian Hairless Dog (Medium-sized)",
    "name_orig": null,
    "parent": "dog-peruvian-hairless-dog",
@@ -18270,7 +18292,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "fci": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
+    "name_ru": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967"
    },
    "deprecated": false,
    "replaced_by": null
@@ -18279,7 +18302,7 @@
    "id": "dog-peruvian-hairless-dog-miniature",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Малая перуанская голая собака",
    "name_en": "Peruvian Hairless Dog (Miniature)",
    "name_orig": null,
    "parent": "dog-peruvian-hairless-dog",
@@ -18301,7 +18324,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "fci": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
+    "name_ru": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967"
    },
    "deprecated": false,
    "replaced_by": null
@@ -19176,7 +19200,7 @@
    "id": "dog-portuguese-warren-hound-portuguese-podengo-large",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Большой португальский поденгу",
    "name_en": "Portuguese Warren Hound-Portuguese Podengo (large)",
    "name_orig": null,
    "parent": "dog-portuguese-warren-hound-portuguese-podengo",
@@ -19198,7 +19222,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
+    "name_ru": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42"
    },
    "deprecated": false,
    "replaced_by": null
@@ -19207,7 +19232,7 @@
    "id": "dog-portuguese-warren-hound-portuguese-podengo-medium-sized",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Средний португальский поденгу",
    "name_en": "Portuguese Warren Hound-Portuguese Podengo (medium-sized)",
    "name_orig": null,
    "parent": "dog-portuguese-warren-hound-portuguese-podengo",
@@ -19229,7 +19254,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
+    "name_ru": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42"
    },
    "deprecated": false,
    "replaced_by": null
@@ -19238,7 +19264,7 @@
    "id": "dog-portuguese-warren-hound-portuguese-podengo-small",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Малый португальский поденгу",
    "name_en": "Portuguese Warren Hound-Portuguese Podengo (small)",
    "name_orig": null,
    "parent": "dog-portuguese-warren-hound-portuguese-podengo",
@@ -19260,7 +19286,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
+    "name_ru": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42"
    },
    "deprecated": false,
    "replaced_by": null
@@ -19307,7 +19334,7 @@
    "id": "dog-portuguese-water-dog-long-and-wavy",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Португальская водяная собака с длинной волнистой шерстью",
    "name_en": "Portuguese Water Dog (Long and Wavy)",
    "name_orig": null,
    "parent": "dog-portuguese-water-dog",
@@ -19329,7 +19356,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+    "name_ru": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3"
    },
    "deprecated": false,
    "replaced_by": null
@@ -19338,7 +19366,7 @@
    "id": "dog-portuguese-water-dog-shorter-and-curly",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Португальская водяная собака с короткой курчавой шерстью",
    "name_en": "Portuguese Water Dog (Shorter and Curly)",
    "name_orig": null,
    "parent": "dog-portuguese-water-dog",
@@ -19360,7 +19388,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
-    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html"
+    "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+    "name_ru": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3"
    },
    "deprecated": false,
    "replaced_by": null
@@ -20370,7 +20399,7 @@
    "id": "dog-russian-toy-longhaired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Длинношёрстный русский той",
    "name_en": "Russian Toy (Longhaired)",
    "name_orig": null,
    "parent": "dog-russian-toy",
@@ -20395,7 +20424,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
     "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
-    "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html"
+    "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
+    "name_ru": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988"
    },
    "deprecated": false,
    "replaced_by": null
@@ -20404,7 +20434,7 @@
    "id": "dog-russian-toy-smooth-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Гладкошёрстный русский той",
    "name_en": "Russian Toy (Smooth-haired)",
    "name_orig": null,
    "parent": "dog-russian-toy",
@@ -20429,7 +20459,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
     "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
-    "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html"
+    "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
+    "name_ru": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988"
    },
    "deprecated": false,
    "replaced_by": null
@@ -20664,7 +20695,7 @@
    "id": "dog-saluki-fringed",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Салюки с очёсами",
    "name_en": "Saluki (Fringed)",
    "name_orig": null,
    "parent": "dog-saluki",
@@ -20685,7 +20716,8 @@
    "aliases_en": [],
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SALUKI-269.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
+    "name_ru": "https://info.rkf.online/article/b5b2078f-3594-55b6-b04f-a1e9fc6a42cb"
    },
    "deprecated": false,
    "replaced_by": null
@@ -20694,7 +20726,7 @@
    "id": "dog-saluki-smooth",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Гладкошёрстная салюки",
    "name_en": "Saluki (Smooth)",
    "name_orig": null,
    "parent": "dog-saluki",
@@ -20715,7 +20747,8 @@
    "aliases_en": [],
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SALUKI-269.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
+    "name_ru": "https://info.rkf.online/article/b5b2078f-3594-55b6-b04f-a1e9fc6a42cb"
    },
    "deprecated": false,
    "replaced_by": null
@@ -21621,7 +21654,7 @@
    "id": "dog-small-swiss-hound-small-bernese-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Бернская малая гончая",
    "name_en": "Small bernese Hound",
    "name_orig": null,
    "parent": "dog-small-swiss-hound",
@@ -21643,7 +21676,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "name_ru": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc"
    },
    "deprecated": false,
    "replaced_by": null
@@ -21652,7 +21686,7 @@
    "id": "dog-small-swiss-hound-small-jura-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Юрская малая гончая",
    "name_en": "Small Jura Hound",
    "name_orig": null,
    "parent": "dog-small-swiss-hound",
@@ -21674,7 +21708,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "name_ru": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc"
    },
    "deprecated": false,
    "replaced_by": null
@@ -21683,7 +21718,7 @@
    "id": "dog-small-swiss-hound-small-lucerne-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Люцернская малая гончая",
    "name_en": "Small Lucerne Hound",
    "name_orig": null,
    "parent": "dog-small-swiss-hound",
@@ -21705,7 +21740,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "name_ru": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc"
    },
    "deprecated": false,
    "replaced_by": null
@@ -21714,7 +21750,7 @@
    "id": "dog-small-swiss-hound-small-schwyz-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Швицкая малая гончая",
    "name_en": "Small Schwyz Hound",
    "name_orig": null,
    "parent": "dog-small-swiss-hound",
@@ -21736,7 +21772,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "name_ru": "translated by BioVet (no published Russian name found)"
    },
    "deprecated": false,
    "replaced_by": null
@@ -22082,7 +22119,7 @@
    "id": "dog-st-bernard-short-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстный сенбернар",
    "name_en": "St. Bernard (Short-haired)",
    "name_orig": null,
    "parent": "dog-st-bernard",
@@ -22104,7 +22141,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
     "fci": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
-    "name_en": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html"
+    "name_en": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
+    "name_ru": "https://info.rkf.online/article/5cbe161f-1eb1-5bcb-bc4e-3bed7df44a8b"
    },
    "deprecated": false,
    "replaced_by": null
@@ -22485,7 +22523,7 @@
    "id": "dog-swiss-hound-lucerne-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Люцернская гончая",
    "name_en": "Lucerne Hound",
    "name_orig": null,
    "parent": "dog-swiss-hound",
@@ -22507,7 +22545,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "fci": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
-    "name_en": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html"
+    "name_en": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
+    "name_ru": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9"
    },
    "deprecated": false,
    "replaced_by": null
@@ -22516,7 +22555,7 @@
    "id": "dog-swiss-hound-schwyz-hound",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Швицкая гончая",
    "name_en": "Schwyz Hound",
    "name_orig": null,
    "parent": "dog-swiss-hound",
@@ -22539,6 +22578,7 @@
     "country": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "fci": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "name_en": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
+    "name_ru": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9",
     "wikidata": "https://www.wikidata.org/wiki/Q39280"
    },
    "deprecated": false,
@@ -23196,7 +23236,7 @@
    "id": "dog-weimaraner-long-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Длинношёрстный веймаранер",
    "name_en": "Weimaraner (Long-haired)",
    "name_orig": null,
    "parent": "dog-weimaraner",
@@ -23218,7 +23258,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
     "fci": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
-    "name_en": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html"
+    "name_en": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
+    "name_ru": "https://info.rkf.online/article/6a428a44-e78c-5656-aa44-b3d01facaaf2"
    },
    "deprecated": false,
    "replaced_by": null
@@ -23227,7 +23268,7 @@
    "id": "dog-weimaraner-short-haired",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Короткошёрстный веймаранер",
    "name_en": "Weimaraner (Short-haired)",
    "name_orig": null,
    "parent": "dog-weimaraner",
@@ -23249,7 +23290,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
     "fci": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
-    "name_en": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html"
+    "name_en": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
+    "name_ru": "https://info.rkf.online/article/6a428a44-e78c-5656-aa44-b3d01facaaf2"
    },
    "deprecated": false,
    "replaced_by": null
@@ -23786,7 +23828,7 @@
    "id": "dog-xoloitzcuintle-intermediate",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Средний ксолоитцкуинтли",
    "name_en": "Xoloitzcuintle (Intermediate)",
    "name_orig": null,
    "parent": "dog-xoloitzcuintle",
@@ -23808,7 +23850,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
     "fci": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
-    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html"
+    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+    "name_ru": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f"
    },
    "deprecated": false,
    "replaced_by": null
@@ -23817,7 +23860,7 @@
    "id": "dog-xoloitzcuintle-miniature",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Миниатюрный ксолоитцкуинтли",
    "name_en": "Xoloitzcuintle (Miniature)",
    "name_orig": null,
    "parent": "dog-xoloitzcuintle",
@@ -23839,7 +23882,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
     "fci": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
-    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html"
+    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+    "name_ru": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f"
    },
    "deprecated": false,
    "replaced_by": null
@@ -23848,7 +23892,7 @@
    "id": "dog-xoloitzcuintle-standard",
    "kind": "variety",
    "species": "dog",
-   "name_ru": null,
+   "name_ru": "Стандартный ксолоитцкуинтли",
    "name_en": "Xoloitzcuintle (Standard)",
    "name_orig": null,
    "parent": "dog-xoloitzcuintle",
@@ -23870,7 +23914,8 @@
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
     "fci": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
-    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html"
+    "name_en": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+    "name_ru": "https://info.rkf.online/article/99295d80-2102-57de-9a4e-015abc7d801f"
    },
    "deprecated": false,
    "replaced_by": null
