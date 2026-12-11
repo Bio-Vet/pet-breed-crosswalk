@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Йоркширский Терьер",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier"
+ },
+ {
+  "text": "йорк",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier"
+ },
+ {
+  "text": "Мини йорк",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier"
+ },
+ {
+  "text": "Ёркширский терьер",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier"
+ },
+ {
+  "text": "Чихуахуa",
+  "species": "dog",
+  "id": "dog-chihuahua"
+ },
+ {
+  "text": "чихуа-хуа",
+  "species": "dog",
+  "id": "dog-chihuahua"
+ },
+ {
+  "text": "Померанский шпиц",
+  "species": "dog",
+  "id": "dog-german-spitz-pomeranian"
+ },
+ {
+  "text": "шпиц померанский",
+  "species": "dog",
+  "id": "dog-german-spitz-pomeranian"
+ },
+ {
+  "text": "Pomeranian",
+  "species": null,
+  "id": "dog-german-spitz-pomeranian"
+ },
+ {
+  "text": "кляйншпиц",
+  "species": "dog",
+  "id": "dog-german-spitz-miniature-spitz"
+ },
+ {
+  "text": "Немецкий шпиц",
+  "species": "dog",
+  "id": "dog-german-spitz"
+ },
+ {
+  "text": "шпиц",
+  "species": "dog",
+  "id": "dog-group-spitz"
+ },
+ {
+  "text": "Абиссинская",
+  "species": "cat",
+  "id": "cat-abyssinian"
+ },
+ {
+  "text": "Абиссинская",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "сфинкс",
+  "species": "cat",
+  "id": "cat-group-sphynx"
+ },
+ {
+  "text": "Sphynx",
+  "species": "cat",
+  "id": "cat-group-sphynx"
+ },
+ {
+  "text": "канадский сфинкс",
+  "species": "cat",
+  "id": "cat-canadian-sphynx"
+ },
+ {
+  "text": "донской сфинкс",
+  "species": "cat",
+  "id": "cat-don-sphynx"
+ },
+ {
+  "text": "такса",
+  "species": "dog",
+  "id": "dog-dachshund"
+ },
+ {
+  "text": "Такса Кроличья Гладкошерстная",
+  "species": "dog",
+  "id": "dog-dachshund-rabbit-dachshund"
+ },
+ {
+  "text": "1",
+  "species": "dog",
+  "id": "unknown"
+ },
+ {
+  "text": "-",
+  "species": "cat",
+  "id": "unknown"
+ },
+ {
+  "text": "",
+  "species": "dog",
+  "id": "unknown"
+ },
+ {
+  "text": "???",
+  "species": null,
+  "id": "unknown"
+ },
+ {
+  "text": "б/п",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Метис",
+  "species": "cat",
+  "id": "mix"
+ },
+ {
+  "text": "Домашняя",
+  "species": "cat",
+  "id": "mix"
+ },
+ {
+  "text": "беспородная",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "дворняга",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "метис такса",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Кавапу",
+  "species": "dog",
+  "id": "dog-designer-cavapoo"
+ },
+ {
+  "text": "Мальтипу",
+  "species": "dog",
+  "id": "dog-designer-maltipoo"
+ },
+ {
+  "text": "Лабрадр",
+  "species": "dog",
+  "id": "dog-labrador-retriever"
+ },
+ {
+  "text": "лабрадор",
+  "species": "dog",
+  "id": "dog-labrador-retriever"
+ },
+ {
+  "text": "Лабродор ретривер",
+  "species": "dog",
+  "id": "dog-labrador-retriever"
+ },
+ {
+  "text": "ретривер",
+  "species": "dog",
+  "id": "dog-group-retriever"
+ },
+ {
+  "text": "золотистый ретривер",
+  "species": "dog",
+  "id": "dog-golden-retriever"
+ },
+ {
+  "text": "Мейн кун",
+  "species": "cat",
+  "id": "cat-maine-coon"
+ },
+ {
+  "text": "мейн-кун",
+  "species": "cat",
+  "id": "cat-maine-coon"
+ },
+ {
+  "text": "Мэйн-кун",
+  "species": "cat",
+  "id": "cat-maine-coon"
+ },
+ {
+  "text": "мейнкун",
+  "species": "cat",
+  "id": "cat-maine-coon"
+ },
+ {
+  "text": "Maine Coon",
+  "species": null,
+  "id": "cat-maine-coon"
+ },
+ {
+  "text": "шотландская",
+  "species": "cat",
+  "id": "cat-group-scottish"
+ },
+ {
+  "text": "скоттиш-фолд",
+  "species": "cat",
+  "id": "cat-scottish-fold"
+ },
+ {
+  "text": "Скотиш-Страйт",
+  "species": "cat",
+  "id": "cat-scottish-straight"
+ },
+ {
+  "text": "британская вислоухая",
+  "species": "cat",
+  "id": "cat-scottish-fold"
+ },
+ {
+  "text": "британец",
+  "species": "cat",
+  "id": "cat-group-british"
+ },
+ {
+  "text": "Siberian",
+  "species": "cat",
+  "id": "cat-siberian"
+ },
+ {
+  "text": "невская маскарадная",
+  "species": "cat",
+  "id": "cat-neva-masquerade"
+ },
+ {
+  "text": "бурма",
+  "species": "cat",
+  "id": "cat-group-burmese"
+ },
+ {
+  "text": "священная бирма",
+  "species": "cat",
+  "id": "cat-sacred-birman"
+ },
+ {
+  "text": "ориентал",
+  "species": "cat",
+  "id": "cat-oriental-shorthair"
+ },
+ {
+  "text": "хаски",
+  "species": "dog",
+  "id": "dog-siberian-husky"
+ },
+ {
+  "text": "корги",
+  "species": "dog",
+  "id": "dog-group-welsh-corgi"
+ },
+ {
+  "text": "джек рассел",
+  "species": "dog",
+  "id": "dog-jack-russell-terrier"
+ },
+ {
+  "text": "алабай",
+  "species": "dog",
+  "id": "dog-central-asia-shepherd-dog"
+ },
+ {
+  "text": "кане корсо",
+  "species": "dog",
+  "id": "dog-italian-cane-corso"
+ },
+ {
+  "text": "Стаффордширский Буль Терьер",
+  "species": "dog",
+  "id": "dog-staffordshire-bull-terrier"
+ },
+ {
+  "text": "Амстафф-терьер",
+  "species": "dog",
+  "id": "dog-american-staffordshire-terrier"
+ },
+ {
+  "text": "стаффорд",
+  "species": "dog",
+  "id": "dog-group-staffordshire"
+ },
+ {
+  "text": "питбуль",
+  "species": "dog",
+  "id": "dog-american-pit-bull-terrier"
+ },
+ {
+  "text": "тойтерьер",
+  "species": "dog",
+  "id": "dog-group-toy-terrier"
+ },
+ {
+  "text": "русский той",
+  "species": "dog",
+  "id": "dog-russian-toy"
+ },
+ {
+  "text": "фокстерьер",
+  "species": "dog",
+  "id": "dog-group-fox-terrier"
+ },
+ {
+  "text": "овчарка",
+  "species": "dog",
+  "id": "dog-group-shepherd"
+ },
+ {
+  "text": "немецкая овчарка",
+  "species": "dog",
+  "id": "dog-german-shepherd-dog"
+ },
+ {
+  "text": "German Shepherd Dog",
+  "species": null,
+  "id": "dog-german-shepherd-dog"
+ },
+ {
+  "text": "Berger de Beauce",
+  "species": "dog",
+  "id": "dog-beauce-sheepdog"
+ },
+ {
+  "text": "французский бульдог",
+  "species": "dog",
+  "id": "dog-french-bulldog"
+ },
+ {
+  "text": "волнистый попугай",
+  "species": "bird",
+  "id": "bird-budgerigar"
+ },
+ {
+  "text": "корелла",
+  "species": "bird",
+  "id": "bird-cockatiel"
+ },
+ {
+  "text": "красноухая",
+  "species": "reptile",
+  "id": "reptile-turtle"
+ },
+ {
+  "text": "Burmese python",
+  "species": null,
+  "id": "reptile-snake"
+ },
+ {
+  "text": "джунгарский",
+  "species": "small_pet",
+  "id": "small_pet-djungarian-hamster"
+ },
+ {
+  "text": "морская свинка",
+  "species": null,
+  "id": "small_pet-guinea-pig"
+ },
+ {
+  "text": "хорёк",
+  "species": null,
+  "id": "ferret-ferret"
+ },
+ {
+  "text": "DSH",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "бегемот",
+  "species": "dog",
+  "id": null
+ }
+]

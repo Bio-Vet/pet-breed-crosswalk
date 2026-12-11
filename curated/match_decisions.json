@@ -1,0 +1,3030 @@
+[
+ {
+  "type": "name-ru",
+  "id": "cat-canadian-sphynx",
+  "name_ru": "Канадский сфинкс",
+  "source": "https://ru.wikipedia.org/wiki/Канадский_сфинкс",
+  "reason": "статья русской Википедии называется «Сфинкс (порода кошек)», но начинается словами «Канадский сфинкс», и это название — перенаправление на неё; просто «сфинкс» в обиходе — и донской, и петерболд",
+  "checked_by": "составитель"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 11,
+  "wikidata": "Q38322",
+  "reason": "Bull Terrier: порода собак (P31 Q39367), статьи enwiki «Bull Terrier», ruwiki «Бультерьер». Q38510 — исторические буль-энд-терьеры, не эта порода.",
+  "evidence": "https://www.wikidata.org/wiki/Q38322",
+  "verified": "https://www.wikidata.org/wiki/Q38322"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 33,
+  "wikidata": "Q38000",
+  "reason": "Grand Basset Griffon Vendéen: P31 порода собак, enwiki/frwiki/dewiki «Grand Basset Griffon Vendéen». Q39080 — малый (Petit), другая порода.",
+  "evidence": "https://www.wikidata.org/wiki/Q38000",
+  "verified": "https://www.wikidata.org/wiki/Q38000"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 41,
+  "wikidata": "Q39408",
+  "reason": "Шарпланинская овчарка (Šarplaninac): P31 порода собак, enwiki «Šarplaninac», ruwiki «Шарпланинская овчарка», подпись en «Yugoslavian Shepherd Dog».",
+  "evidence": "https://www.wikidata.org/wiki/Q39408",
+  "verified": "https://www.wikidata.org/wiki/Q39408"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 49,
+  "wikidata": "Q29195",
+  "reason": "Finnish Spitz: P31 порода собак, enwiki «Finnish Spitz», ruwiki «Финский шпиц» (Suomenpystykorva). Q2642504 — карело-финская лайка, отдельный элемент о российской породе.",
+  "evidence": "https://www.wikidata.org/wiki/Q29195",
+  "verified": "https://www.wikidata.org/wiki/Q29195"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 52,
+  "wikidata": "Q38217",
+  "reason": "Ogar Polski: P31 порода собак, enwiki «Polish Hound», ruwiki «Польский огар». Q38051 — Gończy Polski (FCI 354), уже занят записью dog-polish-hunting-dog.",
+  "evidence": "https://www.wikidata.org/wiki/Q38217",
+  "verified": "https://www.wikidata.org/wiki/Q38217"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 57,
+  "wikidata": "Q38819",
+  "reason": "Короткошёрстная венгерская выжла: P31 порода собак, enwiki «Vizsla», dewiki «Kurzhaariger Ungarischer Vorstehhund», frwiki «Braque hongrois à poil court». Жесткошёрстная — отдельный Q39608.",
+  "evidence": "https://www.wikidata.org/wiki/Q38819",
+  "verified": "https://www.wikidata.org/wiki/Q38819"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 62,
+  "wikidata": "Q39214",
+  "reason": "Steirische Rauhhaarbracke: P31 порода собак, dewiki «Steirische Rauhhaarbracke», enwiki «Styrian Coarse-haired Hound».",
+  "evidence": "https://www.wikidata.org/wiki/Q39214",
+  "verified": "https://www.wikidata.org/wiki/Q39214"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 77,
+  "wikidata": "Q38115",
+  "reason": "Подходящий элемент Q38115 (enwiki «Continental Toy Spaniel», ruwiki «Континентальный тойспаниель»; фален Q39254 указан как его подкласс) уже занят записью dog-continental-toy-spaniel-papillon; Q5165328 — страница значений (P31 Q4167410). Свободного элемента породы нет. | правка проверки: Q38115 — элемент самой породы, а не разновидности «папийон»: в Wikidata у него код FCI 077, статьи enwiki «Continental Toy Spaniel» («breed… has two sub-types: Papillon and Phalène»), dewiki «Kontinentaler Zwergspaniel», ruwiki «Континентальный тойспаниель»; фален Q39254 записан его подклассом. Отдать Q38115 записи dog-continental-toy-spaniel (FCI 77), а у разновидности dog-continental-toy-spaniel-papillon QID и русское название «Континентальный тойспаниель» снять: отдельного элемента «папийон» в Wikidata нет (Q5165328 — страница значений).",
+  "evidence": "https://www.wikidata.org/wiki/Q38115",
+  "verified": "https://en.wikipedia.org/wiki/Continental_Toy_Spaniel"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 80,
+  "wikidata": "Q26272045",
+  "reason": "Griffon Bruxellois: P31 порода собак, подкласс Q38889, dewiki «Griffon Bruxellois». Q38889 — общий элемент о трёх малых бельгийских собаках (ruwiki «Малые бельгийские собаки»), не подходит.",
+  "evidence": "https://www.wikidata.org/wiki/Q26272045",
+  "verified": "https://de.wikipedia.org/wiki/Griffon_Bruxellois"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 81,
+  "wikidata": "Q38055",
+  "reason": "Griffon Belge: P31 порода собак, dewiki «Griffon Belge», frwiki «Griffon belge».",
+  "evidence": "https://www.wikidata.org/wiki/Q38055",
+  "verified": "https://de.wikipedia.org/wiki/Griffon_Belge"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 82,
+  "wikidata": "Q13631411",
+  "reason": "Petit Brabançon: P31 порода собак, ruwiki «Пти-брабансон», dewiki/frwiki «Petit Brabançon».",
+  "evidence": "https://www.wikidata.org/wiki/Q13631411",
+  "verified": "https://www.fci.be/en/nomenclature/PETIT-BRABANCON-82.html"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 95,
+  "wikidata": "Q38156",
+  "reason": "Épagneul Breton: P31 порода собак, enwiki «Brittany Spaniel», frwiki «Épagneul breton», ruwiki «Бретонский эпаньоль». Q11334726 — пустой дубль без статей.",
+  "evidence": "https://www.wikidata.org/wiki/Q38156",
+  "verified": "https://www.wikidata.org/wiki/Q38156"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 98,
+  "wikidata": "Q37811",
+  "reason": "Deutsch Drahthaar: P31 порода собак, dewiki «Deutsch Drahthaar», enwiki «German Wirehaired Pointer», ruwiki «Дратхаар».",
+  "evidence": "https://www.wikidata.org/wiki/Q37811",
+  "verified": "https://www.wikidata.org/wiki/Q37811"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 107,
+  "wikidata": "Q38869",
+  "reason": "Griffon d’arrêt à poil dur Korthals: P31 порода собак, enwiki «Wirehaired Pointing Griffon», ruwiki «Гриффон Кортальса».",
+  "evidence": "https://www.wikidata.org/wiki/Q38869",
+  "verified": "https://www.wikidata.org/wiki/Q38869"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 117,
+  "wikidata": "Q37834",
+  "reason": "Deutsch Langhaar: P31 порода собак, dewiki «Deutsch Langhaar», enwiki «German Longhaired Pointer», ruwiki «Лангхаар».",
+  "evidence": "https://www.wikidata.org/wiki/Q37834",
+  "verified": "https://www.wikidata.org/wiki/Q37834"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 128,
+  "wikidata": "Q38132",
+  "reason": "King Charles Spaniel: P31 порода собак, enwiki «King Charles Spaniel», ruwiki «Кинг-чарльз-спаниель». Q37782 — английский той-терьер, ошибочный псевдоним.",
+  "evidence": "https://www.wikidata.org/wiki/Q38132",
+  "verified": "https://www.wikidata.org/wiki/Q38132"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 141,
+  "wikidata": "Q10345998",
+  "reason": "Berger des Pyrénées à poil long: P31 порода собак, frwiki «Berger des Pyrénées à poil long», псевдоним «Chien de Berger des Pyrénées à poil long». Q37786 — общий элемент о пиренейской овчарке (обе разновидности); гладкомордая — Q16039619, уже занята.",
+  "evidence": "https://www.wikidata.org/wiki/Q10345998",
+  "verified": "https://www.wikidata.org/wiki/Q10345998"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 151,
+  "wikidata": "Q38638",
+  "reason": "Istarski kratkodlaki gonič: P31 порода собак, enwiki «Istrian Shorthaired Hound», dewiki «Kurzhaarige Istrianer Bracke».",
+  "evidence": "https://www.wikidata.org/wiki/Q38638",
+  "verified": "https://www.wikidata.org/wiki/Q38638"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 152,
+  "wikidata": "Q38211",
+  "reason": "Istarski oštrodlaki gonič: P31 порода собак, enwiki «Istrian Coarse-haired Hound», frwiki «Chien courant d'Istrie à poil dur».",
+  "evidence": "https://www.wikidata.org/wiki/Q38211",
+  "verified": "https://www.wikidata.org/wiki/Q38211"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 154,
+  "wikidata": "Q39078",
+  "reason": "Posavski gonič: P31 порода собак, enwiki «Posavac Hound», dewiki «Posavski Gonič». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q39078",
+  "verified": "https://www.wikidata.org/wiki/Q39078"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 155,
+  "wikidata": "Q37692",
+  "reason": "Bosanski oštrodlaki gonič — Barak: P31 порода собак, enwiki «Barak hound», псевдоним «Bosnian Broken-haired Hound».",
+  "evidence": "https://www.wikidata.org/wiki/Q37692",
+  "verified": "https://www.wikidata.org/wiki/Q37692"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 169,
+  "wikidata": "Q39491",
+  "reason": "Wire Fox Terrier: P31 порода собак, подкласс Q39220, enwiki «Wire Fox Terrier», ruwiki «Жесткошёрстный фокстерьер».",
+  "evidence": "https://www.wikidata.org/wiki/Q39491",
+  "verified": "https://www.wikidata.org/wiki/Q39491"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 187,
+  "wikidata": "Q38165",
+  "reason": "Perdigueiro Português: P31 порода собак, enwiki «Portuguese Pointer», dewiki «Perdigueiro Português». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q38165",
+  "verified": "https://www.wikidata.org/wiki/Q38165"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 200,
+  "wikidata": "Q38503",
+  "reason": "Piccolo Levriero Italiano: P31 порода собак, enwiki «Italian Greyhound», frwiki «Petit lévrier italien», ruwiki «Левретка». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q38503",
+  "verified": "https://www.wikidata.org/wiki/Q38503"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 201,
+  "wikidata": "Q21074",
+  "reason": "Cane da pastore Maremmano-Abruzzese: P31 порода собак, enwiki «Maremmano-Abruzzese Sheepdog», ruwiki «Мареммо-абруццкая овчарка».",
+  "evidence": "https://www.wikidata.org/wiki/Q21074",
+  "verified": "https://www.wikidata.org/wiki/Q21074"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 213,
+  "wikidata": "Q38041",
+  "reason": "Hannoverscher Schweißhund: P31 порода собак, dewiki «Hannoverscher Schweißhund», enwiki «Hanover Hound». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q38041",
+  "verified": "https://www.wikidata.org/wiki/Q38041"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 220,
+  "wikidata": "Q38468",
+  "reason": "Français blanc et noir: P31 порода собак, enwiki «Chien Français Blanc et Noir», frwiki «Français blanc et noir». Q38722 — Grand anglo-français, другая порода.",
+  "evidence": "https://www.wikidata.org/wiki/Q38468",
+  "verified": "https://www.wikidata.org/wiki/Q38468"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 233,
+  "wikidata": "Q38027",
+  "reason": "Petit chien lion: P31 порода собак, enwiki «Löwchen», frwiki «Petit chien lion», ruwiki «Малая львиная собака». Q11341375 — пустой элемент без статей.",
+  "evidence": "https://www.wikidata.org/wiki/Q38027",
+  "verified": "https://www.wikidata.org/wiki/Q38027"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 239,
+  "wikidata": "Q39608",
+  "reason": "Drótszőrű magyar vizsla: P31 порода собак, enwiki «Wirehaired Vizsla», ruwiki «Венгерская жесткошёрстная выжла».",
+  "evidence": "https://www.wikidata.org/wiki/Q39608",
+  "verified": "https://www.wikidata.org/wiki/Q39608"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 241,
+  "wikidata": "Q38394",
+  "reason": "Erdélyi kopó: P31 порода собак, enwiki «Transylvanian Hound», dewiki «Erdélyi Kopó», ruwiki «Трансильванская гончая».",
+  "evidence": "https://www.wikidata.org/wiki/Q38394",
+  "verified": "https://www.wikidata.org/wiki/Q38394"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 242,
+  "wikidata": "Q38803",
+  "reason": "Norsk elghund grå: P31 порода собак, dewiki «Norwegischer Elchhund grau», ruwiki «Норвежский серый элкхунд», enwiki «Norwegian Elkhound». Чёрный — отдельный Q38961.",
+  "evidence": "https://www.wikidata.org/wiki/Q38803",
+  "verified": "https://www.wikidata.org/wiki/Q38803"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 245,
+  "wikidata": "Q37666",
+  "reason": "Český fousek: P31 порода собак, enwiki «Český Fousek», dewiki «Český fousek». Подсказка Q18456185 — пустой дубль без статей и описания.",
+  "evidence": "https://www.wikidata.org/wiki/Q37666",
+  "verified": "https://www.wikidata.org/wiki/Q37666"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 249,
+  "wikidata": "Q37676",
+  "reason": "Perro Dogo Mallorquín (Ca de Bou): P31 порода собак, enwiki «Ca de Bou», frwiki «Ca de Bou», ruwiki «Ка-де-бо». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q37676",
+  "verified": "https://www.wikidata.org/wiki/Q37676"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 257,
+  "wikidata": "Q39315",
+  "reason": "Shiba: P31 порода собак, dewiki «Shiba», enwiki «Shiba Inu», ruwiki «Сиба-ину». Q11608113 и Q11471124 — местные линии, не порода FCI.",
+  "evidence": "https://www.wikidata.org/wiki/Q39315",
+  "verified": "https://www.wikidata.org/wiki/Q39315"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 268,
+  "wikidata": "Q38961",
+  "reason": "Norsk elghund sort: P31 порода собак, enwiki «Black Norwegian Elkhound», ruwiki «Норвежский чёрный элкхунд».",
+  "evidence": "https://www.wikidata.org/wiki/Q38961",
+  "verified": "https://www.wikidata.org/wiki/Q38961"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 302,
+  "wikidata": "Q38189",
+  "reason": "Irish Glen of Imaal Terrier: P31 порода собак, dewiki «Irish Glen of Imaal Terrier», enwiki «Glen of Imaal Terrier», ruwiki «Глен оф Имаал терьер».",
+  "evidence": "https://www.wikidata.org/wiki/Q38189",
+  "verified": "https://www.wikidata.org/wiki/Q38189"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 313,
+  "wikidata": "Q39157",
+  "reason": "Nederlandse Schapendoes: P31 порода собак, enwiki «Schapendoes», frwiki «Schapendoes néerlandais», ruwiki «Шапендуа».",
+  "evidence": "https://www.wikidata.org/wiki/Q39157",
+  "verified": "https://www.wikidata.org/wiki/Q39157"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 314,
+  "wikidata": "Q38716",
+  "reason": "Nederlandse Kooikerhondje: P31 порода собак, dewiki «Nederlandse Kooikerhondje», enwiki «Kooikerhondje», ruwiki «Коикерхондье».",
+  "evidence": "https://www.wikidata.org/wiki/Q38716",
+  "verified": "https://www.wikidata.org/wiki/Q38716"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 325,
+  "wikidata": "Q37482",
+  "reason": "Anglo-français de petite vénerie: P31 порода собак, enwiki «Anglo-Français de Petite Vénerie», ruwiki «Англо-французская малая гончая». Q124083023 — другой элемент (de «anglo-français de moyenne vénerie») без статей.",
+  "evidence": "https://www.wikidata.org/wiki/Q37482",
+  "verified": "https://www.wikidata.org/wiki/Q37482"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 334,
+  "wikidata": "Q29170",
+  "reason": "Korea Jindo Dog: P31 порода собак, dewiki «Korea Jindo Dog», enwiki «Korean Jindo», ruwiki «Корейский чиндо».",
+  "evidence": "https://www.wikidata.org/wiki/Q29170",
+  "verified": "https://www.wikidata.org/wiki/Q29170"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 344,
+  "wikidata": "Q37534",
+  "reason": "American Akita: P31 порода собак, enwiki «American Akita», ruwiki «Американская акита». Q29164 — японская акита, уже занята.",
+  "evidence": "https://www.wikidata.org/wiki/Q37534",
+  "verified": "https://www.wikidata.org/wiki/Q37534"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 362,
+  "wikidata": "Q1742290",
+  "reason": "Anjing Kintamani-Bali: P31 порода собак, enwiki «Kintamani (dog breed)», ruwiki «Кинтамани (порода собак)».",
+  "evidence": "https://www.wikidata.org/wiki/Q1742290",
+  "verified": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 368,
+  "wikidata": "Q326532",
+  "reason": "Cão de Gado Transmontano: P31 порода собак, enwiki «Cão de Gado Transmontano», псевдоним «Transmontano Mastiff». Q109121287 — пустой дубль без статей.",
+  "evidence": "https://www.wikidata.org/wiki/Q326532",
+  "verified": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 378,
+  "wikidata": "Q12908317",
+  "reason": "Македонская овчарка караман: P31 порода собак, enwiki «Macedonian Shepherd Dog», dewiki «Macedonian Shepherd Dog Karaman», ruwiki «Македонский караман».",
+  "evidence": "https://www.wikidata.org/wiki/Q12908317",
+  "verified": "https://www.fci.be/en/nomenclature/MACEDONIAN-SHEPHERD-DOG-KARAMAN-378.html"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 38,
+  "wikidata": "Q29072",
+  "reason": "Welsh Corgi Cardigan: P31 порода собак, enwiki «Cardigan Welsh Corgi», dewiki/frwiki «Welsh Corgi Cardigan». Q858459 — общий элемент о вельш-корги (обе породы).",
+  "evidence": "https://www.wikidata.org/wiki/Q29072",
+  "verified": "https://www.wikidata.org/wiki/Q29072"
+ },
+ {
+  "type": "fci-wd",
+  "fci": 39,
+  "wikidata": "Q38783",
+  "reason": "Welsh Corgi Pembroke: P31 порода собак, enwiki «Pembroke Welsh Corgi», dewiki/frwiki «Welsh Corgi Pembroke». Q858459 — общий элемент о вельш-корги (обе породы).",
+  "evidence": "https://www.wikidata.org/wiki/Q38783",
+  "verified": "https://www.wikidata.org/wiki/Q38783"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Картули нагази",
+  "wikidata": "Q38691",
+  "name_en": "Georgian Mountain Dog",
+  "name_en_source": "https://info.rkf.online/article/754276b3-7873-542b-854c-e794e1f3a1bf",
+  "reason": "Стандарт РКФ: «Картули нагази (грузинская горная собака) (Georgian Mountain Dog) (Kartuli Nagazi)». Q38691: P31 порода собак, enwiki «Georgian Shepherd» — «ქართული ნაგაზი, also known as Georgian Mountain Dog or Nagazi». ruwiki «Нагази» привязана к другому элементу (Q42238448 — тип «пастушьи собаки»), он не подходит.",
+  "evidence": "https://www.wikidata.org/wiki/Q38691",
+  "verified": "https://info.rkf.online/article/754276b3-7873-542b-854c-e794e1f3a1bf"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Тыва ыт",
+  "wikidata": "Q55664359",
+  "name_en": "Tyva Yt",
+  "name_en_source": "https://info.rkf.online/article/e77d995d-2112-513f-95e5-e36733114dfe",
+  "reason": "Стандарт РКФ: «Тыва ыт (тувинская собака) Tyva Yt (Tuvinskaya sobaka)», Россия, приотарная собака Тувы. Q55664359: P31 порода собак, ruwiki «Тувинская овчарка» (аборигенная пастушья собака Тувы, та же история: яководство, упадок в 1950-х, Монгун-Тайга и Кош-Агач). В самой статье названия «тыва ыт» нет; тождество — по заголовку «Тувинская овчарка (тыва ыт)» в материале РКФ https://teletype.in/@russiankinologfed/B7-jAMEb3G4. Подпись en в Wikidata — «Tuvinskaya ovcharka».",
+  "evidence": "https://www.wikidata.org/wiki/Q55664359",
+  "verified": "https://info.rkf.online/article/e77d995d-2112-513f-95e5-e36733114dfe"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Хотошо",
+  "wikidata": "Q3343819",
+  "name_en": "Hotosho",
+  "name_en_source": "https://info.rkf.online/article/e81a9133-2e3a-5206-9843-64732a4a9b76",
+  "reason": "Стандарт РКФ: «Хотошо (бурятская собака) Hotosho (Buryatian Dog)». Q3343819: P31 порода собак, ruwiki «Бурят-монгольский волкодав, или хотошо» (перенаправление «Хотошо» ведёт туда же), enwiki «Bankhar dog» (бур. хотошо банхар). Подпись en в Wikidata — «Buryat-Mongolian Wolfhound».",
+  "evidence": "https://www.wikidata.org/wiki/Q3343819",
+  "verified": "https://info.rkf.online/article/e81a9133-2e3a-5206-9843-64732a4a9b76"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Чунцин",
+  "wikidata": "Q37673",
+  "name_en": "Chongqing Dog",
+  "name_en_source": "https://info.rkf.online/article/1c937216-9dee-5eee-9323-3e03b597f9e9",
+  "reason": "Стандарт РКФ: «Чунцин (Сhongqing Dog)», Китай (первая буква на странице набрана кириллицей). Q37673: P31 порода собак, enwiki «Chongqing dog», ruwiki «Китайский чунцин»; подпись en в Wikidata — «Chinese Chongqing Dog».",
+  "evidence": "https://www.wikidata.org/wiki/Q37673",
+  "verified": "https://info.rkf.online/article/1c937216-9dee-5eee-9323-3e03b597f9e9"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Южноафриканский бурбуль",
+  "wikidata": "Q37589",
+  "name_en": "South African Boerboel",
+  "name_en_source": "https://info.rkf.online/article/82e1d0ee-b5d7-5a37-bc54-6d60edb743ad",
+  "reason": "Стандарт РКФ: «Южноафриканский бурбуль (South African Boerboel)». Q37589: P31 порода собак, enwiki «Boerboel», ruwiki «Бурбуль», псевдоним «South African Boerboel».",
+  "evidence": "https://www.wikidata.org/wiki/Q37589",
+  "verified": "https://info.rkf.online/article/82e1d0ee-b5d7-5a37-bc54-6d60edb743ad"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Шакало-Псовая собака-Шалайка",
+  "wikidata": "Q2165917",
+  "name_en": "Sulimov dog",
+  "name_en_source": "https://www.wikidata.org/wiki/Q2165917",
+  "reason": "Q2165917: P31 порода собак (и гибрид шакала и собаки), подпись en «Sulimov dog», ruwiki «Шалайка» (псевдонимы «Собака Сулимова», «Шакалайка»). В стандарте РКФ английского названия нет, только транслитерация «Shakalo-Psovaya Sobaka – Shalayka». Q37866 (русская псовая борзая) — ложная подсказка.",
+  "evidence": "https://www.wikidata.org/wiki/Q2165917",
+  "verified": "https://info.rkf.online/article/c1371157-a01c-5a74-b54e-70f63ed1f134"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Шведский белый элькхунд",
+  "wikidata": "Q4356976",
+  "name_en": "Swedish White Elkhound",
+  "name_en_source": "https://en.wikipedia.org/wiki/Elkhound",
+  "reason": "Q4356976: P31 порода собак, ruwiki «Шведский белый элкхунд», подпись en — шведское «Svensk vit älghund». Английское название «Swedish White Elkhound» — из перечня в enwiki «Elkhound»; в стандарте РКФ написано «Swedish White Elkhund (Svensk Vit Älghund)».",
+  "evidence": "https://www.wikidata.org/wiki/Q4356976",
+  "verified": "https://info.rkf.online/article/fba3d77f-7b5f-5549-8a03-2a91c261ac7c"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Литовская гончая",
+  "wikidata": "Q38901",
+  "name_en": "Lithuanian Hound",
+  "name_en_source": "https://info.rkf.online/article/e9369cdf-81fb-5a05-9be6-14393ce647fd",
+  "reason": "Стандарт РКФ: «Литовская гончая (Lithuanian Hound) (Lietuvių skalikas)». Q38901: P31 порода собак, enwiki «Lithuanian Hound», dewiki «Litauische Bracke». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q38901",
+  "verified": "https://info.rkf.online/article/e9369cdf-81fb-5a05-9be6-14393ce647fd"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Бивер терьер",
+  "wikidata": "Q37575",
+  "name_en": "Biewer Terrier",
+  "name_en_source": "https://www.wikidata.org/wiki/Q37575",
+  "reason": "Q37575: P31 порода собак, enwiki «Biewer Terrier», ruwiki «Бивер-йоркширский терьер». В стандарте РКФ название набрано с опечаткой «Biwer Terrier», ниже там же — «The Biewer Terrier Club of America».",
+  "evidence": "https://www.wikidata.org/wiki/Q37575",
+  "verified": "https://info.rkf.online/article/4641a10b-33d8-5feb-ba5e-b9b69eb81bde"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Русская салонная собака",
+  "wikidata": "Q63237632",
+  "name_en": "Russian Salon Dog",
+  "name_en_source": "https://info.rkf.online/article/c35a7ec6-7c0d-56c1-9f03-4997051e2006",
+  "reason": "Стандарт РКФ: «Русская салонная собака (Russkaya Salonnaya Sobaka) (Russian Salon Dog)». Q63237632: подпись en «Russian Salon Dog», описание «Dog breed», ruwiki «Русская салонная собака» (также fi, sv, es). Оговорка: у элемента нет утверждения P31. Q38263 (русская цветная болонка) — другая порода.",
+  "evidence": "https://www.wikidata.org/wiki/Q63237632",
+  "verified": "https://info.rkf.online/article/c35a7ec6-7c0d-56c1-9f03-4997051e2006"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Шьен партиколо а пуаль фризе",
+  "wikidata": "Q113957592",
+  "name_en": "Chien particolore à poil frisé",
+  "name_en_source": "https://info.rkf.online/article/fdce98b8-f195-5caf-8a74-1d539985f30d",
+  "reason": "Стандарт РКФ: «Шьен партиколор а пуаль фризе (Chien particolore à poil frisé)», Франция — английского названия в стандарте нет, взято название из стандарта. Q113957592: P31 порода собак, подпись fr «chien particolore à poil frisé», ru «Шьен партиколор а пуаль фризе»; подпись en в Wikidata — «Multi-Colored Poodle» (по заголовку шведской статьи).",
+  "evidence": "https://www.wikidata.org/wiki/Q113957592",
+  "verified": "https://info.rkf.online/article/fdce98b8-f195-5caf-8a74-1d539985f30d"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Караванная борзая",
+  "wikidata": "Q37670",
+  "name_en": "Caravan Hound",
+  "name_en_source": "https://info.rkf.online/article/f6eee8c5-6fb3-53f4-89d5-8b21b4968076",
+  "reason": "Стандарт РКФ: «Караванная борзая (Caravan Hound)», Индия, перевод стандарта Кеннел-клуба Индии. Q37670: P31 порода собак, enwiki «Mudhol Hound (also the Caravan Hound)… The KCI registers it as a Caravan Hound», frwiki «Caravan hound». Подпись en в Wikidata — «Mudhol Hound». Среди подсказок его не было.",
+  "evidence": "https://www.wikidata.org/wiki/Q37670",
+  "verified": "https://info.rkf.online/article/f6eee8c5-6fb3-53f4-89d5-8b21b4968076"
+ },
+ {
+  "type": "rkf-wd",
+  "rkf": "Южнорусская степная борзая",
+  "wikidata": "Q11312275",
+  "name_en": "South Russian Steppe Sighthound",
+  "name_en_source": "https://info.rkf.online/article/8e24f0f3-0d76-5189-b9ec-4c85789ebac6",
+  "reason": "Стандарт РКФ: «Южнорусская степная борзая (South Russian Steppe Sighthound) (Youzhnorusskaya Stepnaya Borzaya)». Q11312275: P31 порода собак, статьи только fi/ja/nb; fiwiki «Etelävenäjänvinttikoira (ven. южнорусская степная борзая)… признана РКФ, не признана FCI», псевдоним nb «Stepnaya Borzaya». Подписей en и ru у элемента нет. Q37678 (хортая борзая) — другая порода.",
+  "evidence": "https://fi.wikipedia.org/wiki/Etelävenäjänvinttikoira",
+  "verified": "https://info.rkf.online/article/8e24f0f3-0d76-5189-b9ec-4c85789ebac6"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-finnish-spitz",
+  "name_ru": "Финский шпиц",
+  "source": "https://ru.wikipedia.org/wiki/Финский_шпиц",
+  "reason": "Статья ruwiki «Финский шпиц (финская лайка; фин. Suomenpystykorva)» привязана к Q29195 (FCI 49).",
+  "verified": "https://ru.wikipedia.org/wiki/Финский_шпиц"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-belgian-shepherd-dog-tervueren",
+  "name_ru": "Тервюрен",
+  "source": "https://ru.wikipedia.org/wiki/Тервюрен_(порода_собак)",
+  "reason": "Перенаправление «Тервюрен (порода собак)» → «Бельгийская овчарка#Тервюрен»; подпись ru элемента Q38679 — «Тервюрен (порода собак)». Статья «Тервюрен» без уточнения — о городе.",
+  "verified": "https://info.rkf.online/article/4bc7f2bc-7e80-5857-a0ee-304abe42c448"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-german-spitz-giant-spitz",
+  "name_ru": "Большой шпиц",
+  "source": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8",
+  "reason": "Перенаправление «Гроссшпиц» → «Немецкий шпиц» (Großspitz = Giant Spitz FCI). Есть и перенаправления «Большой шпиц», «Большой немецкий шпиц». | правка проверки: В стандарте РКФ FCI 97 (02.02.2026) разновидность Giant Spitz названа «БОЛЬШОЙ ШПИЦ». «Гроссшпиц» — калька с немецкого: перенаправление в ruwiki есть, но в самой статье «Немецкий шпиц» слова нет. Официальное название — в name_ru, «Гроссшпиц» — в народные написания.",
+  "verified": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-german-spitz-medium-size-spitz",
+  "name_ru": "Средний шпиц",
+  "source": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8",
+  "reason": "Перенаправление «Миттельшпиц» → «Немецкий шпиц» (Mittelspitz = Medium size Spitz FCI). Есть и перенаправление «Средний шпиц». | правка проверки: В стандарте РКФ FCI 97 разновидность Medium size Spitz названа «СРЕДНИЙ ШПИЦ». «Миттельшпиц» — калька с немецкого, в тексте статьи ruwiki «Немецкий шпиц» отсутствует (только перенаправление) — в народные написания.",
+  "verified": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-german-spitz-miniature-spitz",
+  "name_ru": "Малый шпиц",
+  "source": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8",
+  "reason": "Перенаправление «Кляйншпиц» → «Немецкий шпиц»; запись привязана к Q38784 Kleinspitz (псевдоним «Miniature spitz»). Есть и перенаправления «Малый шпиц», «Малый немецкий шпиц». «Миниатюрный шпиц» по-русски — это цвергшпиц (померанский), поэтому не взято. | правка проверки: В стандарте РКФ FCI 97 разновидность Miniature Spitz названа «МИНИАТЮРНЫЙ (МАЛЫЙ) ШПИЦ» (отдельно от «той шпиц / померанский»). Брать «Малый шпиц»: «миниатюрным» в обиходе зовут померанского. «Кляйншпиц» — калька, только перенаправление в ruwiki — в народные написания.",
+  "verified": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-poodle-toy",
+  "name_ru": "Той-пудель",
+  "source": "https://ru.wikipedia.org/wiki/Той-пудель",
+  "reason": "Перенаправление «Той-пудель» → «Пудель»; в статье: «Той (англ. Toy) — ниже 28 см в холке».",
+  "verified": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-poodle-standard",
+  "name_ru": "Стандартный пудель",
+  "source": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d",
+  "reason": "Перенаправление «Королевский пудель» → «Пудель»; в статье: «Стандартный или большой, он же традиционно называется ещё королевским (фр. Grand) от 45 до 60 см». Название обиходное; перенаправлений «Большой пудель» и «Стандартный пудель» нет. | правка проверки: «Королевский пудель» — обиходное название (ruwiki: «Стандартный или большой, он же традиционно называется ещё королевским»). В стандарте РКФ FCI 172 разновидность Standard названа «Стандартный пудель: более 45 см и до 60 см». «Королевский пудель» и «Большой пудель» — в народные написания.",
+  "verified": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-swiss-hound-jura-hound",
+  "name_ru": "Юрская гончая",
+  "source": "https://ru.wikipedia.org/wiki/Юрская_гончая",
+  "reason": "Статья ruwiki «Юрская гончая (бруно) — … разновидность швейцарской гончей» (Q38038 Bruno Jura Hound).",
+  "verified": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-german-shepherd-dog-long-and-harsh-outer-coat",
+  "name_ru": "Длинношёрстная немецкая овчарка",
+  "source": "https://ru.wikipedia.org/wiki/Длинношёрстная_немецкая_овчарка",
+  "reason": "Перенаправление «Длинношёрстная немецкая овчарка» → «Немецкая овчарка»; в статье: «Различают разновидности со стандартной длиной шерсти и длинношёрстную».",
+  "verified": "https://info.rkf.online/article/abe3f859-72ae-5c60-a4d9-4602b1de08ad"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-st-bernard-long-haired",
+  "name_ru": "Длинношёрстный сенбернар",
+  "source": "https://ru.wikipedia.org/wiki/Длинношёрстный_сенбернар",
+  "reason": "Перенаправление «Длинношёрстный сенбернар» → «Сенбернар»; в статье: «Различают две разновидности: короткошёрстную и длинношёрстную».",
+  "verified": "https://info.rkf.online/article/5cbe161f-1eb1-5bcb-bc4e-3bed7df44a8b"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "CHL",
+  "wikidata": null,
+  "reason": "кандидат Q10666939 «chinchilla Persian» — окрасная разновидность перса (шведская статья называется «Shaded silver», чешская — «персидская шиншилла»); что это именно порода Chinchilla Longhair реестра SACC, страницы не подтверждают",
+  "evidence": "https://www.wikidata.org/wiki/Q10666939",
+  "verified": "https://www.wikidata.org/wiki/Q10666939"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "DLH",
+  "wikidata": "Q1203311",
+  "reason": "Deutsche Langhaarkatze: в немецкой Википедии «auch Deutsch Langhaar», порода признана WCF в 2012 году; P31 — порода кошек",
+  "evidence": "https://de.wikipedia.org/wiki/Deutsche_Langhaarkatze",
+  "verified": "https://de.wikipedia.org/wiki/Deutsche_Langhaarkatze"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SFL",
+  "wikidata": null,
+  "reason": "отдельного элемента Highland Fold нет: название — псевдоним элемента Scottish Fold Q42636, который уже стоит у строки SFS",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Highland%20Fold&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Highland%20Fold"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "MIL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Minuet Q6965006 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Minuet%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Minuet%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SRL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Selkirk Rex Q42642 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Selkirk%20Rex%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Selkirk%20Rex%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "ABL",
+  "wikidata": null,
+  "reason": "у WCF две строки «American Bobtail» (полудлинношёрстная ABL и короткошёрстная ABS), элемент Q7874 один и описывает породу целиком; отдан короткошёрстной строке ABS, отдельного элемента длинношёрстного варианта нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=American%20Bobtail%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://wcf.de/en/semi-longhair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "CAM",
+  "wikidata": null,
+  "reason": "элемента о длинношёрстной бенгальской (Cashmere) нет: в английской Википедии это раздел статьи Bengal cat, поиск «Cashmere Bengal» и «Bengal Longhair» пуст",
+  "evidence": "https://en.wikipedia.org/wiki/Bengal_cat",
+  "verified": "https://en.wikipedia.org/wiki/Bengal_cat"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "TIF",
+  "wikidata": null,
+  "reason": "Tiffanie Q7986 — это азиатская полудлинношёрстная (строка ALH); статья Tiffanie прямо отделяет от неё «Tiffany» новозеландского NZCF — длинношёрстную бурму; Chantilly-Tiffany Q392693 — другая, североамериканская порода; своего элемента у длинношёрстной бурмы нет",
+  "evidence": "https://en.wikipedia.org/wiki/Tiffanie",
+  "verified": "https://en.wikipedia.org/wiki/Tiffanie"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "CLX",
+  "wikidata": "Q2933986",
+  "reason": "Californian rex: во французской Википедии — «разновидность корниш-рекса с полудлинной шерстью», P31 — порода кошек; в Wikidata есть дубль без статей Q25456918 «California Rex»",
+  "evidence": "https://fr.wikipedia.org/wiki/Californian_rex",
+  "verified": "https://fr.wikipedia.org/wiki/Californian_rex"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "JBL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Japanese Bobtail Q42673 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Japanese%20Bobtail%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Japanese%20Bobtail%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "KAL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Karelian Bobtail Q4214935 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Karelian%20Bobtail%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Karelian%20Bobtail%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "KBL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Kurilian Bobtail Q7338 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Kurilian%20Bobtail%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Kurilian%20Bobtail%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "LPL",
+  "wikidata": null,
+  "reason": "общий элемент LaPerm Q42639 отдан основной строке LPS «La Perm»; своего элемента у длинношёрстного варианта нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=LaPerm%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=LaPerm%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "POL",
+  "wikidata": null,
+  "reason": "элемента о полидактильном мейн-куне нет; Q42659 Maine Coon стоит у строки MCO",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Maine%20Coon%20Polydactyl&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Maine%20Coon%20Polydactyl"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "MNL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Munchkin Q686698 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Munchkin%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Munchkin%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "PXL",
+  "wikidata": null,
+  "reason": "общий элемент Pixie-bob Q42693 отдан основной строке PXS «Pixiebob»; своего элемента у длинношёрстного варианта нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Pixiebob%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Pixiebob%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SBI",
+  "wikidata": "Q42563",
+  "reason": "Birman cat: псевдоним «Sacred Cat of Burma», в английской Википедии «Birman, also called the Sacred Cat of Burma»; P31 — порода кошек",
+  "evidence": "https://en.wikipedia.org/wiki/Birman",
+  "verified": "https://www.wikidata.org/wiki/Q42563"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SIB",
+  "wikidata": "Q42630",
+  "reason": "строка WCF объединяет сибирскую и невскую маскарадную; основная порода строки — сибирская (Q42630). Невская маскарадная Q42599 — отдельный элемент, этой записи не присвоен",
+  "evidence": "https://en.wikipedia.org/wiki/Siberian_cat",
+  "verified": "https://www.wikidata.org/wiki/Q42630"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "URL",
+  "wikidata": null,
+  "reason": "своего элемента у варианта по длине шерсти в Wikidata нет (поиск пуст, в выгрузке пород кошек его нет); общий элемент породы Ural rex Q42706 относится к основной строке",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ural%20Rex%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Ural%20Rex%20Longhair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "ABS",
+  "wikidata": "Q7874",
+  "reason": "American Bobtail: элемент описывает породу целиком («both short- and long-haired coats»); у WCF две одноимённые строки, по правилу общий элемент отдан короткошёрстной (ABS), полудлинношёрстной ABL — null",
+  "evidence": "https://en.wikipedia.org/wiki/American_Bobtail",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "APS",
+  "wikidata": null,
+  "reason": "общий элемент Aphrodite's Giant Q5200515 уже стоит у строки APL «Aphrodite's Giant»; своего элемента у короткошёрстного варианта нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Aphrodite%27s%20Giant%20Shorthair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Aphrodite%27s%20Giant%20Shorthair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "AZT",
+  "wikidata": null,
+  "reason": "элемента о породе Aztec (GCCF, оцикет с рисунком классический табби) нет: в английской Википедии это раздел статьи Ocicat, поиск пуст",
+  "evidence": "https://en.wikipedia.org/wiki/Ocicat",
+  "verified": "https://en.wikipedia.org/wiki/Ocicat"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "BSH",
+  "wikidata": "Q29280",
+  "reason": "Brazilian Shorthair — та же порода в другом написании (Brasilian); P31 — порода кошек, есть статья в русской Википедии",
+  "evidence": "https://www.wikidata.org/wiki/Q29280",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "AMB",
+  "wikidata": "Q2928526",
+  "reason": "American burmese: французская статья «Burmese américain» — бурма американского типа; P31 — порода кошек",
+  "evidence": "https://fr.wikipedia.org/wiki/Burmese_am%C3%A9ricain",
+  "verified": "https://fr.wikipedia.org/wiki/Burmese_am%C3%A9ricain"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "BUR",
+  "wikidata": "Q2928528",
+  "reason": "European Burmese: французская статья «Burmese anglais ou burmese européen»; P31 — порода кошек. Общий элемент Burmese Q42573 (обе линии) не присвоен ни одной из двух строк WCF",
+  "evidence": "https://fr.wikipedia.org/wiki/Burmese_anglais",
+  "verified": "https://fr.wikipedia.org/wiki/Burmese_anglais"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "KAN",
+  "wikidata": "Q1525291",
+  "reason": "в Wikidata два элемента-дубля о канаани: Q1525291 (немецкая и русская статьи, P31 — порода кошек) и Q125490258 (английская статья). Взят более старый, с русской статьёй «Канаани (порода кошек)», где сказано о регистрации в WCF",
+  "evidence": "https://ru.wikipedia.org/wiki/Канаани_(порода_кошек)",
+  "verified": "https://www.wikidata.org/wiki/Q1525291"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "LPS",
+  "wikidata": "Q42639",
+  "reason": "строка «La Perm» — сама порода (рядом отдельная «LaPerm Longhair»), общий элемент LaPerm отдан ей; P31 — порода кошек",
+  "evidence": "https://www.wikidata.org/wiki/Q42639",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "PXS",
+  "wikidata": "Q42693",
+  "reason": "строка «Pixiebob» — сама порода (рядом отдельная «Pixiebob Longhair»), общий элемент Pixie-bob отдан ей; P31 — порода кошек",
+  "evidence": "https://www.wikidata.org/wiki/Q42693",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SSS",
+  "wikidata": null,
+  "reason": "отдельного элемента Scottish Straight нет: название находится только как псевдоним Scottish Fold Q42636 (строка SFS); British Longhair Q29268 — другая порода",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Scottish%20Straight&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Scottish%20Straight"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "TRA",
+  "wikidata": null,
+  "reason": "элемента о породе Transylvanian в Wikidata не нашлось",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Transylvanian%20cat&language=en&format=json&limit=7",
+  "verified": "https://wcf.de/pdf-en/breed/TRA_en.pdf"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "COS",
+  "wikidata": "Q4115865",
+  "reason": "Colorpoint Shorthair: в английской Википедии — «recognised by the WCF under the name Colourpoint Shorthair»; P31 — порода кошек",
+  "evidence": "https://en.wikipedia.org/wiki/Colorpoint_Shorthair",
+  "verified": "https://en.wikipedia.org/wiki/Colorpoint_Shorthair"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "HAV",
+  "wikidata": "Q42645",
+  "reason": "строка WCF объединяет Havana, Havana Brown и Suffolk; основная порода строки — гавана (Havana Brown Q42645). Suffolk Q132158203 — отдельный элемент (порода GCCF), этой записи не присвоен",
+  "evidence": "https://en.wikipedia.org/wiki/Havana_Brown",
+  "verified": "https://wcf.de/en/siam-ori-en/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "KJA",
+  "wikidata": null,
+  "reason": "элемента о породе Konja в Wikidata не нашлось (под этим названием только деревня, фамилия и др.)",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Konja&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/wiki/Q41730732"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "TOL",
+  "wikidata": null,
+  "reason": "кандидат Q31173854 «Tibetan cat» не подтверждён: у элемента нет P31 «порода кошек», а статьи (индонезийская, корейская) не называют его длинношёрстной тонкинской; общий Tonkinese Q42726 стоит у строки TON",
+  "evidence": "https://www.wikidata.org/wiki/Q31173854",
+  "verified": "https://id.wikipedia.org/wiki/Kucing_tibetan"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "TOB",
+  "wikidata": "Q30595152",
+  "reason": "Toybob: та же порода (русская статья «Скиф-той-боб (Той-боб, тойбоб…)»); P31 — порода кошек",
+  "evidence": "https://en.wikipedia.org/wiki/Toybob",
+  "verified": "https://wcf.de/pdf-en/breed/WCF_Breed_standard_ToyBob.pdf"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "BLH",
+  "wikidata": "Q29268",
+  "reason": "British Longhair — точное совпадение с названием строки; P31 — порода кошек",
+  "evidence": "https://www.wikidata.org/wiki/Q29268",
+  "verified": "https://www.wikidata.org/wiki/Q29268"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "SSL",
+  "wikidata": null,
+  "reason": "«Highland Straight» у Q29268 — лишь псевдоним британской длинношёрстной; WCF считает Highland Straight (Scottish Straight LH) отдельной породой, своего элемента у неё нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Highland%20Straight&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&type=item&format=json&search=Highland%20Straight"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "ACS",
+  "wikidata": "Q7960",
+  "reason": "строка «American Curl» — сама порода (рядом отдельная «American Curl Longhair»), общий элемент отдан ей; P31 — порода кошек",
+  "evidence": "https://www.wikidata.org/wiki/Q7960",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "ACL",
+  "wikidata": null,
+  "reason": "«American Curl Longhair» — только псевдоним общего элемента Q7960, который отдан строке ACS; своего элемента у длинношёрстного варианта нет",
+  "evidence": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=American%20Curl%20Longhair&language=en&format=json&limit=7",
+  "verified": "https://www.wikidata.org/wiki/Q7960"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "ALH",
+  "wikidata": "Q7986",
+  "reason": "Tiffanie: в английской Википедии — «registered under the name Tiffanie or within the Asian Group as Tiffanie or Asian Longhair», признание GCCF, LOOF, SACC совпадает со строкой ALH; P31 — порода кошек",
+  "evidence": "https://en.wikipedia.org/wiki/Tiffanie",
+  "verified": "https://en.wikipedia.org/wiki/Tiffanie"
+ },
+ {
+  "type": "wcf-wd",
+  "ems": "BML",
+  "wikidata": null,
+  "reason": "по статье Tiffanie, Burmilla Longhair (ACF) — отдельная разновидность только серебристых и золотых окрасов, «distinctly different» от Tiffanie; Q7986 отдан строке ALH, своего элемента нет (Q19724057 Australian Tiffanie — без P31 и под другим названием)",
+  "evidence": "https://en.wikipedia.org/wiki/Tiffanie",
+  "verified": "https://en.wikipedia.org/wiki/Tiffanie"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "BUR",
+  "fife": "BUR",
+  "reason": "в таблице WCF строка «Burmese European — BUR» отмечена как признанная FIFE, а «Burmese American — AMB» — нет: бурма FIFe — европейского типа",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://fifeweb.org/wp-content/uploads/2023/10/BUR.pdf"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "KKH",
+  "fife": "EUR",
+  "reason": "в таблице WCF у строки «Celtic / European Shorthair — KKH» прямо указано «FIFE (EUR)»",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "EXO",
+  "fife": "EXO",
+  "reason": "та же порода: «Exotic» у FIFe — «Exotic Shorthair» у WCF (признана всеми, код совпадает)",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://fifeweb.org/cats/breeds/"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "KBS",
+  "fife": "KBS",
+  "reason": "та же порода в другом написании: «Kurilean Bobtail Shorthair» у FIFe — «Kurilian Bobtail» (короткошёрстная строка, признание FIFE) у WCF; длинношёрстная у обеих — KBL",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://fifeweb.org/cats/breeds/"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "LPS",
+  "fife": "LPS",
+  "reason": "«LaPerm Shorthair» у FIFe — строка «La Perm» (короткошёрстная группа) у WCF; длинношёрстная у обеих — LPL",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://fifeweb.org/cats/breeds/"
+ },
+ {
+  "type": "fife-wcf",
+  "ems": "SPH",
+  "fife": "SPH",
+  "reason": "та же порода: «Sphynx» у FIFe — «Canadian Sphynx» у WCF (признана всеми, код совпадает); донской сфинкс у FIFe идёт отдельно как DSP",
+  "evidence": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+  "verified": "https://fifeweb.org/wp-content/uploads/2023/10/SPH.pdf"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-american-curl",
+  "name_ru": "Американский кёрл",
+  "source": "https://ru.wikipedia.org/wiki/Американский_кёрл",
+  "reason": "статья русской Википедии об этой породе (элемент Q7960)",
+  "verified": "https://ru.wikipedia.org/wiki/Американский_кёрл"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-brasilian-shorthair",
+  "name_ru": "Бразильская короткошёрстная кошка",
+  "source": "https://ru.wikipedia.org/wiki/Бразильская_короткошёрстная_кошка",
+  "reason": "статья русской Википедии об этой породе (элемент Q29280)",
+  "verified": "https://ru.wikipedia.org/wiki/Бразильская_короткошёрстная_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-british-longhair",
+  "name_ru": "Британская длинношёрстная кошка",
+  "source": "https://ru.wikipedia.org/wiki/Британская_длинношёрстная_кошка",
+  "reason": "статья русской Википедии об этой породе (элемент Q29268)",
+  "verified": "https://ru.wikipedia.org/wiki/Британская_длинношёрстная_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-ceylon",
+  "name_ru": "Цейлонская кошка",
+  "source": "https://ru.wikipedia.org/wiki/Цейлонская_кошка",
+  "reason": "статья русской Википедии об этой породе; привязана к элементу-дублю Q60972861 (тот же идентификатор Google, что у Q2947192 записи)",
+  "verified": "https://ru.wikipedia.org/wiki/Цейлонская_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-havana",
+  "name_ru": "Гавана",
+  "source": "https://ru.wikipedia.org/wiki/Гавана_(порода_кошек)",
+  "reason": "статья «Гавана (порода кошек)» (элемент Q42645), заголовок без уточнения в скобках; русская подпись элемента — «Гавана»",
+  "verified": "https://ru.wikipedia.org/wiki/Гавана_(порода_кошек)"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-highland-fold",
+  "name_ru": "Хайленд-фолд",
+  "source": "https://ru.wikipedia.org/wiki/Хайленд-фолд",
+  "reason": "перенаправление русской Википедии с названия породы на «Шотландская вислоухая кошка», в статье — «Highland Fold (хайленд-фолд)»",
+  "verified": "https://ru.wikipedia.org/wiki/Шотландская_вислоухая_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-kanaani",
+  "name_ru": "Канаани",
+  "source": "https://ru.wikipedia.org/wiki/Канаани_(порода_кошек)",
+  "reason": "статья «Канаани (порода кошек)» (элемент Q1525291), заголовок без уточнения в скобках; «Канаани» — перенаправление на неё",
+  "verified": "https://ru.wikipedia.org/wiki/Канаани_(порода_кошек)"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-la-perm",
+  "name_ru": "Лаперм",
+  "source": "https://ru.wikipedia.org/wiki/Лаперм",
+  "reason": "статья русской Википедии об этой породе (элемент Q42639)",
+  "verified": "https://ru.wikipedia.org/wiki/Лаперм"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-pixiebob",
+  "name_ru": "Пиксибоб",
+  "source": "https://ru.wikipedia.org/wiki/Пиксибоб",
+  "reason": "статья русской Википедии об этой породе (элемент Q42693); русская подпись элемента — «Пикси-боб»",
+  "verified": "https://ru.wikipedia.org/wiki/Пиксибоб"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-sacred-birman",
+  "name_ru": "Бирманская кошка",
+  "source": "https://ru.wikipedia.org/wiki/Бирманская_кошка",
+  "reason": "статья русской Википедии об этой породе (элемент Q42563); «Священная бирма» — перенаправление на неё",
+  "verified": "https://ru.wikipedia.org/wiki/Бирманская_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-scottish-straight",
+  "name_ru": "Шотландская прямоухая кошка",
+  "source": "https://ru.wikipedia.org/wiki/Шотландская_прямоухая_кошка",
+  "reason": "перенаправление русской Википедии с названия породы на «Шотландская вислоухая кошка» (там же перенаправление «Скоттиш-страйт»); в статье — «шотландские прямоухие, или скоттиш-страйт (Scottish Straight)»",
+  "verified": "https://ru.wikipedia.org/wiki/Шотландская_вислоухая_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-siberian",
+  "name_ru": "Сибирская кошка",
+  "source": "https://ru.wikipedia.org/wiki/Сибирская_кошка",
+  "reason": "статья русской Википедии об этой породе (элемент Q42630)",
+  "verified": "https://ru.wikipedia.org/wiki/Сибирская_кошка"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-toy-bob",
+  "name_ru": "Скиф-той-боб",
+  "source": "https://ru.wikipedia.org/wiki/Скиф-той-боб",
+  "reason": "статья русской Википедии об этой породе (элемент Q30595152), в ней же названия «Той-боб, тойбоб»",
+  "verified": "https://ru.wikipedia.org/wiki/Скиф-той-боб"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q7308",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Serengeti",
+  "reason": "Порода TICA (регистрируется, рабочий стандарт; статус новой породы, не чемпионский); в наборе нет",
+  "evidence": "https://en.wikipedia.org/wiki/Serengeti_cat",
+  "verified": "https://web.archive.org/web/20261124125709/https://tica.org/breed/serengeti/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q7957",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: природный ландрас Кикладских островов; ни одна фелинологическая организация не признала, стандарта нет",
+  "evidence": "https://en.wikipedia.org/wiki/Aegean_cat",
+  "verified": "https://en.wikipedia.org/wiki/Aegean_cat"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q7960",
+  "decision": "same",
+  "same_as": "cat-american-curl",
+  "name_en": null,
+  "reason": "Американский кёрл; элемент описывает породу целиком (обе длины шерсти), в наборе две строки WCF — привязка к основной (ACS), длинношёрстная cat-american-curl-longhair остаётся без своего элемента",
+  "evidence": "https://ru.wikipedia.org/wiki/Американский_кёрл",
+  "verified": "https://www.wikidata.org/wiki/Q7960"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q9667",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "помесь: дизайнерская сфинкс × манчкин; в TICA только экспериментальная регистрация, окончательно не признана никем",
+  "evidence": "https://ru.wikipedia.org/wiki/Бамбино_(порода_кошек)",
+  "verified": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q12648",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: беспородная короткошёрстная кошка",
+  "evidence": "https://ru.wikipedia.org/wiki/Домашняя_короткошёрстная_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q12648"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q21074",
+  "decision": "same",
+  "same_as": "dog-abruzzes-and-maremma-shepherd-dog",
+  "name_en": null,
+  "reason": "FCI 201 (номер в Wikidata), Италия",
+  "evidence": "https://www.wikidata.org/wiki/Q21074",
+  "verified": "https://www.wikidata.org/wiki/Q21074"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q29170",
+  "decision": "same",
+  "same_as": "dog-korea-jindo-dog",
+  "name_en": null,
+  "reason": "FCI 334 (номер в Wikidata), Корея",
+  "evidence": "https://www.wikidata.org/wiki/Q29170",
+  "verified": "https://www.wikidata.org/wiki/Q29170"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q29174",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Pungsan dog",
+  "reason": "Национальная порода КНДР (памятник природы с 1956), проводятся породные выставки",
+  "evidence": "https://en.wikipedia.org/wiki/Pungsan_dog",
+  "verified": "https://web.archive.org/web/20160304133806/http://www.kkc.or.kr/breeder/standard_info.php?idx=89"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q29195",
+  "decision": "same",
+  "same_as": "dog-finnish-spitz",
+  "name_en": null,
+  "reason": "FCI 49 (номер в Wikidata), Suomenpystykorva",
+  "evidence": "https://www.wikidata.org/wiki/Q29195",
+  "verified": "https://www.wikidata.org/wiki/Q29195"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q29268",
+  "decision": "same",
+  "same_as": "cat-british-longhair",
+  "name_en": null,
+  "reason": "Британская длинношёрстная = WCF BLH British Longhair (алиас «Highland Straight» в Wikidata ошибочен — это шотландская прямоухая длинношёрстная)",
+  "evidence": "https://ru.wikipedia.org/wiki/Британская_длинношёрстная_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q29268"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q29280",
+  "decision": "same",
+  "same_as": "cat-brasilian-shorthair",
+  "name_en": null,
+  "reason": "Бразильская короткошёрстная = WCF BSH «Brasilian Shorthair» (признана WCF в 1998)",
+  "evidence": "https://en.wikipedia.org/wiki/Brazilian_Shorthair",
+  "verified": "https://wcf.de/en/shorthair/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37464",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: деревенские собаки-парии Малайзии; Малайзийская кинологическая ассоциация заявила, что это не порода",
+  "evidence": "https://en.wikipedia.org/wiki/Telomian",
+  "verified": "https://en.wikipedia.org/wiki/Telomian"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37482",
+  "decision": "same",
+  "same_as": "dog-medium-sized-anglo-french-hound",
+  "name_en": null,
+  "reason": "FCI 325 (номер в Wikidata), Anglo-Français de Petite Vénerie",
+  "evidence": "https://www.wikidata.org/wiki/Q37482",
+  "verified": "https://www.wikidata.org/wiki/Q37482"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37489",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Alapaha Blue Blood Bulldog",
+  "reason": "Американская порода бульдогов",
+  "evidence": "https://en.wikipedia.org/wiki/Alapaha_Blue_Blood_Bulldog",
+  "verified": "https://www.ukcdogs.com/alapaha-blue-blood-bulldog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37534",
+  "decision": "same",
+  "same_as": "dog-american-akita",
+  "name_en": null,
+  "reason": "FCI 344 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q37534",
+  "verified": "https://www.wikidata.org/wiki/Q37534"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37541",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Anatolian Shepherd Dog",
+  "reason": "сомнение: в Wikidata у элемента номер FCI 331 — это запись dog-kangal-shepherd-dog, она уже привязана к Q38508 (Kangal Shepherd Dog); под названием Anatolian Shepherd Dog породу ведёт AKC — одна это порода или две, источники расходятся | правка проверки: Признанная порода пропущена: AKC ведёт Anatolian Shepherd Dog (код AKC в Wikidata), а UKC и Dogs Australia перечисляют её отдельно от кангала (у UKC — «Anatolian Shepherd» и «Kangal Dog» двумя стандартами); enwiki: «Anatolian Shepherd Dog is the name used in the United States…», американская линия от кангалов и акбашей. Номер FCI 331 у элемента в Wikidata ошибочен для этой задачи: FCI 331 — KANGAL SHEPHERD DOG (РКФ: «Кангальская овчарка»), запись уже привязана к Q38508. Если набор следует только FCI/РКФ — оставить skip и добавить «Anatolian Shepherd Dog / Анатолийская овчарка» в написания dog-kangal-shepherd-dog.",
+  "evidence": "https://ru.wikipedia.org/wiki/Анатолийская_овчарка",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37572",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Perro Majorero",
+  "reason": "Испанская порода, признана RSCE в 1994 и королевским указом в 2001",
+  "evidence": "https://en.wikipedia.org/wiki/Perro_Majorero",
+  "verified": "https://www.rsce.es/razas-espanolas/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37578",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "American English Coonhound",
+  "reason": "Порода AKC и UKC",
+  "evidence": "https://en.wikipedia.org/wiki/American_English_Coonhound",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37579",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Blue Lacy",
+  "reason": "Американская рабочая порода, официальная порода штата Техас",
+  "evidence": "https://en.wikipedia.org/wiki/Blue_Lacy",
+  "verified": "https://capitol.texas.gov/tlodocs/79R/billtext/html/HC00108F.htm"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37612",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "American Pit Bull Terrier",
+  "reason": "Порода UKC и ADBA",
+  "evidence": "https://en.wikipedia.org/wiki/American_Pit_Bull_Terrier",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37656",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: исчезла в 1960-х",
+  "evidence": "https://ru.wikipedia.org/wiki/Брак_Дюпюи",
+  "verified": "https://en.wikipedia.org/wiki/Braque_Dupuy"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37676",
+  "decision": "same",
+  "same_as": "dog-majorca-mastiff",
+  "name_en": null,
+  "reason": "FCI 249 (номер в Wikidata): ка-де-бо = Perro Dogo Mallorquín",
+  "evidence": "https://www.wikidata.org/wiki/Q37676",
+  "verified": "https://www.wikidata.org/wiki/Q37676"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37699",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "American Eskimo Dog",
+  "reason": "Порода AKC, UKC, CKC",
+  "evidence": "https://ru.wikipedia.org/wiki/Американская_эскимосская_собака",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37721",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Carolina Dog",
+  "reason": "Порода UKC (стандарт с 1996), в AKC FSS с 2017",
+  "evidence": "https://en.wikipedia.org/wiki/Carolina_Dog",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37722",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Chinook",
+  "reason": "Американская ездовая порода начала XX века, есть в каталоге AKC (идентификатор AKC в Wikidata)",
+  "evidence": "https://en.wikipedia.org/wiki/Chinook_(dog_breed)",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37766",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: группа из шести пород енотовых гончих",
+  "evidence": "https://ru.wikipedia.org/wiki/Енотовые_гончие",
+  "verified": "https://en.wikipedia.org/wiki/Coonhound"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37786",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: общий элемент двух пород FCI — 138 (Q16039619) и 141 (Q10345998, запись dog-long-haired-pyrenean-sheepdog)",
+  "evidence": "https://www.wikidata.org/wiki/Q37786",
+  "verified": "https://www.wikidata.org/wiki/Q37786"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37811",
+  "decision": "same",
+  "same_as": "dog-german-wire-haired-pointing-dog",
+  "name_en": null,
+  "reason": "FCI 98 (номер в Wikidata): дратхаар = Deutsch Drahthaar",
+  "evidence": "https://www.wikidata.org/wiki/Q37811",
+  "verified": "https://www.wikidata.org/wiki/Q37811"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37830",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "English Shepherd",
+  "reason": "Порода UKC",
+  "evidence": "https://ru.wikipedia.org/wiki/Английская_овчарка",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37834",
+  "decision": "same",
+  "same_as": "dog-deutsch-langhaar",
+  "name_en": null,
+  "reason": "FCI 117 (номер в Wikidata): немецкий лангхаар",
+  "evidence": "https://www.wikidata.org/wiki/Q37834",
+  "verified": "https://www.wikidata.org/wiki/Q37834"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q37848",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Boykin Spaniel",
+  "reason": "Американская порода, есть в каталоге AKC (идентификатор AKC в Wikidata); порода-символ Южной Каролины",
+  "evidence": "https://en.wikipedia.org/wiki/Boykin_Spaniel",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38027",
+  "decision": "same",
+  "same_as": "dog-little-lion-dog",
+  "name_en": null,
+  "reason": "FCI 233 (номер в Wikidata): лёвхен = Petit Chien Lion",
+  "evidence": "https://www.wikidata.org/wiki/Q38027",
+  "verified": "https://www.wikidata.org/wiki/Q38027"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38038",
+  "decision": "same",
+  "same_as": "dog-swiss-hound-jura-hound",
+  "name_en": null,
+  "reason": "Юрская гончая (бруно) — разновидность швейцарской гончей FCI 59 «Jura Hound»; тип сент-юбер (Q11314828), вероятно, исчез",
+  "evidence": "https://ru.wikipedia.org/wiki/Юрская_гончая",
+  "verified": "https://en.wikipedia.org/wiki/Bruno_Jura_Hound"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38132",
+  "decision": "same",
+  "same_as": "dog-king-charles-spaniel",
+  "name_en": null,
+  "reason": "FCI 128 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q38132",
+  "verified": "https://www.wikidata.org/wiki/Q38132"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38152",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Alaskan Klee Kai",
+  "reason": "Американская порода шпицеобразных 1970-х годов, есть в каталоге AKC (идентификатор AKC в Wikidata)",
+  "evidence": "https://en.wikipedia.org/wiki/Alaskan_Klee_Kai",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38156",
+  "decision": "same",
+  "same_as": "dog-brittany-spaniel",
+  "name_en": null,
+  "reason": "FCI 95 (номер в Wikidata): Épagneul Breton",
+  "evidence": "https://www.wikidata.org/wiki/Q38156",
+  "verified": "https://www.wikidata.org/wiki/Q38156"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38168",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Olde English Bulldogge",
+  "reason": "Порода UKC с 2014",
+  "evidence": "https://en.wikipedia.org/wiki/Olde_English_Bulldogge",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38189",
+  "decision": "same",
+  "same_as": "dog-irish-glen-of-imaal-terrier",
+  "name_en": null,
+  "reason": "FCI 302 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q38189",
+  "verified": "https://www.wikidata.org/wiki/Q38189"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38192",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: помесь мастифа и анатолийской овчарки, признана только Continental Kennel Club; статьи в английской Википедии нет",
+  "evidence": "https://ru.wikipedia.org/wiki/Американский_мастиф",
+  "verified": "https://ru.wikipedia.org/wiki/Американский_мастиф"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38217",
+  "decision": "same",
+  "same_as": "dog-polish-hound",
+  "name_en": null,
+  "reason": "FCI 52 (номер в Wikidata): Ogar Polski (не путать с Gończy Polski FCI 354, Q38051)",
+  "evidence": "https://www.wikidata.org/wiki/Q38217",
+  "verified": "https://www.wikidata.org/wiki/Q38217"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38219",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Armenian Gampr",
+  "reason": "Аборигенная порода Армении, стандарт 1990-х, признана IKU в 2011",
+  "evidence": "https://en.wikipedia.org/wiki/Armenian_Gampr",
+  "verified": "https://en.wikipedia.org/wiki/Armenian_Gampr"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38312",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Rajapalayam",
+  "reason": "Индийская аборигенная порода борзых (почтовая марка 2005, сохранением занимается и KCI); по русской статье, кинологическими организациями формально не признана, стандарт разрабатывается",
+  "evidence": "https://en.wikipedia.org/wiki/Rajapalayam_dog",
+  "verified": "https://www.tribuneindia.com/news/nation/a-first-nbagr-registers-three-dog-breeds-188629"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38322",
+  "decision": "same",
+  "same_as": "dog-bull-terrier",
+  "name_en": null,
+  "reason": "FCI 11 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q38322",
+  "verified": "https://www.wikidata.org/wiki/Q38322"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38394",
+  "decision": "same",
+  "same_as": "dog-hungarian-hound-transylvanian-scent-hound",
+  "name_en": null,
+  "reason": "FCI 241 (номер в Wikidata): Erdélyi Kopó",
+  "evidence": "https://www.wikidata.org/wiki/Q38394",
+  "verified": "https://www.wikidata.org/wiki/Q38394"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38425",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Huntaway",
+  "reason": "Порода Новой Зеландии, признана NZKC в 2013",
+  "evidence": "https://en.wikipedia.org/wiki/Huntaway",
+  "verified": "https://en.wikipedia.org/wiki/Huntaway"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38431",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Rat Terrier",
+  "reason": "Порода AKC и UKC",
+  "evidence": "https://en.wikipedia.org/wiki/Rat_Terrier",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38452",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Karakachan Dog",
+  "reason": "Признана породой в Болгарии в 2005 (стандарт 1991)",
+  "evidence": "https://en.wikipedia.org/wiki/Karakachan_dog",
+  "verified": "https://en.wikipedia.org/wiki/Karakachan_dog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38503",
+  "decision": "same",
+  "same_as": "dog-italian-sighthound",
+  "name_en": null,
+  "reason": "FCI 200 (номер в Wikidata): левретка = Piccolo Levriero Italiano",
+  "evidence": "https://www.wikidata.org/wiki/Q38503",
+  "verified": "https://www.wikidata.org/wiki/Q38503"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38510",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: исторические помеси бульдогов с терьерами (группа), предки нынешних пород",
+  "evidence": "https://en.wikipedia.org/wiki/Bull_and_terrier",
+  "verified": "https://en.wikipedia.org/wiki/Bull_and_terrier"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38550",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: последних собак видели в 1930-х",
+  "evidence": "https://ru.wikipedia.org/wiki/Английский_водяной_спаниель",
+  "verified": "https://en.wikipedia.org/wiki/English_Water_Spaniel"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38584",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: вторично одичавшая собака (спорный таксон)",
+  "evidence": "https://ru.wikipedia.org/wiki/Динго",
+  "verified": "https://en.wikipedia.org/wiki/Dingo"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38638",
+  "decision": "same",
+  "same_as": "dog-istrian-short-haired-hound",
+  "name_en": null,
+  "reason": "FCI 151 (номер в Wikidata): Istarski Kratkodlaki Gonič; русская статья описывает и жесткошёрстную (FCI 152), но элемент — короткошёрстная",
+  "evidence": "https://www.wikidata.org/wiki/Q38638",
+  "verified": "https://www.wikidata.org/wiki/Q38638"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38653",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Basque Shepherd Dog",
+  "reason": "Признана RSCE в 1996 и правительством Испании в 2001",
+  "evidence": "https://en.wikipedia.org/wiki/Basque_Shepherd_Dog",
+  "verified": "https://www.rsce.es/razas-espanolas/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38679",
+  "decision": "same",
+  "same_as": "dog-belgian-shepherd-dog-tervueren",
+  "name_en": null,
+  "reason": "Тервюрен — разновидность бельгийской овчарки FCI 15",
+  "evidence": "https://www.wikidata.org/wiki/Q38679",
+  "verified": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38716",
+  "decision": "same",
+  "same_as": "dog-nederlandse-kooikerhondje",
+  "name_en": null,
+  "reason": "FCI 314 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q38716",
+  "verified": "https://www.wikidata.org/wiki/Q38716"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38787",
+  "decision": "same",
+  "same_as": "dog-fox-terrier-smooth",
+  "name_en": null,
+  "reason": "FCI 12 (номер в Wikidata): гладкошёрстный фокстерьер. Запись сейчас привязана к Q39220 — это общий элемент «Fox Terrier» (обе породы), точный элемент — этот",
+  "evidence": "https://www.wikidata.org/wiki/Q38787",
+  "verified": "https://www.wikidata.org/wiki/Q38787"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38800",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Patterdale Terrier",
+  "reason": "Порода UKC с 1995",
+  "evidence": "https://en.wikipedia.org/wiki/Patterdale_Terrier",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38803",
+  "decision": "same",
+  "same_as": "dog-norwegian-elkhound-grey",
+  "name_en": null,
+  "reason": "FCI 242 (номер в Wikidata): Norsk Elghund Grå",
+  "evidence": "https://www.wikidata.org/wiki/Q38803",
+  "verified": "https://www.wikidata.org/wiki/Q38803"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38819",
+  "decision": "same",
+  "same_as": "dog-hungarian-short-haired-pointer-vizsla",
+  "name_en": null,
+  "reason": "FCI 57 (номер в Wikidata): венгерская короткошёрстная выжла",
+  "evidence": "https://www.wikidata.org/wiki/Q38819",
+  "verified": "https://www.wikidata.org/wiki/Q38819"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38869",
+  "decision": "same",
+  "same_as": "dog-wire-haired-pointing-griffon-korthals",
+  "name_en": null,
+  "reason": "FCI 107 (номер в Wikidata): гриффон Кортальса",
+  "evidence": "https://www.wikidata.org/wiki/Q38869",
+  "verified": "https://www.wikidata.org/wiki/Q38869"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38884",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: дикая (одичавшая) собака Новой Гвинеи, родственная динго",
+  "evidence": "https://ru.wikipedia.org/wiki/Новогвинейская_поющая_собака",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38889",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: общий элемент трёх пород FCI 80, 81, 82 («Малые бельгийские собаки»); для FCI 80 и 81 есть отдельные элементы Q26272045 и Q38055",
+  "evidence": "https://ru.wikipedia.org/wiki/Малые_бельгийские_собаки",
+  "verified": "https://www.wikidata.org/wiki/Q38889"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38945",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: беспородная собака",
+  "evidence": "https://ru.wikipedia.org/wiki/Беспородная_собака",
+  "verified": "https://en.wikipedia.org/wiki/Mongrel"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38948",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Kunming Dog",
+  "reason": "Китайская служебная порода, утверждена в 1988 | правка проверки: Порода служебная, с государственным утверждением: enwiki — в 1988 прошла проверку министерского уровня «and was formally named the „Kunming Dog“»; кеннел-клубами не признана. Официальное название — «Kunming Dog» (заголовок enwiki «Kunming dog»); «Kunming wolfdog» — подпись Wikidata и обиходный вариант.",
+  "evidence": "https://en.wikipedia.org/wiki/Kunming_dog",
+  "verified": "https://en.wikipedia.org/wiki/Kunming_dog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q38961",
+  "decision": "same",
+  "same_as": "dog-norwegian-elkhound-black",
+  "name_en": null,
+  "reason": "FCI 268 (номер в Wikidata): Norsk Elghund Sort",
+  "evidence": "https://www.wikidata.org/wiki/Q38961",
+  "verified": "https://www.wikidata.org/wiki/Q38961"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39113",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "помесь: волкоподобные помеси овчарки, хаски и маламута; признана только собственным клубом",
+  "evidence": "https://ru.wikipedia.org/wiki/Северная_инуитская_собака",
+  "verified": "https://www.wikidata.org/wiki/Q39113"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39157",
+  "decision": "same",
+  "same_as": "dog-dutch-schapendoes",
+  "name_en": null,
+  "reason": "FCI 313 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q39157",
+  "verified": "https://www.wikidata.org/wiki/Q39157"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39185",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Tenterfield Terrier",
+  "reason": "Австралийская порода",
+  "evidence": "https://en.wikipedia.org/wiki/Tenterfield_Terrier",
+  "verified": "https://www.dogsaustralia.org.au/Frontend/BrowseBreed?Search.ItemsPerPage=40&Search.GroupID=0&Search.Name=tenterfield"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39207",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Silken Windhound",
+  "reason": "Порода UKC",
+  "evidence": "https://ru.wikipedia.org/wiki/Шелковистый_виндхаунд",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39214",
+  "decision": "same",
+  "same_as": "dog-coarse-haired-styrian-hound",
+  "name_en": null,
+  "reason": "FCI 62 (номер в Wikidata): Steirische Rauhhaarbracke",
+  "evidence": "https://www.wikidata.org/wiki/Q39214",
+  "verified": "https://www.wikidata.org/wiki/Q39214"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39244",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Treeing Walker Coonhound",
+  "reason": "Порода UKC (1945) и AKC (2012)",
+  "evidence": "https://en.wikipedia.org/wiki/Treeing_Walker_Coonhound",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39262",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Podenco Andaluz",
+  "reason": "Podenco Andaluz — одна из шести пород поденко, признанных законодательством Испании; FCI не признана | правка проверки: Порода признана: RSCE перечисляет «Podenco Andaluz» в группе 11 (признана в 1992). Но реестр и enwiki («Podenco Andaluz») называют её по-испански; «Andalusian Hound» — подпись Wikidata, в реестрах не встречается. Для единообразия с «Perro Majorero» и «Can de Palleiro» — «Podenco Andaluz», «Andalusian Hound» — в aliases_en.",
+  "evidence": "https://en.wikipedia.org/wiki/Podenco_Andaluz",
+  "verified": "https://www.rsce.es/razas-espanolas/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39315",
+  "decision": "same",
+  "same_as": "dog-shiba",
+  "name_en": null,
+  "reason": "FCI 257 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q39315",
+  "verified": "https://www.wikidata.org/wiki/Q39315"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39408",
+  "decision": "same",
+  "same_as": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "name_en": null,
+  "reason": "FCI 41 (номер в Wikidata): шарпланинец",
+  "evidence": "https://www.wikidata.org/wiki/Q39408",
+  "verified": "https://www.wikidata.org/wiki/Q39408"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39412",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Teddy Roosevelt Terrier",
+  "reason": "Американская порода терьеров, есть в каталоге AKC (идентификатор AKC в Wikidata)",
+  "evidence": "https://en.wikipedia.org/wiki/Teddy_Roosevelt_Terrier",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39491",
+  "decision": "same",
+  "same_as": "dog-fox-terrier-wire",
+  "name_en": null,
+  "reason": "FCI 169 (номер в Wikidata)",
+  "evidence": "https://www.wikidata.org/wiki/Q39491",
+  "verified": "https://www.wikidata.org/wiki/Q39491"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q39608",
+  "decision": "same",
+  "same_as": "dog-hungarian-wire-haired-pointer",
+  "name_en": null,
+  "reason": "FCI 239 (номер в Wikidata): Drótszőrű Magyar Vizsla",
+  "evidence": "https://www.wikidata.org/wiki/Q39608",
+  "verified": "https://www.wikidata.org/wiki/Q39608"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42549",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: беспородная длинношёрстная кошка",
+  "evidence": "https://ru.wikipedia.org/wiki/Домашняя_длинношёрстная_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q42549"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42556",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: экспериментальная порода (экспериментальный статус в ACA и TICA), около 200 кошек на 2003 год, нынешнее существование поголовья не подтверждено",
+  "evidence": "https://en.wikipedia.org/wiki/California_Spangled",
+  "verified": "https://en.wikipedia.org/wiki/California_Spangled"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42563",
+  "decision": "same",
+  "same_as": "cat-sacred-birman",
+  "name_en": null,
+  "reason": "Бирманская кошка (священная бирма) = WCF/FIFe SBI Sacred Birman",
+  "evidence": "https://ru.wikipedia.org/wiki/Бирманская_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q42563"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42573",
+  "decision": "same",
+  "same_as": "cat-group-burmese",
+  "name_en": null,
+  "reason": "Бурма: код EMS BUR (FIFe «Burmese», WCF «Burmese European»); американский тип у WCF вынесен отдельно (AMB), для него в Wikidata есть свой элемент Q2928526, а для европейского — ещё и Q2928528 | правка проверки: Противоречит решению wcf-wd:BUR: запись cat-burmese-european получает точный элемент Q2928528, второй QID ей не положен (сборщик отправит это в конфликт). Q42573 — бурма в целом, обе линии (английская и русская статьи описывают европейский и американский типы), одной из двух строк WCF он не равен. Его место — служебная запись cat-group-burmese «Бурманская (порода не уточнена)»; если группам QID не ставится — skip.",
+  "evidence": "https://ru.wikipedia.org/wiki/Бурма_(порода_кошек)",
+  "verified": "https://en.wikipedia.org/wiki/Burmese_cat"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42599",
+  "decision": "same",
+  "same_as": "cat-neva-masquerade",
+  "name_en": null,
+  "reason": "окрас: колор-пойнтовый вариант сибирской кошки; у WCF это та же строка SIB «Siberian Cat / Neva Masquerade», запись cat-siberian отдана Q42630 (FIFe выделяет NEM отдельно) | правка проверки: Пропущена признанная порода: у FIFe «NEM – Neva Masquerade» — полностью признанная порода категории 2 со своим кодом, WCF называет её в строке SIB. В наборе для неё уже есть запись cat-neva-masquerade (curated/special.json: variety, parent cat-siberian, без QID) — элемент надо отдать ей, а не пропускать. Оговорка: страна в выгрузке — «SU», русское название подставится из статьи «Невская маскарадная кошка».",
+  "evidence": "https://ru.wikipedia.org/wiki/Невская_маскарадная_кошка",
+  "verified": "https://fifeweb.org/cats/breeds/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42630",
+  "decision": "same",
+  "same_as": "cat-siberian",
+  "name_en": null,
+  "reason": "Сибирская кошка = WCF SIB «Siberian Cat / Neva Masquerade»",
+  "evidence": "https://ru.wikipedia.org/wiki/Сибирская_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q42630"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42639",
+  "decision": "same",
+  "same_as": "cat-la-perm",
+  "name_en": null,
+  "reason": "Лаперм; элемент описывает породу целиком (обе длины шерсти), привязка к основной строке WCF LPS «La Perm», cat-laperm-longhair остаётся без своего элемента",
+  "evidence": "https://ru.wikipedia.org/wiki/Лаперм",
+  "verified": "https://www.wikidata.org/wiki/Q42639"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42645",
+  "decision": "same",
+  "same_as": "cat-havana",
+  "name_en": null,
+  "reason": "Гавана (Havana Brown) = WCF HAV «Havana (Suffolk / Havana Brown)»",
+  "evidence": "https://ru.wikipedia.org/wiki/Гавана_(порода_кошек)",
+  "verified": "https://www.wikidata.org/wiki/Q42645"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42676",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: последняя кошка породы умерла в 1972 году",
+  "evidence": "https://ru.wikipedia.org/wiki/Орегон-рекс",
+  "verified": "https://ru.wikipedia.org/wiki/Орегон-рекс"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42693",
+  "decision": "same",
+  "same_as": "cat-pixiebob",
+  "name_en": null,
+  "reason": "Пикси-боб; элемент описывает породу целиком, привязка к основной строке WCF PXS «Pixiebob», cat-pixiebob-longhair остаётся без своего элемента",
+  "evidence": "https://ru.wikipedia.org/wiki/Пиксибоб",
+  "verified": "https://www.wikidata.org/wiki/Q42693"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q42959",
+  "decision": "same",
+  "same_as": "cat-himalayan",
+  "name_en": null,
+  "reason": "окрас: колор-пойнт персидской; у WCF та же строка PER «Persian / Colourpoint Himalayan», запись cat-persian уже привязана к Q42610 (отдельной породой считает только TICA) | правка проверки: Гималайская заведена разновидностью перса (curated/special.json): у WCF это строка «Persian / Colourpoint Himalayan», у TICA — своя порода.",
+  "evidence": "https://ru.wikipedia.org/wiki/Гималайская_кошка",
+  "verified": "https://www.wikidata.org/wiki/Q42959"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q858459",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: общее название двух пород FCI 38 и 39 (кардиган и пемброк)",
+  "evidence": "https://ru.wikipedia.org/wiki/Вельш-корги",
+  "verified": "https://en.wikipedia.org/wiki/Welsh_Corgi"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1196071",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: группа пород пастушьих собак",
+  "evidence": "https://ru.wikipedia.org/wiki/Колли",
+  "verified": "https://en.wikipedia.org/wiki/Collie"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1423562",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: список пород-символов штатов США",
+  "evidence": "https://ru.wikipedia.org/wiki/Список_символов_штатов_США_(собаки)",
+  "verified": "https://www.wikidata.org/wiki/Q1423562"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1525291",
+  "decision": "same",
+  "same_as": "cat-kanaani",
+  "name_en": null,
+  "reason": "Канаани, зарегистрирована WCF в 2008 = WCF KAN (в Wikidata есть дубль Q125490258 со статьёй enwiki)",
+  "evidence": "https://ru.wikipedia.org/wiki/Канаани_(порода_кошек)",
+  "verified": "https://www.wikidata.org/wiki/Q1525291"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1742290",
+  "decision": "same",
+  "same_as": "dog-kintamani-bali-dog",
+  "name_en": null,
+  "reason": "FCI 362: кинтамани, признана FCI в 2019",
+  "evidence": "https://en.wikipedia.org/wiki/Kintamani_(dog_breed)",
+  "verified": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1779696",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Danish Spitz",
+  "reason": "Датская порода, с 2013 регистрируется Датским кеннел-клубом (X-реестр)",
+  "evidence": "https://en.wikipedia.org/wiki/Danish_Spitz",
+  "verified": "https://www.dkk.dk/race/dansk-spids"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1796295",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: полковая традиция прусской пехоты (сенбернар с барабаном)",
+  "evidence": "https://ru.wikipedia.org/wiki/Кёнигсбергские_паукенхунды",
+  "verified": "https://en.wikipedia.org/wiki/Königsberger_Paukenhund"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1800312",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: старый тип терьеров, предок нынешних пород",
+  "evidence": "https://en.wikipedia.org/wiki/Black_and_Tan_Terrier",
+  "verified": "https://en.wikipedia.org/wiki/Black_and_Tan_Terrier"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q1812184",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "не порода: коммерческое название, под которым продавали кошек породы саванна",
+  "evidence": "https://ru.wikipedia.org/wiki/Ашера_(порода_кошек)",
+  "verified": "https://ru.wikipedia.org/wiki/Ашера_(порода_кошек)"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q2503464",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Bulgarian Hound",
+  "reason": "Болгарский барак: стандарт Болгарской федерации кинологии, FCI не признана (не путать с боснийским бараком FCI 155)",
+  "evidence": "https://ru.wikipedia.org/wiki/Болгарский_барак",
+  "verified": "https://en.wikipedia.org/wiki/Bulgarian_Hound"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q2642315",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Ukrainian Levkoy",
+  "reason": "Порода с 2004 года, признана ICFA RUI (Украина), с 2010 — чемпионский статус; в наборе нет",
+  "evidence": "https://ru.wikipedia.org/wiki/Украинский_левкой",
+  "verified": "https://rolandus.org/eng/breedncolors/LVF_ang.html"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q2642504",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: с 2006 года объединена с финским шпицем (FCI 49) соглашением РКФ и Финского кеннел-клуба; запись dog-finnish-spitz отдана Q29195",
+  "evidence": "https://ru.wikipedia.org/wiki/Карело-финская_лайка",
+  "verified": "https://en.wikipedia.org/wiki/Karelo-Finnish_Laika"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q3092983",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Argentine Pila Dog",
+  "reason": "Признана Asociación Canina Argentina в 2007",
+  "evidence": "https://en.wikipedia.org/wiki/Argentine_Pila",
+  "verified": "https://en.wikipedia.org/wiki/Argentine_Pila"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q3322296",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Can de Palleiro",
+  "reason": "Галисийская порода, признана королевским указом в 2001, ведётся племенная книга",
+  "evidence": "https://en.wikipedia.org/wiki/Can_de_Palleiro",
+  "verified": "https://www.rsce.es/razas-espanolas/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q3621454",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Bulgarian Scenthound",
+  "reason": "Болгарская (лудогорская) гончая: признана кинологическими организациями Болгарии, стандарты 1968 и 1986",
+  "evidence": "https://ru.wikipedia.org/wiki/Болгарская_гончая",
+  "verified": "https://ru.wikipedia.org/wiki/Болгарская_гончая"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q3635150",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: греческий ландрас на грани исчезновения, не признан ни одной кинологической организацией, стандарт только в проекте",
+  "evidence": "https://ru.wikipedia.org/wiki/Алопекис",
+  "verified": "https://www.koe.gr/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q4227301",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: общее название двух пород (английский и американский кокер-спаниели)",
+  "evidence": "https://ru.wikipedia.org/wiki/Кокер-спаниель",
+  "verified": "https://en.wikipedia.org/wiki/Cocker_Spaniel"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q4353804",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Hälleforshund",
+  "reason": "Шведская порода, признана SKK в 2000",
+  "evidence": "https://en.wikipedia.org/wiki/Hällefors_Elkhound",
+  "verified": "https://www.skk.se/hundraser/halleforshund/"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q5401146",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Ryukyu Inu",
+  "reason": "Японская аборигенная порода, стандарт и реестр Ryukyu Ken Hozonkai (с 1990)",
+  "evidence": "https://en.wikipedia.org/wiki/Ryukyu_dog",
+  "verified": "https://en.wikipedia.org/wiki/Ryukyu_dog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q6915548",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: выводилась в СССР в 1940—1980-х, ныне не существует",
+  "evidence": "https://en.wikipedia.org/wiki/Moscow_Water_Dog",
+  "verified": "https://en.wikipedia.org/wiki/Moscow_Water_Dog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q7102323",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "окрас: биколорный вариант ориентальной/сиамской группы (отдельной породой считает только GCCF); русская статья — о сейшельской кошке, у которой в Wikidata свой элемент Q3481000",
+  "evidence": "https://en.wikipedia.org/wiki/Oriental_bicolour",
+  "verified": "https://en.wikipedia.org/wiki/Oriental_bicolour"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q9356247",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: мезоамериканская собака, предок чихуахуа",
+  "evidence": "https://ru.wikipedia.org/wiki/Течичи",
+  "verified": "https://en.wikipedia.org/wiki/Techichi"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q10351150",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "помесь: дизайнерская помесь померанского шпица и хаски",
+  "evidence": "https://ru.wikipedia.org/wiki/Помски",
+  "verified": "https://ru.wikipedia.org/wiki/Помски"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q10520346",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Greek Shepherd",
+  "reason": "Греческая порода сторожевых пастушьих собак, есть стандарт",
+  "evidence": "https://ru.wikipedia.org/wiki/Греческая_овчарка",
+  "verified": "https://www.koe.gr/index.php/m-koe-gr/all-news-test/89-ellinikes-fyles-cat/112-ellinikos-poimenikos"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q11294205",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Catahoula Leopard Dog",
+  "reason": "Порода UKC, в AKC FSS",
+  "evidence": "https://en.wikipedia.org/wiki/Catahoula_Leopard_Dog",
+  "verified": "https://www.ukcdogs.com/breed-standards"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q11608113",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "сомнение: японская собака, близкая сиба-ину; Nippo породой не признаёт, ведёт её только Jomon Shiba Inu Research Center",
+  "evidence": "https://ru.wikipedia.org/wiki/Дзёмон-сиба",
+  "verified": "https://ru.wikipedia.org/wiki/Дзёмон-сиба"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q12206278",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: полудикие собаки неопределённого происхождения",
+  "evidence": "https://ru.wikipedia.org/wiki/Собаки-парии",
+  "verified": "https://en.wikipedia.org/wiki/Pye-dog"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q12908317",
+  "decision": "same",
+  "same_as": "dog-macedonian-shepherd-dog-karaman",
+  "name_en": null,
+  "reason": "FCI 378: признана FCI на предварительной основе 11.02.2026",
+  "evidence": "https://ru.wikipedia.org/wiki/Македонский_караман",
+  "verified": "https://www.fci.be/en/nomenclature/MACEDONIAN-SHEPHERD-DOG-KARAMAN-378.html"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q13217219",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: античная собака Эпира (русская статья — о группе пород «молоссы»)",
+  "evidence": "https://en.wikipedia.org/wiki/Molossian_hound",
+  "verified": "https://en.wikipedia.org/wiki/Molossian_hound"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q13631411",
+  "decision": "same",
+  "same_as": "dog-petit-brabancon",
+  "name_en": null,
+  "reason": "FCI 82: пти-брабансон",
+  "evidence": "https://ru.wikipedia.org/wiki/Пти-брабансон",
+  "verified": "https://www.fci.be/en/nomenclature/PETIT-BRABANCON-82.html"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q16663434",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "помесь: манчкин × американский кёрл, экспериментальная, несколько десятков кошек",
+  "evidence": "https://ru.wikipedia.org/wiki/Кинкалоу",
+  "verified": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q16722061",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "помесь: американский кёрл × сфинкс, не признана ни одной системой",
+  "evidence": "https://ru.wikipedia.org/wiki/Эльф_(порода_кошек)",
+  "verified": "https://ru.wikipedia.org/wiki/Эльф_(порода_кошек)"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q17521154",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "тип: общий элемент двух пород FCI 198 и 337, у обеих записей уже есть свои элементы",
+  "evidence": "https://www.wikidata.org/wiki/Q17521154",
+  "verified": "https://www.wikidata.org/wiki/Q17521154"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q20379893",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Odis",
+  "reason": "Украинская порода: стандарт утверждён КСУ в 2008, признана также ČMKU",
+  "evidence": "https://ru.wikipedia.org/wiki/Одис",
+  "verified": "https://ru.wikipedia.org/wiki/Одис"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q30595152",
+  "decision": "same",
+  "same_as": "cat-toy-bob",
+  "name_en": null,
+  "reason": "Скиф-той-боб (тойбоб) = WCF TOB «Toy Bob»",
+  "evidence": "https://ru.wikipedia.org/wiki/Скиф-той-боб",
+  "verified": "https://www.wikidata.org/wiki/Q30595152"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q30891717",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: древнерусская травильная собака",
+  "evidence": "https://ru.wikipedia.org/wiki/Меделян",
+  "verified": "https://ru.wikipedia.org/wiki/Меделян"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q55454389",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Polish Hunting Spaniel",
+  "reason": "Польская порода конца XX века; собаки регистрируются в Польском кинологическом союзе, FCI не признана",
+  "evidence": "https://ru.wikipedia.org/wiki/Польский_охотничий_спаниель",
+  "verified": "https://zkwp.pl/index.php/hodowla/rasy-polskie"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q59617570",
+  "decision": "breed",
+  "same_as": null,
+  "name_en": "Bulgarian Shepherd Dog",
+  "reason": "Болгарская пастушья собака: стандарты БНФК и НОБОК, FCI не признана; отдельна от каракачанской",
+  "evidence": "https://bg.wikipedia.org/wiki/Българско_овчарско_куче",
+  "verified": "https://bg.wikipedia.org/wiki/Българско_овчарско_куче"
+ },
+ {
+  "type": "wd-extra",
+  "wikidata": "Q107448371",
+  "decision": "skip",
+  "same_as": null,
+  "name_en": null,
+  "reason": "вымершая: средневековая французская гончая",
+  "evidence": "https://ru.wikipedia.org/wiki/Нормандская_гончая",
+  "verified": "https://en.wikipedia.org/wiki/Norman_Hound"
+ },
+ {
+  "type": "fife-wcf",
+  "fife": "NEM",
+  "ems": null,
+  "reason": "У FIFe невская маскарадная — своя порода (NEM); в наборе это запись cat-neva-masquerade из curated/special.json, а не строка таблицы WCF.",
+  "evidence": "https://fifeweb.org/cats/breeds/",
+  "verified": "https://fifeweb.org/cats/breeds/"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dachshund-rabbit-dachshund",
+  "name_ru": "Кроличья такса",
+  "source": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c",
+  "reason": "Так разновидность названа в стандарте РКФ (FCI 148).",
+  "verified": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dachshund-miniature",
+  "name_ru": "Миниатюрная такса",
+  "source": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c",
+  "reason": "Так разновидность названа в стандарте РКФ (FCI 148).",
+  "verified": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-dachshund-standard",
+  "name_ru": "Стандартная такса",
+  "source": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c",
+  "reason": "Так разновидность названа в стандарте РКФ (FCI 148).",
+  "verified": "https://info.rkf.online/article/1bd4c7f4-afe9-515c-a4e1-f3112f0de96c"
+ },
+ {
+  "type": "cfa",
+  "cfa": "abyssinian",
+  "ids": [
+   "cat-abyssinian"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/abyssinian/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "american-bobtail",
+  "ids": [
+   "cat-american-bobtail-longhair",
+   "cat-american-bobtail-shorthair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/american-bobtail/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "american-curl",
+  "ids": [
+   "cat-american-curl",
+   "cat-american-curl-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/american-curl/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "american-shorthair",
+  "ids": [
+   "cat-american-shorthair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/american-shorthair/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "american-wirehair",
+  "ids": [
+   "cat-american-wirehair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/american-wirehair/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "balinese",
+  "ids": [
+   "cat-siamese-longhair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/balinese/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "bengal",
+  "ids": [
+   "cat-bengal",
+   "cat-bengal-longhair"
+  ],
+  "reason": "страница CFA: «Bengals can be either shorthaired or longhaired»",
+  "evidence": "https://cfa.org/breed/bengal/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "birman",
+  "ids": [
+   "cat-sacred-birman"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/birman/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "bombay",
+  "ids": [
+   "cat-bombay"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/bombay/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "british-shorthair",
+  "ids": [
+   "cat-british-shorthair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/british-shorthair/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "burmese",
+  "ids": [
+   "cat-burmese-american"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/burmese/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "burmilla",
+  "ids": [
+   "cat-burmilla",
+   "cat-burmilla-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/burmilla/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "chartreux",
+  "ids": [
+   "cat-chartreux"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/chartreux/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "colorpoint-shorthair",
+  "ids": [
+   "cat-colourpoint-shorthair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/colorpoint-shorthair/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "cornish-rex",
+  "ids": [
+   "cat-cornish-rex"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/cornish-rex/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "devon-rex",
+  "ids": [
+   "cat-devon-rex"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/devon-rex/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "egyptian-mau",
+  "ids": [
+   "cat-egyptian-mau"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/egyptian-mau/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "european-burmese",
+  "ids": [
+   "cat-burmese-european"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/european-burmese/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "exotic",
+  "ids": [
+   "cat-exotic-shorthair"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/exotic/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "havana-brown",
+  "ids": [
+   "cat-havana"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/havana-brown/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "japanese-bobtail",
+  "ids": [
+   "cat-japanese-bobtail",
+   "cat-japanese-bobtail-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/japanese-bobtail/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "khao-manee",
+  "ids": [
+   "cat-khao-manee"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/khao-manee/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "korat",
+  "ids": [
+   "cat-korat"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/korat/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "laperm",
+  "ids": [
+   "cat-la-perm",
+   "cat-laperm-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/laperm/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "lykoi",
+  "ids": [
+   "cat-lykoi"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/lykoi/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "maine-coon-cat",
+  "ids": [
+   "cat-maine-coon"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/maine-coon-cat/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "manx",
+  "ids": [
+   "cat-manx",
+   "cat-cymric"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть; длинношёрстный мэнкс — это кимрик",
+  "evidence": "https://cfa.org/breed/manx/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "norwegian-forest-cat",
+  "ids": [
+   "cat-norwegian-forest"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/norwegian-forest-cat/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "ocicat",
+  "ids": [
+   "cat-ocicat"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/ocicat/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "oriental",
+  "ids": [
+   "cat-oriental-shorthair",
+   "cat-oriental-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/oriental/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "persian",
+  "ids": [
+   "cat-persian"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/persian/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "ragamuffin",
+  "ids": [
+   "cat-ragamuffin"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/ragamuffin/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "ragdoll",
+  "ids": [
+   "cat-ragdoll"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/ragdoll/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "russian-blue",
+  "ids": [
+   "cat-russian-blue"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/russian-blue/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "scottish-fold",
+  "ids": [
+   "cat-scottish-fold",
+   "cat-highland-fold",
+   "cat-scottish-straight",
+   "cat-highland-straight"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть; прямоухие недавно получили чемпионский статус в той же породе",
+  "evidence": "https://cfa.org/breed/scottish-fold/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "selkirk-rex",
+  "ids": [
+   "cat-selkirk-rex",
+   "cat-selkirk-rex-longhair"
+  ],
+  "reason": "страница CFA: длинная и короткая шерсть",
+  "evidence": "https://cfa.org/breed/selkirk-rex/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "siamese",
+  "ids": [
+   "cat-siamese"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/siamese/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "siberian",
+  "ids": [
+   "cat-siberian"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/siberian/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "singapura",
+  "ids": [
+   "cat-singapura"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/singapura/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "somali",
+  "ids": [
+   "cat-somali"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/somali/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "sphynx",
+  "ids": [
+   "cat-canadian-sphynx"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/sphynx/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "tonkinese",
+  "ids": [
+   "cat-tonkinese"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/tonkinese/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "toybob",
+  "ids": [
+   "cat-toy-bob"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/toybob/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "turkish-angora",
+  "ids": [
+   "cat-turkish-angora"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/turkish-angora/"
+ },
+ {
+  "type": "cfa",
+  "cfa": "turkish-van",
+  "ids": [
+   "cat-turkish-van"
+  ],
+  "reason": "та же порода",
+  "evidence": "https://cfa.org/breed/turkish-van/"
+ },
+ {
+  "type": "registry",
+  "id": "cat-egyptian-mau",
+  "registry": "wcf",
+  "value": null,
+  "reason": "в таблице EMS от 01.11.2026 WCF среди признающих не названа, но стандарт WCF на породу есть",
+  "evidence": "https://wcf.de/en/breed-standards/shorthair/"
+ },
+ {
+  "type": "country",
+  "id": "cat-neva-masquerade",
+  "country": "RU",
+  "source": "https://en.wikipedia.org/wiki/Neva_Masquerade",
+  "reason": "в Wikidata — СССР, кода такой страны в ISO 3166 нет"
+ },
+ {
+  "type": "country",
+  "id": "dog-karakachan-dog",
+  "country": "BG",
+  "source": "https://en.wikipedia.org/wiki/Karakachan_dog",
+  "reason": "в Wikidata — Греция; русская и английская Википедия — Болгария"
+ },
+ {
+  "type": "country",
+  "id": "cat-himalayan",
+  "country": null,
+  "reason": "Wikidata — США, русская Википедия — Великобритания"
+ },
+ {
+  "type": "country",
+  "id": "cat-turkish-van",
+  "country": null,
+  "reason": "Wikidata — Турция, английская Википедия — Великобритания (выведена там из турецких кошек)"
+ },
+ {
+  "type": "country",
+  "id": "dog-american-eskimo-dog",
+  "country": null,
+  "reason": "Wikidata — США, английская Википедия — Германия"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-asian",
+  "name_ru": "Азиатская кошка",
+  "source": "https://ru.wikipedia.org/wiki/Азиатская_табби",
+  "reason": "статья о табби-разновидности; «Азиатская кошка» названа в ней вторым названием породы"
+ },
+ {
+  "type": "name-ru",
+  "id": "cat-minuet",
+  "name_ru": "Менуэт",
+  "source": "https://ru.wikipedia.org/wiki/Манчкин_(порода_кошек)",
+  "reason": "название в статье"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-chihuahua-long-haired",
+  "name_ru": "Длинношёрстная чихуахуа",
+  "source": "https://ru.wikipedia.org/wiki/Чихуахуа",
+  "reason": "название в статье"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-chihuahua-smooth-haired",
+  "name_ru": "Гладкошёрстная чихуахуа",
+  "source": "https://ru.wikipedia.org/wiki/Чихуахуа",
+  "reason": "название в статье («гладкошёрстный»), род согласован с длинношёрстной"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-chinese-crested-dog-hairless",
+  "name_ru": "Голая китайская хохлатая",
+  "source": "https://ru.wikipedia.org/wiki/Китайская_хохлатая_собака",
+  "reason": "название в статье"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-chinese-crested-dog-powder-puff",
+  "name_ru": "Пуховая китайская хохлатая",
+  "source": "https://ru.wikipedia.org/wiki/Китайская_хохлатая_собака",
+  "reason": "название в статье"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-continental-toy-spaniel-papillon",
+  "name_ru": "Папийон",
+  "source": "https://ru.wikipedia.org/wiki/Континентальный_тойспаниель",
+  "reason": "название в статье"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-poodle-medium-size",
+  "name_ru": "Средний пудель",
+  "source": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d",
+  "reason": "стандарт РКФ FCI 172: «Средний пудель: более 35 см и до 45 см»; обиходное «малый пудель» — в написаниях"
+ },
+ {
+  "type": "name-ru",
+  "id": "dog-poodle-miniature",
+  "name_ru": "Миниатюрный пудель",
+  "source": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d",
+  "reason": "стандарт РКФ FCI 172: «Миниатюрный пудель: более 28 см и до 35 см»; «карликовый пудель» — в написаниях"
+ },
+ {
+  "type": "health",
+  "health": "sfinks",
+  "ids": [
+   "cat-canadian-sphynx",
+   "cat-group-sphynx"
+  ],
+  "reason": "статья о сфинксе вообще"
+ },
+ {
+  "type": "health",
+  "health": "britanskaya",
+  "ids": [
+   "cat-british-shorthair",
+   "cat-group-british"
+  ],
+  "reason": "статья о короткошёрстной"
+ },
+ {
+  "type": "health",
+  "health": "burmanskaya",
+  "ids": [
+   "cat-burmese-european",
+   "cat-burmese-american",
+   "cat-group-burmese"
+  ],
+  "reason": "статья без деления на типы"
+ },
+ {
+  "type": "health",
+  "health": "amerikanskiy-bobteyl",
+  "ids": [
+   "cat-american-bobtail-shorthair",
+   "cat-american-bobtail-longhair"
+  ],
+  "reason": "статья об обеих разновидностях"
+ },
+ {
+  "type": "health",
+  "health": "ekzoticheskaya-korotkosherstnaya",
+  "ids": [
+   "cat-exotic-shorthair"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "evropeyskaya-korotkosherstnaya",
+  "ids": [
+   "cat-celtic"
+  ],
+  "reason": "та же порода (кельтская, European Shorthair)"
+ },
+ {
+  "type": "health",
+  "health": "la-perm",
+  "ids": [
+   "cat-la-perm",
+   "cat-laperm-longhair"
+  ],
+  "reason": "статья о короткой и длинной шерсти"
+ },
+ {
+  "type": "health",
+  "health": "akita-inu",
+  "ids": [
+   "dog-akita"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "angliyskiy-bulldog",
+  "ids": [
+   "dog-bulldog"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "veltherier",
+  "ids": [
+   "dog-welsh-terrier"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "foksterer",
+  "ids": [
+   "dog-fox-terrier-smooth",
+   "dog-fox-terrier-wire",
+   "dog-group-fox-terrier"
+  ],
+  "reason": "статья об обеих породах"
+ },
+ {
+  "type": "health",
+  "health": "koker-spaniel",
+  "ids": [
+   "dog-english-cocker-spaniel",
+   "dog-american-cocker-spaniel",
+   "dog-group-cocker-spaniel"
+  ],
+  "reason": "статья об обеих породах"
+ },
+ {
+  "type": "health",
+  "health": "velsh-korgi",
+  "ids": [
+   "dog-welsh-corgi-pembroke",
+   "dog-welsh-corgi-cardigan",
+   "dog-group-welsh-corgi"
+  ],
+  "reason": "статья об обеих породах"
+ },
+ {
+  "type": "health",
+  "health": "dekorativnyy-krolik",
+  "ids": [
+   "rabbit-rabbit"
+  ],
+  "reason": "запись уровня вида"
+ },
+ {
+  "type": "health",
+  "health": "iguana",
+  "ids": [
+   "reptile-iguana"
+  ],
+  "reason": "запись уровня вида"
+ },
+ {
+  "type": "health",
+  "health": "ara",
+  "ids": [
+   "bird-macaw"
+  ],
+  "reason": "запись уровня вида"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "results": {
+  "bindings": [
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42636"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Scottish Fold"
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Шотландская вислоухая кошка"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Шотландская вислоухая кошка"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Scottish Fold"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": ""
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": "Скоттиш-фолд|Скоттиш фолд"
+    }
+   }
+  ]
+ }
+}

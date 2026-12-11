@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "pet-breed-crosswalk: one id per companion-animal breed across FCI, RKF, WCF, FIFe and Wikidata, with Russian and English spellings"
+type: dataset
+authors:
+  - name: "BioVet veterinary clinic network"
+    website: "https://bio.vet"
+license: CC-BY-4.0
+repository-code: "https://github.com/Bio-Vet/pet-breed-crosswalk"
+url: "https://bio.vet"
+version: 1.0.0
+date-released: 2026-12-11

@@ -1,0 +1,1767 @@
+{
+ "records": [
+  {
+   "id": "mix",
+   "kind": "mix",
+   "species": "other",
+   "name_ru": "Метис",
+   "name_en": "Mixed breed",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "беспородная",
+    "беспородный",
+    "без породы",
+    "б/п",
+    "дворняга",
+    "дворняжка",
+    "помесь",
+    "домашняя",
+    "домашняя кошка",
+    "домашняя короткошёрстная",
+    "домашняя длинношёрстная",
+    "полуперс"
+   ],
+   "aliases_en": [
+    "mongrel",
+    "mutt",
+    "crossbreed",
+    "mixed",
+    "domestic shorthair",
+    "domestic longhair",
+    "house cat",
+    "moggy"
+   ]
+  },
+  {
+   "id": "unknown",
+   "kind": "unknown",
+   "species": "other",
+   "name_ru": "Порода не указана",
+   "name_en": "Unknown",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "не указана",
+    "не указано",
+    "неизвестно",
+    "неизвестна",
+    "нет данных"
+   ],
+   "aliases_en": [
+    "not specified",
+    "n/a"
+   ]
+  },
+  {
+   "id": "dog-group-spitz",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Шпиц (порода не уточнена)",
+   "name_en": "Spitz (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-german-spitz",
+    "dog-german-spitz-pomeranian",
+    "dog-german-spitz-miniature-spitz",
+    "dog-german-spitz-medium-size-spitz",
+    "dog-german-spitz-giant-spitz",
+    "dog-german-spitz-keeshond",
+    "dog-japanese-spitz",
+    "dog-finnish-spitz"
+   ],
+   "aliases_ru": [
+    "Шпиц"
+   ],
+   "aliases_en": [
+    "Spitz"
+   ]
+  },
+  {
+   "id": "dog-group-shepherd",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Овчарка (порода не уточнена)",
+   "name_en": "Shepherd dog (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-german-shepherd-dog",
+    "dog-east-european-shepherd",
+    "dog-caucasian-shepherd-dog",
+    "dog-central-asia-shepherd-dog",
+    "dog-belgian-shepherd-dog",
+    "dog-white-swiss-shepherd-dog",
+    "dog-south-russian-shepherd-dog",
+    "dog-australian-shepherd"
+   ],
+   "aliases_ru": [
+    "Овчарка"
+   ],
+   "aliases_en": [
+    "Shepherd dog",
+    "Sheepdog"
+   ]
+  },
+  {
+   "id": "dog-group-welsh-corgi",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Вельш-корги (порода не уточнена)",
+   "name_en": "Welsh Corgi (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-welsh-corgi-pembroke",
+    "dog-welsh-corgi-cardigan"
+   ],
+   "aliases_ru": [
+    "Вельш-корги",
+    "корги"
+   ],
+   "aliases_en": [
+    "Welsh Corgi",
+    "Corgi"
+   ]
+  },
+  {
+   "id": "dog-group-cocker-spaniel",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Кокер-спаниель (порода не уточнена)",
+   "name_en": "Cocker Spaniel (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-english-cocker-spaniel",
+    "dog-american-cocker-spaniel"
+   ],
+   "aliases_ru": [
+    "Кокер-спаниель",
+    "кокер"
+   ],
+   "aliases_en": [
+    "Cocker Spaniel"
+   ]
+  },
+  {
+   "id": "dog-group-fox-terrier",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Фокстерьер (порода не уточнена)",
+   "name_en": "Fox Terrier (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-fox-terrier-smooth",
+    "dog-fox-terrier-wire"
+   ],
+   "aliases_ru": [
+    "Фокстерьер",
+    "фокс"
+   ],
+   "aliases_en": [
+    "Fox Terrier"
+   ]
+  },
+  {
+   "id": "dog-group-collie",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Колли (порода не уточнена)",
+   "name_en": "Collie (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-collie-rough",
+    "dog-collie-smooth",
+    "dog-border-collie",
+    "dog-bearded-collie"
+   ],
+   "aliases_ru": [
+    "Колли"
+   ],
+   "aliases_en": [
+    "Collie"
+   ]
+  },
+  {
+   "id": "dog-group-laika",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Лайка (порода не уточнена)",
+   "name_en": "Laika (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-west-siberian-laika",
+    "dog-east-siberian-laika",
+    "dog-russian-european-laika",
+    "dog-yakutian-laika"
+   ],
+   "aliases_ru": [
+    "Лайка"
+   ],
+   "aliases_en": [
+    "Laika"
+   ]
+  },
+  {
+   "id": "dog-group-retriever",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Ретривер (порода не уточнена)",
+   "name_en": "Retriever (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-labrador-retriever",
+    "dog-golden-retriever",
+    "dog-flat-coated-retriever",
+    "dog-curly-coated-retriever",
+    "dog-chesapeake-bay-retriever",
+    "dog-nova-scotia-duck-tolling-retriever"
+   ],
+   "aliases_ru": [
+    "Ретривер"
+   ],
+   "aliases_en": [
+    "Retriever"
+   ]
+  },
+  {
+   "id": "dog-group-pinscher",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Пинчер (порода не уточнена)",
+   "name_en": "Pinscher (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-miniature-pinscher",
+    "dog-german-pinscher",
+    "dog-affenpinscher",
+    "dog-austrian-pinscher"
+   ],
+   "aliases_ru": [
+    "Пинчер"
+   ],
+   "aliases_en": [
+    "Pinscher"
+   ]
+  },
+  {
+   "id": "dog-group-swiss-mountain-dog",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Зенненхунд (порода не уточнена)",
+   "name_en": "Swiss mountain dog (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-bernese-mountain-dog",
+    "dog-great-swiss-mountain-dog",
+    "dog-appenzell-cattle-dog",
+    "dog-entlebuch-cattle-dog"
+   ],
+   "aliases_ru": [
+    "Зенненхунд"
+   ],
+   "aliases_en": [
+    "Swiss mountain dog"
+   ]
+  },
+  {
+   "id": "dog-group-terrier",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Терьер (порода не уточнена)",
+   "name_en": "Terrier (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-yorkshire-terrier",
+    "dog-jack-russell-terrier",
+    "dog-west-highland-white-terrier",
+    "dog-american-staffordshire-terrier",
+    "dog-staffordshire-bull-terrier",
+    "dog-bull-terrier",
+    "dog-fox-terrier-smooth",
+    "dog-fox-terrier-wire",
+    "dog-scottish-terrier",
+    "dog-airedale-terrier"
+   ],
+   "aliases_ru": [
+    "Терьер"
+   ],
+   "aliases_en": [
+    "Terrier"
+   ]
+  },
+  {
+   "id": "dog-group-spaniel",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Спаниель (порода не уточнена)",
+   "name_en": "Spaniel (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-english-cocker-spaniel",
+    "dog-american-cocker-spaniel",
+    "dog-english-springer-spaniel",
+    "dog-cavalier-king-charles-spaniel",
+    "dog-king-charles-spaniel"
+   ],
+   "aliases_ru": [
+    "Спаниель"
+   ],
+   "aliases_en": [
+    "Spaniel"
+   ]
+  },
+  {
+   "id": "dog-group-bolonka",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Болонка (порода не уточнена)",
+   "name_en": "Bichon-type dog (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-maltese",
+    "dog-bichon-frise",
+    "dog-bolognese",
+    "dog-havanese",
+    "dog-russkaya-tsvetnaya-bolonka"
+   ],
+   "aliases_ru": [
+    "Болонка"
+   ],
+   "aliases_en": [
+    "Bichon-type dog"
+   ]
+  },
+  {
+   "id": "dog-group-toy-terrier",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Той-терьер (порода не уточнена)",
+   "name_en": "Toy Terrier (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-russian-toy",
+    "dog-english-toy-terrier-black-tan"
+   ],
+   "aliases_ru": [
+    "Той-терьер",
+    "тойтерьер",
+    "той"
+   ],
+   "aliases_en": [
+    "Toy Terrier"
+   ]
+  },
+  {
+   "id": "dog-group-griffon",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Гриффон (порода не уточнена)",
+   "name_en": "Griffon (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-griffon-bruxellois",
+    "dog-griffon-belge",
+    "dog-petit-brabancon",
+    "dog-wire-haired-pointing-griffon-korthals",
+    "dog-petit-basset-griffon-vendeen"
+   ],
+   "aliases_ru": [
+    "Гриффон",
+    "грифон"
+   ],
+   "aliases_en": [
+    "Griffon"
+   ]
+  },
+  {
+   "id": "dog-group-staffordshire",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Стаффорд (порода не уточнена)",
+   "name_en": "Staffordshire (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-american-staffordshire-terrier",
+    "dog-staffordshire-bull-terrier"
+   ],
+   "aliases_ru": [
+    "Стаффорд"
+   ],
+   "aliases_en": [
+    "Staffordshire"
+   ]
+  },
+  {
+   "id": "dog-group-dogue",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Дог (порода не уточнена)",
+   "name_en": "Dogue / Dane type (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-great-dane",
+    "dog-dogue-de-bordeaux",
+    "dog-dogo-argentino",
+    "dog-presa-canario"
+   ],
+   "aliases_ru": [
+    "Дог"
+   ],
+   "aliases_en": [
+    "Dogue / Dane type"
+   ]
+  },
+  {
+   "id": "dog-group-sighthound",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Борзая (порода не уточнена)",
+   "name_en": "Sighthound (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-borzoi-russian-hunting-sighthound",
+    "dog-greyhound",
+    "dog-whippet",
+    "dog-italian-sighthound",
+    "dog-saluki",
+    "dog-afghan-hound",
+    "dog-chortai",
+    "dog-taigan",
+    "dog-polish-greyhound",
+    "dog-spanish-greyhound",
+    "dog-hungarian-greyhound",
+    "dog-south-russian-steppe-sighthound"
+   ],
+   "aliases_ru": [
+    "Борзая"
+   ],
+   "aliases_en": [
+    "Sighthound"
+   ]
+  },
+  {
+   "id": "dog-group-setter",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Сеттер (порода не уточнена)",
+   "name_en": "Setter (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "dog-irish-red-setter",
+    "dog-english-setter",
+    "dog-gordon-setter",
+    "dog-irish-red-and-white-setter"
+   ],
+   "aliases_ru": [
+    "Сеттер"
+   ],
+   "aliases_en": [
+    "Setter"
+   ]
+  },
+  {
+   "id": "cat-group-scottish",
+   "kind": "group",
+   "species": "cat",
+   "name_ru": "Шотландская (порода не уточнена)",
+   "name_en": "Scottish (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "cat-scottish-fold",
+    "cat-scottish-straight",
+    "cat-highland-fold",
+    "cat-highland-straight"
+   ],
+   "aliases_ru": [
+    "Шотландская",
+    "шотландская кошка",
+    "скоттиш"
+   ],
+   "aliases_en": [
+    "Scottish"
+   ]
+  },
+  {
+   "id": "cat-group-british",
+   "kind": "group",
+   "species": "cat",
+   "name_ru": "Британская (порода не уточнена)",
+   "name_en": "British (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "cat-british-shorthair",
+    "cat-british-longhair"
+   ],
+   "aliases_ru": [
+    "Британская",
+    "британская кошка",
+    "британец"
+   ],
+   "aliases_en": [
+    "British"
+   ]
+  },
+  {
+   "id": "cat-group-sphynx",
+   "kind": "group",
+   "species": "cat",
+   "name_ru": "Сфинкс (порода не уточнена)",
+   "name_en": "Sphynx (type) (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "cat-canadian-sphynx",
+    "cat-don-sphynx",
+    "cat-peterbald"
+   ],
+   "aliases_ru": [
+    "Сфинкс"
+   ],
+   "aliases_en": [
+    "Sphynx (type)"
+   ]
+  },
+  {
+   "id": "cat-group-burmese",
+   "kind": "group",
+   "species": "cat",
+   "name_ru": "Бурманская (порода не уточнена)",
+   "name_en": "Burmese (type) (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "cat-burmese-european",
+    "cat-burmese-american"
+   ],
+   "aliases_ru": [
+    "Бурманская",
+    "бурманская кошка",
+    "бурма"
+   ],
+   "aliases_en": [
+    "Burmese (type)"
+   ]
+  },
+  {
+   "id": "cat-group-bobtail",
+   "kind": "group",
+   "species": "cat",
+   "name_ru": "Бобтейл (порода не уточнена)",
+   "name_en": "Bobtail (unspecified)",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "members": [
+    "cat-kurilian-bobtail",
+    "cat-kurilian-bobtail-longhair",
+    "cat-mekong-bobtail",
+    "cat-japanese-bobtail",
+    "cat-japanese-bobtail-longhair",
+    "cat-karelian-bobtail",
+    "cat-karelian-bobtail-longhair",
+    "cat-american-bobtail-shorthair",
+    "cat-american-bobtail-longhair"
+   ],
+   "aliases_ru": [
+    "Бобтейл"
+   ],
+   "aliases_en": [
+    "Bobtail"
+   ]
+  },
+  {
+   "id": "dog-designer-cavapoo",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Кавапу",
+   "name_en": "Cavapoo",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-cavalier-king-charles-spaniel",
+    "dog-poodle"
+   ],
+   "aliases_ru": [],
+   "aliases_en": [
+    "Cavoodle"
+   ]
+  },
+  {
+   "id": "dog-designer-cockapoo",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Кокапу",
+   "name_en": "Cockapoo",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-american-cocker-spaniel",
+    "dog-english-cocker-spaniel",
+    "dog-poodle"
+   ],
+   "aliases_ru": [
+    "какапу"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-labradoodle",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Лабрадудль",
+   "name_en": "Labradoodle",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-labrador-retriever",
+    "dog-poodle"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-goldendoodle",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Голдендудль",
+   "name_en": "Goldendoodle",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-golden-retriever",
+    "dog-poodle"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-maltipoo",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Мальтипу",
+   "name_en": "Maltipoo",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-maltese",
+    "dog-poodle"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-pomsky",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Помски",
+   "name_en": "Pomsky",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-german-spitz-pomeranian",
+    "dog-siberian-husky"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-pomchi",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Помчи",
+   "name_en": "Pomchi",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-german-spitz-pomeranian",
+    "dog-chihuahua"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-shih-poo",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Шипу",
+   "name_en": "Shih-poo",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-shih-tzu",
+    "dog-poodle"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "dog-designer-chiweenie",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Чивини",
+   "name_en": "Chiweenie",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "parents": [
+    "dog-chihuahua",
+    "dog-dachshund"
+   ],
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "rabbit-rabbit",
+   "kind": "species",
+   "species": "rabbit",
+   "name_ru": "Кролик",
+   "name_en": "Rabbit",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "декоративный кролик",
+    "карликовый кролик"
+   ],
+   "aliases_en": [
+    "domestic rabbit"
+   ]
+  },
+  {
+   "id": "ferret-ferret",
+   "kind": "species",
+   "species": "ferret",
+   "name_ru": "Хорёк",
+   "name_en": "Ferret",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "фретка",
+    "домашний хорёк"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-guinea-pig",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Морская свинка",
+   "name_en": "Guinea pig",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "свинка морская"
+   ],
+   "aliases_en": [
+    "cavy"
+   ]
+  },
+  {
+   "id": "small_pet-rat",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Крыса",
+   "name_en": "Rat",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "декоративная крыса",
+    "крыса декоративная"
+   ],
+   "aliases_en": [
+    "fancy rat"
+   ]
+  },
+  {
+   "id": "small_pet-marmot",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Сурок",
+   "name_en": "Marmot",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-mouse",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Мышь",
+   "name_en": "Mouse",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "декоративная мышь"
+   ],
+   "aliases_en": [
+    "fancy mouse"
+   ]
+  },
+  {
+   "id": "small_pet-hamster",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Хомяк",
+   "name_en": "Hamster",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "хомячок"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-syrian-hamster",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Сирийский хомяк",
+   "name_en": "Syrian hamster",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "сирийский хомячок"
+   ],
+   "aliases_en": [
+    "golden hamster"
+   ]
+  },
+  {
+   "id": "small_pet-djungarian-hamster",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Джунгарский хомяк",
+   "name_en": "Djungarian hamster",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "джунгарик",
+    "джунгарский хомячок"
+   ],
+   "aliases_en": [
+    "winter white dwarf hamster"
+   ]
+  },
+  {
+   "id": "small_pet-chinchilla",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Шиншилла",
+   "name_en": "Chinchilla",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-degu",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Дегу",
+   "name_en": "Degu",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-gerbil",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Песчанка",
+   "name_en": "Gerbil",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-chipmunk",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Бурундук",
+   "name_en": "Chipmunk",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-squirrel",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Белка",
+   "name_en": "Squirrel",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "small_pet-hedgehog",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Ёж",
+   "name_en": "Hedgehog",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "африканский ёж",
+    "африканский карликовый ёж",
+    "ушастый ёж",
+    "ёжик"
+   ],
+   "aliases_en": [
+    "African pygmy hedgehog"
+   ]
+  },
+  {
+   "id": "small_pet-sugar-glider",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Сахарный поссум",
+   "name_en": "Sugar glider",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "сахарная сумчатая летяга"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-budgerigar",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Волнистый попугай",
+   "name_en": "Budgerigar",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "волнистый попугайчик",
+    "волнистик"
+   ],
+   "aliases_en": [
+    "budgie"
+   ]
+  },
+  {
+   "id": "bird-cockatiel",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Корелла",
+   "name_en": "Cockatiel",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "нимфа"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-lovebird",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Неразлучник",
+   "name_en": "Lovebird",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "неразлучники"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-pheasant",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Фазан",
+   "name_en": "Pheasant",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "обыкновенный фазан"
+   ],
+   "aliases_en": [
+    "common pheasant"
+   ]
+  },
+  {
+   "id": "bird-guineafowl",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Цесарка",
+   "name_en": "Guineafowl",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": [
+    "guinea fowl"
+   ]
+  },
+  {
+   "id": "bird-peafowl",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Павлин",
+   "name_en": "Peafowl",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": [
+    "peacock"
+   ]
+  },
+  {
+   "id": "bird-parrot",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Попугай",
+   "name_en": "Parrot",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "попугай (другие)"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-cockatoo",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Какаду",
+   "name_en": "Cockatoo",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-grey-parrot",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Жако",
+   "name_en": "Grey parrot",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "серый попугай"
+   ],
+   "aliases_en": [
+    "African grey parrot"
+   ]
+  },
+  {
+   "id": "bird-macaw",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Ара",
+   "name_en": "Macaw",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-amazon-parrot",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Амазон",
+   "name_en": "Amazon parrot",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-ring-necked-parakeet",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Ожереловый попугай",
+   "name_en": "Ring-necked parakeet",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "ожереловый"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-rosella",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Розелла",
+   "name_en": "Rosella",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-kakariki",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Какарик",
+   "name_en": "Kakariki",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "какарики"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-conure",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Пиррура",
+   "name_en": "Conure",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "аратинга",
+    "солнечная аратинга"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-monk-parakeet",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Попугай-монах",
+   "name_en": "Monk parakeet",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "калита",
+    "монах"
+   ],
+   "aliases_en": [
+    "quaker parrot"
+   ]
+  },
+  {
+   "id": "bird-canary",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Канарейка",
+   "name_en": "Canary",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-finch",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Амадина",
+   "name_en": "Finch",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "амадин",
+    "зебровая амадина"
+   ],
+   "aliases_en": [
+    "zebra finch"
+   ]
+  },
+  {
+   "id": "bird-pigeon",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Голубь",
+   "name_en": "Pigeon",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-chicken",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Курица",
+   "name_en": "Chicken",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "петух"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-duck",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Утка",
+   "name_en": "Duck",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-goose",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Гусь",
+   "name_en": "Goose",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-quail",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Перепел",
+   "name_en": "Quail",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-owl",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Сова",
+   "name_en": "Owl",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "bird-wild-bird",
+   "kind": "species",
+   "species": "bird",
+   "name_ru": "Дикая птица",
+   "name_en": "Wild bird",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "ворона",
+    "воробей",
+    "синица",
+    "стриж",
+    "галка",
+    "грач",
+    "скворец",
+    "дрозд"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "reptile-turtle",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Черепаха",
+   "name_en": "Turtle",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "красноухая черепаха",
+    "сухопутная черепаха",
+    "среднеазиатская черепаха"
+   ],
+   "aliases_en": [
+    "tortoise",
+    "red-eared slider"
+   ]
+  },
+  {
+   "id": "reptile-snake",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Змея",
+   "name_en": "Snake",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "змеи",
+    "полоз",
+    "питон",
+    "удав"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "reptile-lizard",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Ящерица",
+   "name_en": "Lizard",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "reptile-bearded-dragon",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Бородатая агама",
+   "name_en": "Bearded dragon",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "reptile-gecko",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Геккон",
+   "name_en": "Gecko",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "эублефар",
+    "пятнистый эублефар"
+   ],
+   "aliases_en": [
+    "leopard gecko"
+   ]
+  },
+  {
+   "id": "reptile-chameleon",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Хамелеон",
+   "name_en": "Chameleon",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "reptile-iguana",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Игуана",
+   "name_en": "Iguana",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-axolotl",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Аксолотль",
+   "name_en": "Axolotl",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-frog",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Лягушка",
+   "name_en": "Frog",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-raccoon",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Енот",
+   "name_en": "Raccoon",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "енот-полоскун",
+    "полоскун"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "other-meerkat",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Сурикат",
+   "name_en": "Meerkat",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-monkey",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Обезьяна",
+   "name_en": "Monkey",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "игрунка",
+    "мармозетка",
+    "макака"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "other-lemur",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Лемур",
+   "name_en": "Lemur",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-mink",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Норка",
+   "name_en": "Mink",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "other-goat",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Коза",
+   "name_en": "Goat",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "козёл"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "other-sheep",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Овца",
+   "name_en": "Sheep",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "баран (овца)"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "other-pig",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Свинья",
+   "name_en": "Pig",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "мини-пиг",
+    "минипиг"
+   ],
+   "aliases_en": [
+    "mini pig"
+   ]
+  },
+  {
+   "id": "other-horse",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Лошадь",
+   "name_en": "Horse",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [
+    "конь",
+    "пони"
+   ],
+   "aliases_en": []
+  },
+  {
+   "id": "other-donkey",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Осёл",
+   "name_en": "Donkey",
+   "sources": {
+    "name_ru": "curated by BioVet (common name, not a registry fact)",
+    "name_en": "curated by BioVet (common name, not a registry fact)"
+   },
+   "aliases_ru": [],
+   "aliases_en": []
+  },
+  {
+   "id": "cat-neva-masquerade",
+   "kind": "variety",
+   "species": "cat",
+   "name_ru": null,
+   "name_en": "Neva Masquerade",
+   "parent": "cat-siberian",
+   "cat_registries": {
+    "wcf": true,
+    "fife": true,
+    "tica": null,
+    "cfa": null
+   },
+   "sources": {
+    "name_en": "https://fifeweb.org/cats/breeds/",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/"
+   }
+  },
+  {
+   "id": "cat-himalayan",
+   "kind": "variety",
+   "species": "cat",
+   "name_ru": null,
+   "name_en": "Himalayan",
+   "parent": "cat-persian",
+   "aliases_en": [
+    "Colourpoint Himalayan"
+   ],
+   "cat_registries": {
+    "wcf": true,
+    "fife": null,
+    "tica": null,
+    "cfa": null
+   },
+   "sources": {
+    "name_en": "https://www.wikidata.org/wiki/Q42959",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf"
+   }
+  }
+ ],
+ "wcf_overrides": {
+  "SIB": {
+   "name_en": "Siberian",
+   "aliases_en": [
+    "Siberian Cat"
+   ]
+  },
+  "HAV": {
+   "name_en": "Havana",
+   "aliases_en": [
+    "Havana Brown"
+   ]
+  },
+  "PER": {
+   "name_en": "Persian",
+   "aliases_en": []
+  }
+ }
+}

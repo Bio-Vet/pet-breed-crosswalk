@@ -1,0 +1,392 @@
+{
+ "meta": {
+  "name": "mini",
+  "version": "0.0.0",
+  "license": "CC-BY-4.0"
+ },
+ "breeds": [
+  {
+   "id": "dog-german-spitz",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Немецкий шпиц",
+   "name_en": "German Spitz",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-german-spitz-pomeranian",
+   "kind": "variety",
+   "species": "dog",
+   "name_ru": "Померанский шпиц",
+   "name_en": "Pomeranian",
+   "parent": "dog-german-spitz",
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "померанец"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-german-spitz-miniature-spitz",
+   "kind": "variety",
+   "species": "dog",
+   "name_ru": "Малый шпиц",
+   "name_en": "Miniature Spitz",
+   "parent": "dog-german-spitz",
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "кляйншпиц"
+   ],
+   "aliases_en": [
+    "Kleinspitz"
+   ],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-group-spitz",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Шпиц (порода не уточнена)",
+   "name_en": "Spitz (unspecified)",
+   "parent": null,
+   "members": [
+    "dog-german-spitz"
+   ],
+   "parents": [],
+   "aliases_ru": [
+    "шпиц"
+   ],
+   "aliases_en": [
+    "Spitz"
+   ],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-yorkshire-terrier",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Йоркширский терьер",
+   "name_en": "Yorkshire Terrier",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "йорк"
+   ],
+   "aliases_en": [
+    "Yorkie"
+   ],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-chihuahua",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Чихуахуа",
+   "name_en": "Chihuahua",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-labrador-retriever",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Лабрадор ретривер",
+   "name_en": "Labrador Retriever",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "лабрадор"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-dachshund",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Такса",
+   "name_en": "Dachshund",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-dachshund-rabbit-dachshund",
+   "kind": "variety",
+   "species": "dog",
+   "name_ru": null,
+   "name_en": "Rabbit Dachshund",
+   "parent": "dog-dachshund",
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "кроличья такса",
+    "такса кроличья"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-designer-cavapoo",
+   "kind": "designer",
+   "species": "dog",
+   "name_ru": "Кавапу",
+   "name_en": "Cavapoo",
+   "parent": null,
+   "members": [],
+   "parents": [
+    "dog-german-spitz",
+    "dog-chihuahua"
+   ],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-old-name",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Старое название",
+   "name_en": "Old Name",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": true,
+   "replaced_by": "dog-chihuahua"
+  },
+  {
+   "id": "cat-abyssinian",
+   "kind": "breed",
+   "species": "cat",
+   "name_ru": "Абиссинская кошка",
+   "name_en": "Abyssinian",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "cat-maine-coon",
+   "kind": "breed",
+   "species": "cat",
+   "name_ru": "Мейн-кун",
+   "name_en": "Maine Coon",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "cat-sphynx",
+   "kind": "breed",
+   "species": "cat",
+   "name_ru": "Канадский сфинкс",
+   "name_en": "Canadian Sphynx",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "small_pet-abyssinian-guinea-pig",
+   "kind": "breed",
+   "species": "small_pet",
+   "name_ru": "Абиссинская",
+   "name_en": "Abyssinian guinea pig",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "small_pet-rat",
+   "kind": "species",
+   "species": "small_pet",
+   "name_ru": "Крыса",
+   "name_en": "Rat",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "декоративная крыса"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-american-staffordshire-terrier",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Американский стаффордширский терьер",
+   "name_en": "American Staffordshire Terrier",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "амстафф",
+    "стаффордширский терьер"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-group-terrier",
+   "kind": "group",
+   "species": "dog",
+   "name_ru": "Терьер (порода не уточнена)",
+   "name_en": "Terrier (unspecified)",
+   "parent": null,
+   "members": [
+    "dog-american-staffordshire-terrier",
+    "dog-yorkshire-terrier"
+   ],
+   "parents": [],
+   "aliases_ru": [
+    "терьер"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-beauceron",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Босерон",
+   "name_en": "Beauce Sheep Dog",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null,
+   "name_orig": "Berger de Beauce"
+  },
+  {
+   "id": "dog-staffordshire-bull-terrier",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Стаффордширский бультерьер",
+   "name_en": "Staffordshire Bull Terrier",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-bull-terrier",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Бультерьер",
+   "name_en": "Bull Terrier",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "буль-терьер"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-black-russian-terrier",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Русский чёрный терьер",
+   "name_en": "Black Russian Terrier",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "чёрный терьер"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "mix",
+   "kind": "mix",
+   "species": "other",
+   "name_ru": "Метис",
+   "name_en": "Mixed breed",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "беспородная",
+    "б/п",
+    "домашняя"
+   ],
+   "aliases_en": [
+    "mongrel"
+   ],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "unknown",
+   "kind": "unknown",
+   "species": "other",
+   "name_ru": "Порода не указана",
+   "name_en": "Unknown",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [
+    "не указана"
+   ],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  }
+ ]
+}

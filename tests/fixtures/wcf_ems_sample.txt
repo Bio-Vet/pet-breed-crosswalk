@@ -1,0 +1,75 @@
+WCF EMS CODE 
+ 
+CHAMPIONSHIP STATUS ON WCF SHOWS 
+*For all breeds/colours recognized / preliminary recognized by WCF 
+*For all breeds/colours recognized by one WCC Member 
+(International organizations CFA -FIFE - TICA; national organizations ACF - CCCA - GCCF - NZCF - SACC) 
+*For all breeds/colours recognized by a WCF Cooperation partner (LOOF)  
+ 
+PEDIGREE STATUS IN WCF 
+All WCF recognized breeds and colours get full pedigrees 
+All others get "RIEX" pedigrees 
+All breeds which cannot be found in the WCF EMS CODE are "NON RECOGNIZED BREEDS" 
+ 
+BREED NAME 
+CODE 
+RECOGNIZED BY 
+CATEGORY 1 - LONGHAIR 
+Chinchilla Longhair 
+CHL 
+SACC 
+British Longhair 
+BLH 
+WCF - FIFE - TICA - GCCF - SACC - LOOF 
+Deutsch Langhaar 
+DLH 
+WCF 
+Highland Fold (Scottish Fold Longhair) 
+SFL 
+WCF - CFA - TICA - ACF - CCCA - NZCF - SACC - LOOF 
+Minuet Longhair 
+MIL 
+WCF - TICA 
+Highland Straight (Scottish Straight LH) 
+SSL 
+WCF – TICA – LOOF – ACF – CCCA – NZCF -  
+Original Longhair 
+TLH 
+WCF 
+Persian / Colourpoint Himalayan 
+PER 
+ALL 
+Selkirk Rex Longhair 
+SRL 
+ALL 
+CATEGORY 2 -  SEMILONGHAIR 
+American Bobtail 
+ABL 
+WCF - CFA - TICA - LOOF 
+American Curl Longhair 
+ACL 
+WCF - CFA - FIFE - TICA - ACF - CCCA - NZCF - LOOF 
+Aphrodite's Giant 
+APL 
+WCF - ACF 
+Asian Longhair 
+ALH 
+GCCF - NZCF - SACC - LOOF 
+Bengal Longhair (Cashmere) 
+CAM 
+WCF - TICA - NZCF 
+Burmese Longhair (Tiffany) 
+TIF 
+NZCF - SACC 
+Burmilla Longhair 
+BML 
+TICA - ACF - NZCF - SACC 
+Cornish Rex Longhair (Californian Rex) 
+CLX 
+LOOF 
+Cymric 
+CYM 
+WCF - FIFE - TICA - ACF - CCCA - NZCF - SACC - LOOF 
+Japanese Bobtail Longhair 
+JBL 
+WCF - TICA - ACF - CCCA - N

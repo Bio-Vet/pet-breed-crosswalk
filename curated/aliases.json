@@ -1,0 +1,4148 @@
+[
+ {
+  "id": "bird-budgerigar",
+  "alias": "common parakeet",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Budgerigar"
+ },
+ {
+  "id": "bird-budgerigar",
+  "alias": "shell parakeet",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Budgerigar"
+ },
+ {
+  "id": "bird-grey-parrot",
+  "alias": "African grey",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Grey_parrot"
+ },
+ {
+  "id": "bird-monk-parakeet",
+  "alias": "Quaker parakeet",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Monk_parakeet"
+ },
+ {
+  "id": "bird-monk-parakeet",
+  "alias": "квакер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Калита_(птица)"
+ },
+ {
+  "id": "bird-ring-necked-parakeet",
+  "alias": "Indian ringneck",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet"
+ },
+ {
+  "id": "bird-ring-necked-parakeet",
+  "alias": "ringneck parakeet",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Ringneck_parakeet&redirect=no"
+ },
+ {
+  "id": "bird-ring-necked-parakeet",
+  "alias": "rose-ringed parakeet",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet"
+ },
+ {
+  "id": "bird-ring-necked-parakeet",
+  "alias": "индийский кольчатый попугай",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Индийский_кольчатый_попугай"
+ },
+ {
+  "id": "bird-wild-bird",
+  "alias": "дятел",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дятловые"
+ },
+ {
+  "id": "bird-wild-bird",
+  "alias": "зяблик",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Зяблик"
+ },
+ {
+  "id": "bird-wild-bird",
+  "alias": "снегирь",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Снегирь"
+ },
+ {
+  "id": "cat-abyssinian",
+  "alias": "абиссинец",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Сомали_(порода_кошек)"
+ },
+ {
+  "id": "cat-arabian-mau",
+  "alias": "арабский мау",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-asian-longhair",
+  "alias": "Tiffanie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-australian-mist",
+  "alias": "австралийский мист",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийская_дымчатая_кошка"
+ },
+ {
+  "id": "cat-bengal",
+  "alias": "бенгал",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бенгальская_кошка_(домашняя)"
+ },
+ {
+  "id": "cat-brasilian-shorthair",
+  "alias": "Brazilian Shorthair",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-british-shorthair",
+  "alias": "British Blue",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/British_Shorthair"
+ },
+ {
+  "id": "cat-burmese-european",
+  "alias": "British Burmese",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-canadian-sphynx",
+  "alias": "Canadian Hairless",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-celtic",
+  "alias": "кельтская кошка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Европейская_кошка"
+ },
+ {
+  "id": "cat-chartreux",
+  "alias": "шартрез",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-chausie",
+  "alias": "чаузи",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Хауси"
+ },
+ {
+  "id": "cat-colourpoint-shorthair",
+  "alias": "Colorpoint Shorthair",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-cymric",
+  "alias": "Manx Longhair",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Cymric_cat"
+ },
+ {
+  "id": "cat-cymric",
+  "alias": "кимрик",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-don-sphynx",
+  "alias": "Don Hairless",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-egyptian-mau",
+  "alias": "египетская мау",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-exotic-shorthair",
+  "alias": "экзот",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-group-burmese",
+  "alias": "Burmese",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-group-scottish",
+  "alias": "шотландский",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шотландская_вислоухая_кошка"
+ },
+ {
+  "id": "cat-group-sphynx",
+  "alias": "Sphynx",
+  "lang": "en",
+  "source": "https://www.wikidata.org/wiki/Q42712"
+ },
+ {
+  "id": "cat-himalayan",
+  "alias": "персидский колор-пойнт",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-khao-manee",
+  "alias": "Diamond Eye",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-lykoi",
+  "alias": "werewolf cat",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-maine-coon",
+  "alias": "мейнская енотовая кошка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-maine-coon",
+  "alias": "мэйн-кун",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-manx",
+  "alias": "мэнская кошка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-mekong-bobtail",
+  "alias": "тайский бобтейл",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Меконгский_бобтейл"
+ },
+ {
+  "id": "cat-minuet",
+  "alias": "Napoleon",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-minuet",
+  "alias": "менуэт",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Манчкин_(порода_кошек)"
+ },
+ {
+  "id": "cat-minuet",
+  "alias": "наполеон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Манчкин_(порода_кошек)"
+ },
+ {
+  "id": "cat-norwegian-forest",
+  "alias": "Wegie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-oriental-shorthair",
+  "alias": "ориентал",
+  "lang": "ru",
+  "source": "bio.vet search log"
+ },
+ {
+  "id": "cat-original-longhair",
+  "alias": "Traditional Longhair",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-peterbald",
+  "alias": "петерболд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-peterbald",
+  "alias": "петербургский сфинкс",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-russian-blue",
+  "alias": "русский голубой кот",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-sacred-birman",
+  "alias": "Birman cat",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-sacred-birman",
+  "alias": "Sacred Cat of Burma",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-sacred-birman",
+  "alias": "бирма",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бирманская_кошка"
+ },
+ {
+  "id": "cat-sacred-birman",
+  "alias": "священная бирма",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бирманская_кошка"
+ },
+ {
+  "id": "cat-scottish-fold",
+  "alias": "британская вислоухая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Британская_короткошёрстная_кошка"
+ },
+ {
+  "id": "cat-scottish-fold",
+  "alias": "скоттиш-фолд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-scottish-fold",
+  "alias": "шотландский вислоухий кот",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шотландская_вислоухая_кошка"
+ },
+ {
+  "id": "cat-scottish-fold",
+  "alias": "шотландский фолд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Шотландский_фолд&redirect=no"
+ },
+ {
+  "id": "cat-scottish-straight",
+  "alias": "скоттиш-страйт",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шотландская_вислоухая_кошка"
+ },
+ {
+  "id": "cat-siamese",
+  "alias": "сиамский кот",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-siamese-longhair",
+  "alias": "балийская кошка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-siamese-longhair",
+  "alias": "балинез",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Балинезийская_кошка"
+ },
+ {
+  "id": "cat-siberian",
+  "alias": "сибирский кот",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-singapura",
+  "alias": "сингапура",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-somali",
+  "alias": "сомалийская кошка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-thai",
+  "alias": "Old-style Siamese",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-thai",
+  "alias": "Traditional Siamese",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-thai",
+  "alias": "Wichien Maat",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-tonkinese",
+  "alias": "тонкинез",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тонкинская_кошка"
+ },
+ {
+  "id": "cat-toy-bob",
+  "alias": "той-боб",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Скиф-той-боб"
+ },
+ {
+  "id": "cat-turkish-angora",
+  "alias": "турецкая ангора",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-turkish-van",
+  "alias": "турецкая ванская кошка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Турецкий_ван"
+ },
+ {
+  "id": "dog-abruzzes-and-maremma-shepherd-dog",
+  "alias": "Maremma Sheepdog",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Maremmano-Abruzzese_Sheepdog"
+ },
+ {
+  "id": "dog-abruzzes-and-maremma-shepherd-dog",
+  "alias": "Maremmano-Abruzzese Sheepdog",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Maremmano-Abruzzese_Sheepdog"
+ },
+ {
+  "id": "dog-abruzzes-and-maremma-shepherd-dog",
+  "alias": "Маремма",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Мареммо-абруццкая_овчарка"
+ },
+ {
+  "id": "dog-abruzzes-and-maremma-shepherd-dog",
+  "alias": "Мареммо-абруццкая овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-affenpinscher",
+  "alias": "Аффен-пинчер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Аффенпинчер"
+ },
+ {
+  "id": "dog-afghan-hound",
+  "alias": "афган",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-airedale-terrier",
+  "alias": "Airedale",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Airedale_Terrier"
+ },
+ {
+  "id": "dog-airedale-terrier",
+  "alias": "Эрдель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Эрдельтерьер"
+ },
+ {
+  "id": "dog-alano-espanol",
+  "alias": "Spanish Alano",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alano-espanol",
+  "alias": "Spanish Bulldog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alano-espanol",
+  "alias": "Алано",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alano-espanol",
+  "alias": "Испанский бульдог",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alaskan-klee-kai",
+  "alias": "Klee Kai",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Alaskan_Klee_Kai"
+ },
+ {
+  "id": "dog-alaskan-klee-kai",
+  "alias": "Кли-кай",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Аляскинский_кли-кай"
+ },
+ {
+  "id": "dog-alaskan-malamute",
+  "alias": "Malamute",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alaskan-malamute",
+  "alias": "Маламут",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-alpine-dachsbracke",
+  "alias": "Альпийская таксообразная гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-akita",
+  "alias": "Great Japanese Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-akita",
+  "alias": "Большая японская собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Американская_акита"
+ },
+ {
+  "id": "dog-american-bulldog",
+  "alias": "Амбульдог",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Американский_бульдог"
+ },
+ {
+  "id": "dog-american-bully",
+  "alias": "Булли",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Американский_булли"
+ },
+ {
+  "id": "dog-american-cocker-spaniel",
+  "alias": "American Cocker",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/American_Cocker_Spaniel"
+ },
+ {
+  "id": "dog-american-english-coonhound",
+  "alias": "English Coonhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-english-coonhound",
+  "alias": "Английский кунхаунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английская_енотовая_гончая"
+ },
+ {
+  "id": "dog-american-english-coonhound",
+  "alias": "Красно-крапчатый кунхаунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английская_енотовая_гончая"
+ },
+ {
+  "id": "dog-american-eskimo-dog",
+  "alias": "Американский эскимосский шпиц",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-foxhound",
+  "alias": "Американская лисья гончая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Американский_фоксхаунд"
+ },
+ {
+  "id": "dog-american-hairless-terrier",
+  "alias": "Американский безволосый терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Американский_безволосый_терьер&redirect=no"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "APBT",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Pit Bull Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/American_Pit_Bull_Terrier"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Американский пит-бультерьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Пит-бультерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Пит-бультерьер&redirect=no"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Питбуль",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Питбуль-терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Таможенные_правила_Таиланда"
+ },
+ {
+  "id": "dog-american-pit-bull-terrier",
+  "alias": "Питбультерьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-staffordshire-terrier",
+  "alias": "AmStaff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-staffordshire-terrier",
+  "alias": "амстафф",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-american-staffordshire-terrier",
+  "alias": "Стаффордширский терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-anglo-russian-hound",
+  "alias": "англо-русская гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-appenzell-cattle-dog",
+  "alias": "Аппенцелльская пастушья собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Аппенцеллер_зенненхунд"
+ },
+ {
+  "id": "dog-ariege-pointing-dog",
+  "alias": "Ariege Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-ariege-pointing-dog",
+  "alias": "Ariège Pointer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Ariège_Pointer"
+ },
+ {
+  "id": "dog-armenian-gampr",
+  "alias": "Gampr",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Armenian_Gampr"
+ },
+ {
+  "id": "dog-armenian-gampr",
+  "alias": "Армянский волкодав",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-artois-hound",
+  "alias": "Артуазская гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-atlas-mountain-dog-aidi",
+  "alias": "Aidi",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-atlas-mountain-dog-aidi",
+  "alias": "Atlas Mountain Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-atlas-mountain-dog-aidi",
+  "alias": "Атласская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Australian Heeler",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Blue Heeler",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Queensland Heeler",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Red Heeler",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Австралийский кеттл дог",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийская_пастушья_собака"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Австралийский хилер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Голубой хилер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийская_пастушья_собака"
+ },
+ {
+  "id": "dog-australian-cattle-dog",
+  "alias": "Квинслендский хилер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-shepherd",
+  "alias": "Aussie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-shepherd",
+  "alias": "Аусси",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийская_овчарка"
+ },
+ {
+  "id": "dog-australian-silky-terrier",
+  "alias": "Silky Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Australian_Silky_Terrier"
+ },
+ {
+  "id": "dog-australian-silky-terrier",
+  "alias": "Sydney Silky Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-silky-terrier",
+  "alias": "Австралийский силки терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийский_шелковистый_терьер"
+ },
+ {
+  "id": "dog-australian-silky-terrier",
+  "alias": "Австралийский шёлковый терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-australian-silky-terrier",
+  "alias": "Силки терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийский_шелковистый_терьер"
+ },
+ {
+  "id": "dog-australian-stumpy-tail-cattle-dog",
+  "alias": "Австралийский куцехвостый хилер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австралийская_короткохвостая_пастушья_собака"
+ },
+ {
+  "id": "dog-austrian-black-and-tan-hound",
+  "alias": "Brandlbracke",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Austrian_Black_and_Tan_Hound"
+ },
+ {
+  "id": "dog-austrian-black-and-tan-hound",
+  "alias": "Брандл-бракк",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Австрийская_гончая"
+ },
+ {
+  "id": "dog-auvergne-pointer",
+  "alias": "Овернский пойнтер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Овернский_бракк"
+ },
+ {
+  "id": "dog-bakhmull",
+  "alias": "Бакхмуль",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-basenji",
+  "alias": "Африканская нелающая собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Басенджи"
+ },
+ {
+  "id": "dog-basenji",
+  "alias": "Конго-терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Басенджи"
+ },
+ {
+  "id": "dog-basque-shepherd-dog",
+  "alias": "Euskal Artzain Txakurra",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-basset-fauve-de-bretagne",
+  "alias": "Fawn Brittany Basset",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bavarian-mountain-scent-hound",
+  "alias": "Bavarian Mountain Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bavarian-mountain-scent-hound",
+  "alias": "Баварская гончая по кровяному следу",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bearded-collie",
+  "alias": "Биардид колли",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bearded-collie",
+  "alias": "Бирди",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бородатый_колли"
+ },
+ {
+  "id": "dog-bearded-collie",
+  "alias": "Бородатая колли",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-beauce-sheepdog",
+  "alias": "Beauceron",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bedlington-terrier",
+  "alias": "Rothbury Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-belgian-shepherd-dog",
+  "alias": "Belgian Sheepdog",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Belgian_Shepherd"
+ },
+ {
+  "id": "dog-belgian-shepherd-dog-tervueren",
+  "alias": "Tervuren",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bernese-mountain-dog",
+  "alias": "Бернская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бернский_зенненхунд"
+ },
+ {
+  "id": "dog-bichon-frise",
+  "alias": "Бишон-фриз",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-biewer-terrier",
+  "alias": "Biewer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Biewer_Terrier"
+ },
+ {
+  "id": "dog-biewer-terrier",
+  "alias": "Biewer Yorkshire Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Biewer_Terrier"
+ },
+ {
+  "id": "dog-biewer-terrier",
+  "alias": "Бивер",
+  "lang": "ru",
+  "source": "bio.vet search log"
+ },
+ {
+  "id": "dog-biewer-terrier",
+  "alias": "Бивер-йорк",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бивер-йоркширский_терьер"
+ },
+ {
+  "id": "dog-biewer-terrier",
+  "alias": "Бивер-йоркширский терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bloodhound",
+  "alias": "St. Hubert Hound",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Bloodhound"
+ },
+ {
+  "id": "dog-blue-picardy-spaniel",
+  "alias": "Голубой пикардийский спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bohemian-shepherd-dog",
+  "alias": "Czech Sheepdog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bohemian-shepherd-dog",
+  "alias": "Ходская собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чешская_пастушья_собака"
+ },
+ {
+  "id": "dog-bohemian-shepherd-dog",
+  "alias": "Чешская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чешская_пастушья_собака"
+ },
+ {
+  "id": "dog-bohemian-shepherd-dog",
+  "alias": "Чешская пастушья собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bohemian-wire-haired-pointing-griffon",
+  "alias": "Cesky Fousek",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bolognese",
+  "alias": "Итальянская болонка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Итальянская_болонка&redirect=no"
+ },
+ {
+  "id": "dog-borzoi-russian-hunting-sighthound",
+  "alias": "Borzoi",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-borzoi-russian-hunting-sighthound",
+  "alias": "Russian Wolfhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-borzoi-russian-hunting-sighthound",
+  "alias": "РПБ",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русская_псовая_борзая"
+ },
+ {
+  "id": "dog-bosnian-and-herzegovinian-croatian-shepherd-dog",
+  "alias": "Торньяк",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bosnian-broken-haired-hound-called-barak",
+  "alias": "Barak hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bosnian-broken-haired-hound-called-barak",
+  "alias": "Bosnian Broken-haired Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bosnian-broken-haired-hound-called-barak",
+  "alias": "Bosnian Coarse-haired Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bosnian-broken-haired-hound-called-barak",
+  "alias": "Bosnian Rough-haired Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bourbonnais-pointing-dog",
+  "alias": "Бурбонский бракк",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-boxer",
+  "alias": "Боксёр",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-brazilian-campeiro-bulldog",
+  "alias": "Campeiro Bulldog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-brazilian-campeiro-bulldog",
+  "alias": "Бразильский бульдог",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-brazilian-campeiro-bulldog",
+  "alias": "Бульдог кампейро",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-briquet-griffon-vendeen",
+  "alias": "Средний вандейский гриффон",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-brittany-spaniel",
+  "alias": "Brittany",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-brittany-spaniel",
+  "alias": "Бретон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бретонский_эпаньоль"
+ },
+ {
+  "id": "dog-brittany-spaniel",
+  "alias": "Бретонский спаниель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бретонский_эпаньоль"
+ },
+ {
+  "id": "dog-brittany-spaniel",
+  "alias": "Бриттани",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Бриттани&redirect=no"
+ },
+ {
+  "id": "dog-brittany-spaniel",
+  "alias": "Эпаньол бретон",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-bull-terrier",
+  "alias": "Буль-терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бультерьер"
+ },
+ {
+  "id": "dog-burgos-pointing-dog",
+  "alias": "Burgos Pointer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Burgos_Pointer"
+ },
+ {
+  "id": "dog-cairn-terrier",
+  "alias": "Кэрн терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Кэрн-терьер&redirect=no"
+ },
+ {
+  "id": "dog-canadian-eskimo-dog",
+  "alias": "Canadian Inuit Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-canadian-eskimo-dog",
+  "alias": "Канадская инуитская собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Канадская_эскимосская_собака"
+ },
+ {
+  "id": "dog-canarian-warren-hound",
+  "alias": "Канарская борзая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-canarian-warren-hound",
+  "alias": "Канарский поденко",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Поденко_канарио"
+ },
+ {
+  "id": "dog-caravan-hound",
+  "alias": "Mudhol Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-castro-laboreiro-dog",
+  "alias": "Portuguese Cattle Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-catahoula-leopard-dog",
+  "alias": "Catahoula",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Catahoula_Leopard_Dog"
+ },
+ {
+  "id": "dog-catahoula-leopard-dog",
+  "alias": "Catahoula Cur",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-catahoula-leopard-dog",
+  "alias": "Катахула",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Леопардовая_собака_Катахулы"
+ },
+ {
+  "id": "dog-caucasian-shepherd-dog",
+  "alias": "Caucasian Mountain Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-caucasian-shepherd-dog",
+  "alias": "Caucasian Ovcharka",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Caucasian_Shepherd_Dog"
+ },
+ {
+  "id": "dog-cavalier-king-charles-spaniel",
+  "alias": "Cavalier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-cavalier-king-charles-spaniel",
+  "alias": "CKCS",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-cavalier-king-charles-spaniel",
+  "alias": "Кавалер-кинг-чарльз",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Кавалер-кинг-чарльз-спаниель"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Alabai",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Central Asia Ovcharka",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Central Asian Ovcharka",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Central_Asian_Shepherd_Dog"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Central Asian Shepherd",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Central Asian Shepherd Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Алабай",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "САО",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Среднеазиатская_овчарка"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Туркменский алабай",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Среднеазиатская_овчарка"
+ },
+ {
+  "id": "dog-central-asia-shepherd-dog",
+  "alias": "Туркменский волкодав",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Среднеазиатская_овчарка"
+ },
+ {
+  "id": "dog-chihuahua",
+  "alias": "Чихуа-хуа",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чихуахуа"
+ },
+ {
+  "id": "dog-chihuahua-long-haired",
+  "alias": "Длинношёрстная чихуахуа",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чихуахуа"
+ },
+ {
+  "id": "dog-chihuahua-smooth-haired",
+  "alias": "Гладкошёрстный чихуахуа",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чихуахуа"
+ },
+ {
+  "id": "dog-chinese-crested-dog",
+  "alias": "КХС",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-chinese-crested-dog-hairless",
+  "alias": "Голая китайская хохлатая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Китайская_хохлатая_собака"
+ },
+ {
+  "id": "dog-chinese-crested-dog-powder-puff",
+  "alias": "Powderpuff",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Chinese_Crested_Dog"
+ },
+ {
+  "id": "dog-chinese-crested-dog-powder-puff",
+  "alias": "Паудер-пуфф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Китайская_хохлатая_собака"
+ },
+ {
+  "id": "dog-chinese-crested-dog-powder-puff",
+  "alias": "Пуховая китайская хохлатая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Китайская_хохлатая_собака"
+ },
+ {
+  "id": "dog-chortai",
+  "alias": "Хортая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Хортая_борзая"
+ },
+ {
+  "id": "dog-cimarron-uruguayo",
+  "alias": "Uruguayan Cimarron",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-cirneco-dell-etna",
+  "alias": "Sicilian Greyhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-cirneco-dell-etna",
+  "alias": "Сицилийская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чирнеко_дель_Этна"
+ },
+ {
+  "id": "dog-cirneco-dell-etna",
+  "alias": "Чирнеко",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чирнеко_дель_Этна"
+ },
+ {
+  "id": "dog-coarse-haired-styrian-hound",
+  "alias": "Австрийский брудастый бракк",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-continental-toy-spaniel-papillon",
+  "alias": "Папийон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Континентальный_тойспаниель"
+ },
+ {
+  "id": "dog-continental-toy-spaniel-papillon",
+  "alias": "Папильон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Континентальный_тойспаниель"
+ },
+ {
+  "id": "dog-coton-de-tulear",
+  "alias": "Coton",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Coton_de_Tulear"
+ },
+ {
+  "id": "dog-croatian-shepherd-dog",
+  "alias": "Croatian Sheepdog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-croatian-shepherd-dog",
+  "alias": "Hrvatski Ovčar",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-czech-terrier",
+  "alias": "Bohemian Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Cesky_Terrier"
+ },
+ {
+  "id": "dog-czech-terrier",
+  "alias": "Cesky Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-czechoslovakian-wolfdog",
+  "alias": "Czechoslovakian Vlcak",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Czechoslovakian_Vlcak&redirect=no"
+ },
+ {
+  "id": "dog-czechoslovakian-wolfdog",
+  "alias": "Чехословацкий влчак",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Чехословацкая_волчья_собака"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "dackel",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "Doxie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Dachshund"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "sausage dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "teckel",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "wiener dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dalmatian",
+  "alias": "далматинец",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-deerhound",
+  "alias": "Оленья борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дирхаунд"
+ },
+ {
+  "id": "dog-deerhound",
+  "alias": "Шотландская оленья борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дирхаунд"
+ },
+ {
+  "id": "dog-deerhound",
+  "alias": "шотландский дирхаунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дирхаунд"
+ },
+ {
+  "id": "dog-deutsch-langhaar",
+  "alias": "German Longhaired Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-deutsch-langhaar",
+  "alias": "Лангхаар",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-deutsch-langhaar",
+  "alias": "Немецкая длинношёрстная легавая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Лангхаар"
+ },
+ {
+  "id": "dog-deutsch-stichelhaar",
+  "alias": "German Roughhaired Pointer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Roughhaired_Pointer"
+ },
+ {
+  "id": "dog-deutsch-stichelhaar",
+  "alias": "Stichelhaar",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-deutsch-stichelhaar",
+  "alias": "Штихельхаар",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_штихельхаар"
+ },
+ {
+  "id": "dog-dobermann",
+  "alias": "Doberman",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dobermann",
+  "alias": "Doberman Pinscher",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dobermann",
+  "alias": "Dobermann Pinscher",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dobermann",
+  "alias": "Dobie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Dobie"
+ },
+ {
+  "id": "dog-dobermann",
+  "alias": "Доберман-пинчер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dogo-argentino",
+  "alias": "Argentine Dogo",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dogo-argentino",
+  "alias": "Argentine Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dogo-argentino",
+  "alias": "Дого аргентино",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Аргентинский_дог"
+ },
+ {
+  "id": "dog-dogue-de-bordeaux",
+  "alias": "Bordeaux dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dogue-de-bordeaux",
+  "alias": "French Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dogue-de-bordeaux",
+  "alias": "Бордоский мастиф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бордоский_дог"
+ },
+ {
+  "id": "dog-dogue-de-bordeaux",
+  "alias": "Французский мастиф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бордоский_дог"
+ },
+ {
+  "id": "dog-drentsche-partridge-dog",
+  "alias": "Dutch Partridge Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-drever",
+  "alias": "Swedish Dachsbracke",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-drever",
+  "alias": "Шведский таксообразный бракк",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dutch-schapendoes",
+  "alias": "Schapendoes",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dutch-schapendoes",
+  "alias": "Схапендус",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шапендуа"
+ },
+ {
+  "id": "dog-dutch-schapendoes",
+  "alias": "Шапендуа",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-dutch-shepherd-dog",
+  "alias": "Голландский хердер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Голландская_овчарка"
+ },
+ {
+  "id": "dog-dutch-shepherd-dog",
+  "alias": "Хердер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Голландская_овчарка"
+ },
+ {
+  "id": "dog-east-european-shepherd",
+  "alias": "ВЕО",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Восточноевропейская_овчарка"
+ },
+ {
+  "id": "dog-east-european-shepherd",
+  "alias": "Восточно-европейская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-east-siberian-laika",
+  "alias": "Восточно-сибирская лайка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-english-cocker-spaniel",
+  "alias": "English Cocker",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/English_Cocker_Spaniel"
+ },
+ {
+  "id": "dog-english-cocker-spaniel",
+  "alias": "Английский коккер-спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-english-foxhound",
+  "alias": "Английская лисья гончая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английский_фоксхаунд"
+ },
+ {
+  "id": "dog-english-pointer",
+  "alias": "Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-english-pointer",
+  "alias": "Пойнтер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английский_пойнтер"
+ },
+ {
+  "id": "dog-english-toy-terrier-black-tan",
+  "alias": "Английский той-терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-english-toy-terrier-black-tan",
+  "alias": "Английский тойтерьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-entlebuch-cattle-dog",
+  "alias": "Entlebucher Mountain Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-estrela-mountain-dog",
+  "alias": "Эштрельская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-eurasian",
+  "alias": "Ойразиер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Евразиер"
+ },
+ {
+  "id": "dog-fila-brasileiro",
+  "alias": "Brazilian Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-fila-brasileiro",
+  "alias": "Фила",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бразильский_фила"
+ },
+ {
+  "id": "dog-fila-brasileiro",
+  "alias": "Фила бразилейро",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-fila-brasileiro",
+  "alias": "Фила бразильеру",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Фила_бразильеру&redirect=no"
+ },
+ {
+  "id": "dog-finnish-lapponian-dog",
+  "alias": "Finnish Lapphund",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-finnish-lapponian-dog",
+  "alias": "Финский лаппхунд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-flat-coated-retriever",
+  "alias": "Флет",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Прямошёрстный_ретривер"
+ },
+ {
+  "id": "dog-french-bulldog",
+  "alias": "Frenchie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-french-spaniel",
+  "alias": "Французский спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-french-tricolour-hound",
+  "alias": "Chien Français Tricolore",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-french-white-and-orange-hound",
+  "alias": "Chien Français Blanc et Orange",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Chien_Français_Blanc_et_Orange"
+ },
+ {
+  "id": "dog-french-white-black-hound",
+  "alias": "Chien Français Blanc et Noir",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "Georgian Shepherd",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "Nagazi dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "грузинская горная овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "Грузинский волкодав",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Волкодав"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "нагази",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-hound",
+  "alias": "Немецкий бракк",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-hunting-terrier",
+  "alias": "Jagdterrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-hunting-terrier",
+  "alias": "Немецкий ягдтерьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-hunting-terrier",
+  "alias": "Ягдтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_ягдтерьер"
+ },
+ {
+  "id": "dog-german-shepherd-dog",
+  "alias": "Alsatian",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-shepherd-dog",
+  "alias": "GSD",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-short-haired-pointing-dog",
+  "alias": "German Shorthair Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-short-haired-pointing-dog",
+  "alias": "German Shorthaired Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-short-haired-pointing-dog",
+  "alias": "Kurzhaar",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Shorthaired_Pointer"
+ },
+ {
+  "id": "dog-german-spaniel",
+  "alias": "Wachtelhund",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Spaniel"
+ },
+ {
+  "id": "dog-german-spaniel",
+  "alias": "Вахтельхунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_вахтельхунд"
+ },
+ {
+  "id": "dog-german-spaniel",
+  "alias": "немецкий вахтельхунд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-spitz",
+  "alias": "Миниатюрный шпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Померанский_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-giant-spitz",
+  "alias": "Grossspitz",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Grossspitz&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-giant-spitz",
+  "alias": "Großspitz",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Spitz"
+ },
+ {
+  "id": "dog-german-spitz-giant-spitz",
+  "alias": "Гроссшпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-keeshond",
+  "alias": "Dutch Barge Dog",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Keeshond"
+ },
+ {
+  "id": "dog-german-spitz-keeshond",
+  "alias": "Волчий шпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Волчий_шпиц&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-keeshond",
+  "alias": "Вольф-шпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-keeshond",
+  "alias": "Кеесхонд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-keeshond",
+  "alias": "Кесхонд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Кесхонд&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-medium-size-spitz",
+  "alias": "German Spitz Mittel",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=German_Spitz_(Mittel)&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-medium-size-spitz",
+  "alias": "Mittelspitz",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Spitz"
+ },
+ {
+  "id": "dog-german-spitz-medium-size-spitz",
+  "alias": "Миттельшпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-miniature-spitz",
+  "alias": "German Spitz Klein",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=German_Spitz_(Klein)&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-miniature-spitz",
+  "alias": "Kleinspitz",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-spitz-miniature-spitz",
+  "alias": "Кляйншпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_шпиц"
+ },
+ {
+  "id": "dog-german-spitz-pomeranian",
+  "alias": "Pom",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Pomeranian_dog"
+ },
+ {
+  "id": "dog-german-spitz-pomeranian",
+  "alias": "Zwergspitz",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Zwergspitz&redirect=no"
+ },
+ {
+  "id": "dog-german-spitz-pomeranian",
+  "alias": "Карликовый шпиц",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-spitz-pomeranian",
+  "alias": "Цвергшпиц",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-wire-haired-pointing-dog",
+  "alias": "Drahthaar",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/German_Wirehaired_Pointer"
+ },
+ {
+  "id": "dog-german-wire-haired-pointing-dog",
+  "alias": "German Wirehaired Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-wire-haired-pointing-dog",
+  "alias": "Дратхаар",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-german-wire-haired-pointing-dog",
+  "alias": "Немецкая жесткошерстная легавая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-giant-schnauzer",
+  "alias": "гигантский шнауцер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-golden-retriever",
+  "alias": "Голден ретривер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-gordon-setter",
+  "alias": "Шотландский сеттер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-grand-basset-griffon-vendeen",
+  "alias": "GBGV",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-great-dane",
+  "alias": "German Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-great-dane",
+  "alias": "Датский дог",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Немецкий_дог"
+ },
+ {
+  "id": "dog-great-swiss-mountain-dog",
+  "alias": "Greater Swiss Mountain Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-greyhound",
+  "alias": "Английская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Грейхаунд"
+ },
+ {
+  "id": "dog-group-bolonka",
+  "alias": "Бишон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Болонка"
+ },
+ {
+  "id": "dog-group-cocker-spaniel",
+  "alias": "Cocker",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Cocker_Spaniel"
+ },
+ {
+  "id": "dog-group-collie",
+  "alias": "Шотландская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Колли"
+ },
+ {
+  "id": "dog-group-sighthound",
+  "alias": "Tazi",
+  "lang": "en",
+  "source": "https://www.wikidata.org/wiki/Q38092"
+ },
+ {
+  "id": "dog-group-staffordshire",
+  "alias": "Стафф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Стафф"
+ },
+ {
+  "id": "dog-group-swiss-mountain-dog",
+  "alias": "Sennenhund",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Swiss_mountain_dog"
+ },
+ {
+  "id": "dog-halleforshund",
+  "alias": "Hällefors Elkhound",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Hällefors_Elkhound"
+ },
+ {
+  "id": "dog-hamiltonstovare",
+  "alias": "Hamilton Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hamiltonstovare",
+  "alias": "Гамильтонстёваре",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hanoverian-scent-hound",
+  "alias": "Hanover Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hanoverian-scent-hound",
+  "alias": "Hanoverian Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-harrier",
+  "alias": "Харриер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-havanese",
+  "alias": "Гаванская болонка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Гаванский_бишон"
+ },
+ {
+  "id": "dog-havanese",
+  "alias": "Гаванский бишон",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hellenic-hound",
+  "alias": "Greek Harehound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hokkaido",
+  "alias": "Ainu Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hotosho",
+  "alias": "Bankhar dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hotosho",
+  "alias": "Buryat-Mongolian Wolfhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hotosho",
+  "alias": "Банхар",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Бурят-монгольский_волкодав"
+ },
+ {
+  "id": "dog-hotosho",
+  "alias": "Бурят-монгольский волкодав",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-greyhound",
+  "alias": "Magyar agár",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-greyhound",
+  "alias": "Мадьяр-агар",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Венгерская_борзая"
+ },
+ {
+  "id": "dog-hungarian-hound-transylvanian-scent-hound",
+  "alias": "Transylvanian hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-hound-transylvanian-scent-hound",
+  "alias": "Трансильванская гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Hungarian Vizsla",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Vizsla",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Венгерская выжла",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Венгерская короткошёрстная легавая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Выжла",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-short-haired-pointer-vizsla",
+  "alias": "Короткошёрстная выжла",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-wire-haired-pointer",
+  "alias": "Drotzörü Magyar Vizsla",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-wire-haired-pointer",
+  "alias": "Hungarian Wirehaired Vizsla",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Wirehaired_Vizsla"
+ },
+ {
+  "id": "dog-hungarian-wire-haired-pointer",
+  "alias": "Wirehaired Vizsla",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-hungarian-wire-haired-pointer",
+  "alias": "Венгерская жесткошёрстная легавая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Венгерская_жесткошёрстная_выжла"
+ },
+ {
+  "id": "dog-hungarian-wire-haired-pointer",
+  "alias": "Жесткошёрстная выжла",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Венгерская_жесткошёрстная_выжла"
+ },
+ {
+  "id": "dog-huntaway",
+  "alias": "Хантвей",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Новозеландская_овчарка"
+ },
+ {
+  "id": "dog-ibizan-podenco",
+  "alias": "Ibizan Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-ibizan-podenco",
+  "alias": "ивисская борзая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-icelandic-sheepdog",
+  "alias": "Исландская собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-glen-of-imaal-terrier",
+  "alias": "Glen of Imaal Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-glen-of-imaal-terrier",
+  "alias": "Глен оф Имаал терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-red-setter",
+  "alias": "Irish Setter",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-red-setter",
+  "alias": "Red Setter",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-red-setter",
+  "alias": "Ирландский сеттер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ирландский_красный_сеттер"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Soft-coated Wheaten Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Wheaten",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Soft-coated_Wheaten_Terrier"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Wheaten Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Soft-coated_Wheaten_Terrier"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Ирландский пшеничный терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Ирландский_пшеничный_терьер&redirect=no"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Мягкошёрстный пшеничный терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ирландский_мягкошёрстный_пшеничный_терьер"
+ },
+ {
+  "id": "dog-irish-soft-coated-wheaten-terrier",
+  "alias": "Пшеничный терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ирландский_мягкошёрстный_пшеничный_терьер"
+ },
+ {
+  "id": "dog-irish-water-spaniel",
+  "alias": "Ирландский водный спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-irish-wolfhound",
+  "alias": "Ирландский волкодав",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-istrian-wire-haired-hound",
+  "alias": "Istrian Coarse-haired Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-cane-corso",
+  "alias": "Cane Corso",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-cane-corso",
+  "alias": "Кане-корсо",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-cane-corso",
+  "alias": "Корсо",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Кане-корсо"
+ },
+ {
+  "id": "dog-italian-pointing-dog",
+  "alias": "Italian Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-pointing-dog",
+  "alias": "Итальянская легавая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Итальянский_бракк"
+ },
+ {
+  "id": "dog-italian-sighthound",
+  "alias": "Italian Greyhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-sighthound",
+  "alias": "Итальянская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Левретка"
+ },
+ {
+  "id": "dog-italian-sighthound",
+  "alias": "Итальянский грейхаунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Левретка"
+ },
+ {
+  "id": "dog-italian-sighthound",
+  "alias": "Левретка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-spinone",
+  "alias": "Спиноне",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-italian-volpino",
+  "alias": "Вольпино",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Вольпино_итальяно"
+ },
+ {
+  "id": "dog-italian-volpino",
+  "alias": "Вольпино итальяно",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-jack-russell-terrier",
+  "alias": "Jack Russell",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Jack_Russell_Terrier"
+ },
+ {
+  "id": "dog-jack-russell-terrier",
+  "alias": "Джек-рассел",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Джек-рассел-терьер"
+ },
+ {
+  "id": "dog-jamthund",
+  "alias": "Swedish Elkhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-jamthund",
+  "alias": "Емтландская лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ямтхунд"
+ },
+ {
+  "id": "dog-jamthund",
+  "alias": "Шведский элкхунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ямтхунд"
+ },
+ {
+  "id": "dog-japanese-chin",
+  "alias": "Japanese Spaniel",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-japanese-chin",
+  "alias": "Хин",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Японский_хин"
+ },
+ {
+  "id": "dog-kangal-shepherd-dog",
+  "alias": "Kangal",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-kangal-shepherd-dog",
+  "alias": "Кангал",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Анатолийская_овчарка"
+ },
+ {
+  "id": "dog-kangal-shepherd-dog",
+  "alias": "Турецкий кангал",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Турецкий_кангал&redirect=no"
+ },
+ {
+  "id": "dog-karst-shepherd-dog",
+  "alias": "Крашская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-kazakh-tazy",
+  "alias": "Казахская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тазы_(порода_собак)"
+ },
+ {
+  "id": "dog-kazakh-tazy",
+  "alias": "Среднеазиатская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тазы_(порода_собак)"
+ },
+ {
+  "id": "dog-kerry-blue-terrier",
+  "alias": "Kerry Blue",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Kerry_Blue_Terrier"
+ },
+ {
+  "id": "dog-king-charles-spaniel",
+  "alias": "English Toy Spaniel",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-kintamani-bali-dog",
+  "alias": "Kintamani",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-kintamani-bali-dog",
+  "alias": "Кинтамани",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-kleiner-munsterlander",
+  "alias": "Small Munsterlander",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Small_Münsterländer"
+ },
+ {
+  "id": "dog-kleiner-munsterlander",
+  "alias": "Small Münsterländer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-korea-jindo-dog",
+  "alias": "Jindo",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-korea-jindo-dog",
+  "alias": "Корейский джиндо",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Корейский_чиндо"
+ },
+ {
+  "id": "dog-korea-jindo-dog",
+  "alias": "Чиндо",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Корейский_чиндо"
+ },
+ {
+  "id": "dog-labrador-retriever",
+  "alias": "Lab",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-labrador-retriever",
+  "alias": "Labrador",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-labrador-retriever",
+  "alias": "Лабрадор",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-lapponian-herder",
+  "alias": "Lapland Reindeer Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-lapponian-herder",
+  "alias": "Лапинпорокойра",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Лопарская_оленегонная_собака"
+ },
+ {
+  "id": "dog-lapponian-herder",
+  "alias": "Лапландский хердер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Лопарская_оленегонная_собака"
+ },
+ {
+  "id": "dog-lapponian-herder",
+  "alias": "Лопарская оленегонная собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-lhasa-apso",
+  "alias": "Лхаса апсо",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-little-lion-dog",
+  "alias": "Löwchen",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-little-lion-dog",
+  "alias": "Львиная собачка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-little-lion-dog",
+  "alias": "Лёвхен",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-macedonian-shepherd-dog-karaman",
+  "alias": "Macedonian Shepherd Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-macedonian-shepherd-dog-karaman",
+  "alias": "Македонский караман",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Ca de Bou",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Ca_de_Bou"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Perro de Presa Mallorquin",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Ка де Бо",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Кадебо",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ка-де-бо"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Майоркский бульдог",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Майоркский_бульдог&redirect=no"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Майорский Мастиф",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-majorca-mastiff",
+  "alias": "Мальоркский мастиф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Мальоркский_мастиф&redirect=no"
+ },
+ {
+  "id": "dog-majorca-shepherd-dog",
+  "alias": "Ка де Бестиар",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-majorca-shepherd-dog",
+  "alias": "Майорская пастушья собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Майоркская_овчарка"
+ },
+ {
+  "id": "dog-maltese",
+  "alias": "Maltese terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-maltese",
+  "alias": "Мальтийская болонка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-manchester-terrier",
+  "alias": "Манчестер терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-medium-sized-anglo-french-hound",
+  "alias": "Anglo-Français de Petite Vénerie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Anglo-Français_de_Petite_Vénerie"
+ },
+ {
+  "id": "dog-miniature-american-shepherd",
+  "alias": "Mini Aussie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-miniature-american-shepherd",
+  "alias": "Miniature Australian Shepherd",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-miniature-american-shepherd",
+  "alias": "Мини аусси",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Миниатюрная_американская_овчарка"
+ },
+ {
+  "id": "dog-miniature-american-shepherd",
+  "alias": "Миниатюрная австралийская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Миниатюрная_американская_овчарка"
+ },
+ {
+  "id": "dog-miniature-pinscher",
+  "alias": "Min Pin",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Min_Pin&redirect=no"
+ },
+ {
+  "id": "dog-miniature-pinscher",
+  "alias": "Minpin",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-miniature-pinscher",
+  "alias": "Карликовый пинчер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-miniature-pinscher",
+  "alias": "Миниатюрный пинчер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Карликовый_пинчер"
+ },
+ {
+  "id": "dog-miniature-schnauzer",
+  "alias": "Mini Schnauzer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Mini_Schnauzer&redirect=no"
+ },
+ {
+  "id": "dog-miniature-schnauzer",
+  "alias": "карликовый шнауцер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-miniature-schnauzer",
+  "alias": "миниатюрный шнауцер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-neapolitan-mastiff",
+  "alias": "мастино",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-neapolitan-mastiff",
+  "alias": "мастино наполетано",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-nederlandse-kooikerhondje",
+  "alias": "Kooikerhondje",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-nederlandse-kooikerhondje",
+  "alias": "Коикерхондье",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-nederlandse-kooikerhondje",
+  "alias": "Койкерхондье",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Койкерхондье&redirect=no"
+ },
+ {
+  "id": "dog-nenets-herding-laika",
+  "alias": "Ненецкая лайка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-nenets-herding-laika",
+  "alias": "Оленегонный шпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ненецкая_лайка"
+ },
+ {
+  "id": "dog-newfoundland",
+  "alias": "Newf",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Newfoundland_dog"
+ },
+ {
+  "id": "dog-newfoundland",
+  "alias": "Newfie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Newfoundland_dog"
+ },
+ {
+  "id": "dog-newfoundland",
+  "alias": "Водолаз",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-norman-artesien-basset",
+  "alias": "Basset Artésien Normand",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-norrbottenspitz",
+  "alias": "Норботтенская лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норботтен-шпиц"
+ },
+ {
+  "id": "dog-norrbottenspitz",
+  "alias": "Норботтенспетс",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норботтен-шпиц"
+ },
+ {
+  "id": "dog-norwegian-buhund",
+  "alias": "Бухунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норвежский_бухунд"
+ },
+ {
+  "id": "dog-norwegian-elkhound-black",
+  "alias": "Норвежская чёрная лосиная лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норвежский_чёрный_элкхунд"
+ },
+ {
+  "id": "dog-norwegian-elkhound-black",
+  "alias": "Норвежский чёрный элкхунд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-norwegian-elkhound-grey",
+  "alias": "Norwegian Elkhound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-norwegian-elkhound-grey",
+  "alias": "Норвежская лосиная лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норвежский_серый_элкхунд"
+ },
+ {
+  "id": "dog-norwegian-elkhound-grey",
+  "alias": "Норвежский элкхаунд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-norwegian-elkhound-grey",
+  "alias": "Норвежский элкхунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норвежский_серый_элкхунд"
+ },
+ {
+  "id": "dog-norwegian-elkhound-grey",
+  "alias": "Норвежский элькхунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Норвежский_элькхунд&redirect=no"
+ },
+ {
+  "id": "dog-norwegian-hound",
+  "alias": "Дункер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дункер"
+ },
+ {
+  "id": "dog-norwegian-lundehund",
+  "alias": "Lundehund",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Norwegian_Lundehund"
+ },
+ {
+  "id": "dog-norwegian-lundehund",
+  "alias": "Лундехунд",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Норвежский_лундехунд"
+ },
+ {
+  "id": "dog-nova-scotia-duck-tolling-retriever",
+  "alias": "Toller",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Nova_Scotia_Duck_Tolling_Retriever"
+ },
+ {
+  "id": "dog-nova-scotia-duck-tolling-retriever",
+  "alias": "Толлер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Новошотландский_ретривер"
+ },
+ {
+  "id": "dog-old-danish-pointing-dog",
+  "alias": "Old Danish Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-old-danish-pointing-dog",
+  "alias": "Стародатский пойнтер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-old-english-sheepdog",
+  "alias": "Bobtail",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Old_English_Sheepdog"
+ },
+ {
+  "id": "dog-old-english-sheepdog",
+  "alias": "бобтейл",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-parson-russell-terrier",
+  "alias": "Parson Russell",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Parson_Russell_Terrier"
+ },
+ {
+  "id": "dog-pekingese",
+  "alias": "Peke",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Pekingese"
+ },
+ {
+  "id": "dog-peruvian-hairless-dog",
+  "alias": "Peruvian Inca Orchid",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-peruvian-hairless-dog",
+  "alias": "перуанская орхидея инков",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-petit-basset-griffon-vendeen",
+  "alias": "PBGV",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-petit-brabancon",
+  "alias": "Брабансон",
+  "lang": "ru",
+  "source": "bio.vet search log"
+ },
+ {
+  "id": "dog-petit-brabancon",
+  "alias": "Брабантский гриффон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пти-брабансон"
+ },
+ {
+  "id": "dog-petit-brabancon",
+  "alias": "Малый брабансон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пти-брабансон"
+ },
+ {
+  "id": "dog-pharaoh-hound",
+  "alias": "Кельб таль-фенек",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Фараонова_собака"
+ },
+ {
+  "id": "dog-picardy-sheepdog",
+  "alias": "Berger Picard",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-picardy-spaniel",
+  "alias": "Пикардийский спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-podenco-andaluz",
+  "alias": "Andalusian Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-podenco-andaluz",
+  "alias": "Andalusian Podenco",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-podenco-andaluz",
+  "alias": "Andalusian Warren Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-greyhound",
+  "alias": "польский харт",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-hound",
+  "alias": "Польский огар",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-hunting-dog",
+  "alias": "gończy polski",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-tatra-shepherd",
+  "alias": "Polish Tatra Sheepdog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-tatra-shepherd",
+  "alias": "Tatra Shepherd Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-polish-tatra-shepherd",
+  "alias": "Татранская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Польская_подгалянская_овчарка"
+ },
+ {
+  "id": "dog-pont-audemer-spaniel",
+  "alias": "понт-одемерский спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-poodle-medium-size",
+  "alias": "Medium Poodle",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Poodle"
+ },
+ {
+  "id": "dog-poodle-medium-size",
+  "alias": "Малый пудель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пудель"
+ },
+ {
+  "id": "dog-poodle-medium-size",
+  "alias": "Средний пудель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пудель"
+ },
+ {
+  "id": "dog-poodle-miniature",
+  "alias": "Карликовый пудель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Одис"
+ },
+ {
+  "id": "dog-poodle-miniature",
+  "alias": "Миниатюрный пудель",
+  "lang": "ru",
+  "source": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d"
+ },
+ {
+  "id": "dog-poodle-standard",
+  "alias": "Большой пудель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пудель"
+ },
+ {
+  "id": "dog-poodle-standard",
+  "alias": "Королевский пудель",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Пудель"
+ },
+ {
+  "id": "dog-porcelaine",
+  "alias": "Фарфоровая гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-portuguese-pointing-dog",
+  "alias": "Portuguese Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-portuguese-warren-hound-portuguese-podengo",
+  "alias": "Portuguese Podengo",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-portuguese-warren-hound-portuguese-podengo",
+  "alias": "Portuguese Warren Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-prague-ratter",
+  "alias": "Pražský Krysařík",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-prague-ratter",
+  "alias": "ратлик",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-presa-canario",
+  "alias": "Canary Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-presa-canario",
+  "alias": "Dogo Canario",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-presa-canario",
+  "alias": "Канарский дог",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-pyrenean-mountain-dog",
+  "alias": "Great Pyrenees",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-pyrenean-mountain-dog",
+  "alias": "Пиренейский волкодав",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Волкодав"
+ },
+ {
+  "id": "dog-rafeiro-of-alentejo",
+  "alias": "Рафейру ду Алентежу",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-romagna-water-dog",
+  "alias": "Lagotto",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Lagotto_Romagnolo"
+ },
+ {
+  "id": "dog-romagna-water-dog",
+  "alias": "Итальянская водяная собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-romagna-water-dog",
+  "alias": "Лаготто",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Лаготто-романьоло"
+ },
+ {
+  "id": "dog-romanian-bucovina-shepherd",
+  "alias": "Bucovina Shepherd Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-romanian-bucovina-shepherd",
+  "alias": "Буковинская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-romanian-carpathian-shepherd-dog",
+  "alias": "Carpathian Shepherd Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-rottweiler",
+  "alias": "Rottie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russian-black-terrier",
+  "alias": "РЧТ",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_чёрный_терьер"
+ },
+ {
+  "id": "dog-russian-black-terrier",
+  "alias": "Чёрный терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russian-european-laika",
+  "alias": "Russo-European Laika",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russian-spaniel",
+  "alias": "Русский спаниель",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russian-toy",
+  "alias": "Русский тойтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_той"
+ },
+ {
+  "id": "dog-russian-toy-longhaired",
+  "alias": "Длинношёрстный тойтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_той"
+ },
+ {
+  "id": "dog-russian-toy-longhaired",
+  "alias": "Московский длинношёрстный тойтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_той"
+ },
+ {
+  "id": "dog-russian-toy-smooth-haired",
+  "alias": "Гладкошёрстный тойтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_той"
+ },
+ {
+  "id": "dog-russian-toy-smooth-haired",
+  "alias": "Русский гладкошёрстный тойтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Русский_той"
+ },
+ {
+  "id": "dog-russkaya-tsvetnaya-bolonka",
+  "alias": "Bolonka",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russkaya-tsvetnaya-bolonka",
+  "alias": "Russian Tsvetnaya Bolonka",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-russkaya-tsvetnaya-bolonka",
+  "alias": "Цветная болонка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-ryukyu-inu",
+  "alias": "Ryukyu Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-saarloos-wolfhond",
+  "alias": "Saarloos wolfdog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-saint-miguel-cattle-dog",
+  "alias": "Azores Cattle Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-saint-miguel-cattle-dog",
+  "alias": "São Miguel Cattle Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-saint-miguel-cattle-dog",
+  "alias": "Азорская пастушья собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-saint-miguel-cattle-dog",
+  "alias": "Сан-мигельский фила",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Азорская_пастушья_собака"
+ },
+ {
+  "id": "dog-saluki",
+  "alias": "Persian Greyhound",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Saluki"
+ },
+ {
+  "id": "dog-saluki",
+  "alias": "Персидская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Салюки"
+ },
+ {
+  "id": "dog-samoyed",
+  "alias": "Самоедская лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Самоедская_собака"
+ },
+ {
+  "id": "dog-samoyed",
+  "alias": "Самоедская собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-schillerstovare",
+  "alias": "Schiller Hound",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Schillerstövare"
+ },
+ {
+  "id": "dog-schillerstovare",
+  "alias": "Шиллерстёваре",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Гончая_Шиллера"
+ },
+ {
+  "id": "dog-schipperke",
+  "alias": "Шипперке",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-schnauzer",
+  "alias": "Mittelschnauzer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Standard_Schnauzer"
+ },
+ {
+  "id": "dog-schnauzer",
+  "alias": "миттельшнауцер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-scottish-terrier",
+  "alias": "Aberdeen Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-scottish-terrier",
+  "alias": "Scottie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-scottish-terrier",
+  "alias": "Скотч-терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-scottish-terrier",
+  "alias": "Скотчтерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шотландский_терьер"
+ },
+ {
+  "id": "dog-sealyham-terrier",
+  "alias": "Силихэм терьер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-shar-pei",
+  "alias": "шарпей",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-shetland-sheepdog",
+  "alias": "Sheltie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-shetland-sheepdog",
+  "alias": "Shetland Collie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Shetland_Sheepdog"
+ },
+ {
+  "id": "dog-shetland-sheepdog",
+  "alias": "Шетландская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шелти"
+ },
+ {
+  "id": "dog-shiba",
+  "alias": "Шиба-ину",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-shih-tzu",
+  "alias": "Shitzu",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Shitzu&redirect=no"
+ },
+ {
+  "id": "dog-siberian-husky",
+  "alias": "Husky",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-siberian-husky",
+  "alias": "Хаски",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-sloughi",
+  "alias": "Арабская борзая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-sloughi",
+  "alias": "Слугги",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-slovakian-chuvach",
+  "alias": "Slovak Cuvac",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-slovakian-hound",
+  "alias": "Словацкий копов",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-smalandsstovare",
+  "alias": "Smaland Hound",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-small-swiss-hound",
+  "alias": "Schweizerischer Niederlaufhund",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-small-swiss-hound",
+  "alias": "Малая швейцарская гончая",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-south-african-boerboel",
+  "alias": "Boerboel",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-south-african-boerboel",
+  "alias": "бурбуль",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-south-russian-shepherd-dog",
+  "alias": "South Russian Ovcharka",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/South_Russian_Ovcharka"
+ },
+ {
+  "id": "dog-south-russian-shepherd-dog",
+  "alias": "ЮРО",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Южнорусская_овчарка"
+ },
+ {
+  "id": "dog-spanish-greyhound",
+  "alias": "Galgo",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Galgo_Español"
+ },
+ {
+  "id": "dog-spanish-greyhound",
+  "alias": "Гальго",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Испанский_гальго"
+ },
+ {
+  "id": "dog-spanish-greyhound",
+  "alias": "Испанский гальго",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-st-bernard",
+  "alias": "Bernhardiner",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-st-bernard",
+  "alias": "Saint Bernard",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/St._Bernard_(dog_breed)"
+ },
+ {
+  "id": "dog-stabijhoun",
+  "alias": "Frisian Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-staffordshire-bull-terrier",
+  "alias": "Staffbull",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-staffordshire-bull-terrier",
+  "alias": "Staffie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-staffordshire-bull-terrier",
+  "alias": "Stafford",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier"
+ },
+ {
+  "id": "dog-staffordshire-bull-terrier",
+  "alias": "Staffy",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-staffordshire-bull-terrier",
+  "alias": "Стаффбуль",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Стаффордширский_бультерьер"
+ },
+ {
+  "id": "dog-sulimov-dog",
+  "alias": "Собака Сулимова",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-sulimov-dog",
+  "alias": "Шакалайка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-sulimov-dog",
+  "alias": "Шалайка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-swedish-vallhund",
+  "alias": "Вестготский шпиц",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шведский_вальхунд"
+ },
+ {
+  "id": "dog-swedish-white-elkhound",
+  "alias": "Шведский белый элкхунд",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-swiss-hound",
+  "alias": "Schweizer Laufhund",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-taigan",
+  "alias": "Киргизская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тайган"
+ },
+ {
+  "id": "dog-taiwan-dog",
+  "alias": "Formosan Mountain Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-taiwan-dog",
+  "alias": "Формозская горная собака",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тайваньская_собака"
+ },
+ {
+  "id": "dog-thai-bangkaew-dog",
+  "alias": "Bangkaew Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-tosa",
+  "alias": "Japanese Mastiff",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-tosa",
+  "alias": "Японский мастиф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Тоса-ину"
+ },
+ {
+  "id": "dog-toy-fox-terrier",
+  "alias": "American Toy Terrier",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-toy-fox-terrier",
+  "alias": "Amertoy",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Toy_Fox_Terrier"
+ },
+ {
+  "id": "dog-tyva-yt",
+  "alias": "Тувинская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-valencian-terrier",
+  "alias": "Ratonero Valenciano",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Ratonero_Valenciano"
+ },
+ {
+  "id": "dog-valencian-terrier",
+  "alias": "Валенсийский ратер",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-valencian-terrier",
+  "alias": "Ратонеро валенсиано",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Ратонеро_валенсиано&redirect=no"
+ },
+ {
+  "id": "dog-weimaraner",
+  "alias": "Веймарская легавая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Веймаранер"
+ },
+ {
+  "id": "dog-welsh-corgi-cardigan",
+  "alias": "Cardigan Corgi",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/w/index.php?title=Cardigan_corgi&redirect=no"
+ },
+ {
+  "id": "dog-welsh-corgi-pembroke",
+  "alias": "Pembroke Corgi",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi"
+ },
+ {
+  "id": "dog-welsh-terrier",
+  "alias": "Уэльский терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Вельштерьер"
+ },
+ {
+  "id": "dog-west-highland-white-terrier",
+  "alias": "Westie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-west-highland-white-terrier",
+  "alias": "Вест хайленд вайт терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Вест-хайленд-уайт-терьер"
+ },
+ {
+  "id": "dog-west-highland-white-terrier",
+  "alias": "Вэст хайленд уайт терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Вэст_хайленд_уайт_терьер&redirect=no"
+ },
+ {
+  "id": "dog-west-highland-white-terrier",
+  "alias": "Уэст-хайленд-уайт-терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Уэст-хайленд-уайт-терьер&redirect=no"
+ },
+ {
+  "id": "dog-west-highland-white-terrier",
+  "alias": "Уэсти",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Уэсти&redirect=no"
+ },
+ {
+  "id": "dog-west-siberian-laika",
+  "alias": "Западно-сибирская лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Западно-сибирская_лайка&redirect=no"
+ },
+ {
+  "id": "dog-west-siberian-laika",
+  "alias": "ЗСЛ",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Западносибирская_лайка"
+ },
+ {
+  "id": "dog-wetterhoun",
+  "alias": "Frisian Water Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-wetterhoun",
+  "alias": "Веттерхун",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-whippet",
+  "alias": "Малая английская борзая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Уиппет"
+ },
+ {
+  "id": "dog-white-swiss-shepherd-dog",
+  "alias": "Американо-канадская белая овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-white-swiss-shepherd-dog",
+  "alias": "БШО",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Белая_швейцарская_овчарка"
+ },
+ {
+  "id": "dog-wire-haired-pointing-griffon-korthals",
+  "alias": "Korthals Griffon",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Wirehaired_Pointing_Griffon"
+ },
+ {
+  "id": "dog-wire-haired-pointing-griffon-korthals",
+  "alias": "Wirehaired Pointing Griffon",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-wire-haired-pointing-griffon-korthals",
+  "alias": "Гриффон Кортальса",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-wirehaired-slovakian-pointer",
+  "alias": "Slovak Rough-haired Pointer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Slovak_Rough-haired_Pointer"
+ },
+ {
+  "id": "dog-wirehaired-slovakian-pointer",
+  "alias": "Slovakian Rough-haired Pointer",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-wirehaired-slovakian-pointer",
+  "alias": "Словацкий грубошёрстный пойнтер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Словацкая_грубошёрстная_легавая"
+ },
+ {
+  "id": "dog-xoloitzcuintle",
+  "alias": "Mexican Hairless Dog",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-xoloitzcuintle",
+  "alias": "Xolo",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-xoloitzcuintle",
+  "alias": "ксоло",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-xoloitzcuintle",
+  "alias": "мексиканская голая собака",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-xoloitzcuintle",
+  "alias": "шоло",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-yorkshire-terrier",
+  "alias": "Yorkie",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-yorkshire-terrier",
+  "alias": "Йорк",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Йоркширский_терьер"
+ },
+ {
+  "id": "dog-yorkshire-terrier",
+  "alias": "Йоркшир-терьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Йоркшир-терьер&redirect=no"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Sarplaninac",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Šarplaninac"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Sharplanina",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Šarplaninac",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Šarplaninac"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Шарпланинац",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шарпланинская_овчарка"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Шарпланинская овчарка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "dog-yugoslavian-shepherd-dog-sharplanina",
+  "alias": "Югославская овчарка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Шарпланинская_овчарка"
+ },
+ {
+  "id": "ferret-ferret",
+  "alias": "фуро",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Фретка"
+ },
+ {
+  "id": "ferret-ferret",
+  "alias": "хорь",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Фретка"
+ },
+ {
+  "id": "mix",
+  "alias": "alley cat",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "DLH",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "DMH",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "domestic medium-haired",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "moggie",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "Двортерьер",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Двортерьер&redirect=no"
+ },
+ {
+  "id": "rabbit-rabbit",
+  "alias": "bunny",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Rabbit"
+ },
+ {
+  "id": "rabbit-rabbit",
+  "alias": "карликовый баран",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Карликовый_баран&redirect=no"
+ },
+ {
+  "id": "reptile-bearded-dragon",
+  "alias": "бородатый дракон",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Бородатый_дракон&redirect=no"
+ },
+ {
+  "id": "reptile-gecko",
+  "alias": "бананоед",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Ресничный_геккон-бананоед"
+ },
+ {
+  "id": "reptile-gecko",
+  "alias": "гемитеконикс",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Поясохвостый_векоподвижный_геккон"
+ },
+ {
+  "id": "reptile-snake",
+  "alias": "ball python",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Ball_python"
+ },
+ {
+  "id": "reptile-snake",
+  "alias": "boa constrictor",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Boa_constrictor"
+ },
+ {
+  "id": "reptile-snake",
+  "alias": "Burmese python",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Burmese_python"
+ },
+ {
+  "id": "reptile-snake",
+  "alias": "royal python",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Ball_python"
+ },
+ {
+  "id": "reptile-turtle",
+  "alias": "red-eared terrapin",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Red-eared_slider"
+ },
+ {
+  "id": "reptile-turtle",
+  "alias": "красноухая",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Красноухая_черепаха"
+ },
+ {
+  "id": "small_pet-degu",
+  "alias": "чилийская белка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Дегу"
+ },
+ {
+  "id": "small_pet-djungarian-hamster",
+  "alias": "Siberian hamster",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Winter_white_dwarf_hamster"
+ },
+ {
+  "id": "small_pet-djungarian-hamster",
+  "alias": "winter white hamster",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Winter_white_dwarf_hamster"
+ },
+ {
+  "id": "small_pet-djungarian-hamster",
+  "alias": "джунгарский",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Джунгарский_хомячок"
+ },
+ {
+  "id": "small_pet-guinea-pig",
+  "alias": "skinny pig",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Skinny_pig"
+ },
+ {
+  "id": "small_pet-guinea-pig",
+  "alias": "американский тедди",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Морская_свинка"
+ },
+ {
+  "id": "small_pet-guinea-pig",
+  "alias": "скинни",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Скинни"
+ },
+ {
+  "id": "small_pet-rat",
+  "alias": "dumbo",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Fancy_rat"
+ },
+ {
+  "id": "small_pet-rat",
+  "alias": "дамбо",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Декоративные_крысы"
+ },
+ {
+  "id": "small_pet-sugar-glider",
+  "alias": "сахарная летяга",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Сахарная_летяга&redirect=no"
+ },
+ {
+  "id": "small_pet-syrian-hamster",
+  "alias": "переднеазиатский хомяк",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Сирийский_хомячок"
+ },
+ {
+  "id": "small_pet-syrian-hamster",
+  "alias": "сирийский",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Сирийский_хомячок"
+ }
+]

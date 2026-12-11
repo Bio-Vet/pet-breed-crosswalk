@@ -1,0 +1,208 @@
+{
+ "results": {
+  "bindings": [
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q38655"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Spitz"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Spitz"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": ""
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": "Волчий шпиц"
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Немецкий шпиц"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Немецкий шпиц"
+    },
+    "akc": {
+     "type": "literal",
+     "value": "german-spitz"
+    }
+   },
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q38726"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Labrador Retriever"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Labrador Retriever"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "CA"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": "Labrador|Lab"
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": "Лабрадор-ретривер|Лабрадор"
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Лабрадор ретривер"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Лабрадор-ретривер"
+    },
+    "akc": {
+     "type": "literal",
+     "value": "labrador-retriever"
+    }
+   },
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q38726"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Labrador Retriever"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Labrador Retriever"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "GB"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": "Labrador|Lab"
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": "Лабрадор-ретривер|Лабрадор"
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Лабрадор ретривер"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Лабрадор-ретривер"
+    },
+    "akc": {
+     "type": "literal",
+     "value": "labrador-retriever"
+    }
+   },
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1742290"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kintamani"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kintamani (dog breed)"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "ID"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": "Bali Berghund"
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": ""
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Кинтамани"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Кинтамани (порода собак)"
+    }
+   },
+   {
+    "b": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q38312"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rajapalayam"
+    },
+    "enwiki": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rajapalayam dog"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "IN"
+    },
+    "aliases_en": {
+     "type": "literal",
+     "value": "Rajapalayam dog|Rajapalayam Hound"
+    },
+    "aliases_ru": {
+     "type": "literal",
+     "value": ""
+    },
+    "ru": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Раджапалайям"
+    },
+    "ruwiki": {
+     "xml:lang": "ru",
+     "type": "literal",
+     "value": "Раджапалайям (порода собак)"
+    }
+   }
+  ]
+ }
+}

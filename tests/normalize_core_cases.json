@@ -1,0 +1,380 @@
+[
+ {
+  "text": "Йоркширский Терьер",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier",
+  "how": "exact"
+ },
+ {
+  "text": "йорк",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier",
+  "how": "alias"
+ },
+ {
+  "text": "  ЙОРК ",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier",
+  "how": "alias"
+ },
+ {
+  "text": "Yorkshire terrier",
+  "species": null,
+  "id": "dog-yorkshire-terrier",
+  "how": "exact"
+ },
+ {
+  "text": "yorkie",
+  "species": null,
+  "id": "dog-yorkshire-terrier",
+  "how": "alias"
+ },
+ {
+  "text": "Чихуахуa",
+  "species": "dog",
+  "id": "dog-chihuahua",
+  "how": "exact"
+ },
+ {
+  "text": "чихуа-хуа",
+  "species": "dog",
+  "id": "dog-chihuahua",
+  "how": "tokens"
+ },
+ {
+  "text": "Чихуахуя",
+  "species": "dog",
+  "id": "dog-chihuahua",
+  "how": "fuzzy"
+ },
+ {
+  "text": "шпиц померанский",
+  "species": "dog",
+  "id": "dog-german-spitz-pomeranian",
+  "how": "tokens"
+ },
+ {
+  "text": "Померанский шпиц",
+  "species": "dog",
+  "id": "dog-german-spitz-pomeranian",
+  "how": "exact"
+ },
+ {
+  "text": "померанец",
+  "species": "dog",
+  "id": "dog-german-spitz-pomeranian",
+  "how": "alias"
+ },
+ {
+  "text": "кляйншпиц",
+  "species": "dog",
+  "id": "dog-german-spitz-miniature-spitz",
+  "how": "alias"
+ },
+ {
+  "text": "шпиц",
+  "species": "dog",
+  "id": "dog-group-spitz",
+  "how": "alias"
+ },
+ {
+  "text": "Шпиц",
+  "species": null,
+  "id": "dog-group-spitz",
+  "how": "alias"
+ },
+ {
+  "text": "немецкий шпиц",
+  "species": "dog",
+  "id": "dog-german-spitz",
+  "how": "exact"
+ },
+ {
+  "text": "Абиссинская",
+  "species": null,
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "Абиссинская",
+  "species": "cat",
+  "id": "cat-abyssinian",
+  "how": "exact"
+ },
+ {
+  "text": "абиссинская кошка",
+  "species": null,
+  "id": "cat-abyssinian",
+  "how": "exact"
+ },
+ {
+  "text": "Абиссинская",
+  "species": "small_pet",
+  "id": "small_pet-abyssinian-guinea-pig",
+  "how": "exact"
+ },
+ {
+  "text": "Абиссинская",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "Такса Кроличья Гладкошерстная",
+  "species": "dog",
+  "id": "dog-dachshund-rabbit-dachshund",
+  "how": "tokens"
+ },
+ {
+  "text": "такса",
+  "species": "dog",
+  "id": "dog-dachshund",
+  "how": "exact"
+ },
+ {
+  "text": "кроличья такса",
+  "species": "dog",
+  "id": "dog-dachshund-rabbit-dachshund",
+  "how": "alias"
+ },
+ {
+  "text": "1",
+  "species": "dog",
+  "id": "unknown",
+  "how": "empty"
+ },
+ {
+  "text": "-",
+  "species": "cat",
+  "id": "unknown",
+  "how": "empty"
+ },
+ {
+  "text": "",
+  "species": "dog",
+  "id": "unknown",
+  "how": "empty"
+ },
+ {
+  "text": "???",
+  "species": null,
+  "id": "unknown",
+  "how": "empty"
+ },
+ {
+  "text": null,
+  "species": "dog",
+  "id": "unknown",
+  "how": "empty"
+ },
+ {
+  "text": "б/п",
+  "species": "dog",
+  "id": "mix",
+  "how": "alias"
+ },
+ {
+  "text": "Метис",
+  "species": "cat",
+  "id": "mix",
+  "how": "exact"
+ },
+ {
+  "text": "Домашняя",
+  "species": "cat",
+  "id": "mix",
+  "how": "alias"
+ },
+ {
+  "text": "беспородная",
+  "species": null,
+  "id": "mix",
+  "how": "alias"
+ },
+ {
+  "text": "не указана",
+  "species": "dog",
+  "id": "unknown",
+  "how": "alias"
+ },
+ {
+  "text": "Кавапу",
+  "species": "dog",
+  "id": "dog-designer-cavapoo",
+  "how": "exact"
+ },
+ {
+  "text": "Лабрадр",
+  "species": "dog",
+  "id": "dog-labrador-retriever",
+  "how": "fuzzy"
+ },
+ {
+  "text": "лабрадор",
+  "species": "dog",
+  "id": "dog-labrador-retriever",
+  "how": "alias"
+ },
+ {
+  "text": "Лабрадор-ретривер",
+  "species": "dog",
+  "id": "dog-labrador-retriever",
+  "how": "exact"
+ },
+ {
+  "text": "ретривер лабрадор",
+  "species": "dog",
+  "id": "dog-labrador-retriever",
+  "how": "tokens"
+ },
+ {
+  "text": "Мейн кун",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "exact"
+ },
+ {
+  "text": "мейн-кун",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "exact"
+ },
+ {
+  "text": "Мэйн-кун",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "fuzzy"
+ },
+ {
+  "text": "мейнкун",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "tokens"
+ },
+ {
+  "text": "Maine Coon cat",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "exact"
+ },
+ {
+  "text": "кошка мейн-кун",
+  "species": "cat",
+  "id": "cat-maine-coon",
+  "how": "exact"
+ },
+ {
+  "text": "Старое название",
+  "species": "dog",
+  "id": "dog-chihuahua",
+  "how": "exact"
+ },
+ {
+  "text": "такс",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "кот",
+  "species": "cat",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "Сфинкс",
+  "species": "cat",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "канадский сфинкс",
+  "species": "cat",
+  "id": "cat-sphynx",
+  "how": "exact"
+ },
+ {
+  "text": "Крыса",
+  "species": "small_pet",
+  "id": "small_pet-rat",
+  "how": "exact"
+ },
+ {
+  "text": "Крыса",
+  "species": null,
+  "id": "small_pet-rat",
+  "how": "exact"
+ },
+ {
+  "text": "декоративная крыса",
+  "species": "small_pet",
+  "id": "small_pet-rat",
+  "how": "alias"
+ },
+ {
+  "text": "бегемот",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "ёркширский терьер",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier",
+  "how": "fuzzy"
+ },
+ {
+  "text": "Йоркширский терьер (мини)",
+  "species": "dog",
+  "id": "dog-yorkshire-terrier",
+  "how": "tokens"
+ },
+ {
+  "text": "Амстафф-терьер",
+  "species": "dog",
+  "id": "dog-american-staffordshire-terrier",
+  "how": "tokens"
+ },
+ {
+  "text": "терьер",
+  "species": "dog",
+  "id": "dog-group-terrier",
+  "how": "alias"
+ },
+ {
+  "text": "такса терьер",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "метис такса",
+  "species": "dog",
+  "id": "mix",
+  "how": "tokens"
+ },
+ {
+  "text": "Berger de Beauce",
+  "species": "dog",
+  "id": "dog-beauceron",
+  "how": "exact"
+ },
+ {
+  "text": "Стаффордширский Буль Терьер",
+  "species": "dog",
+  "id": "dog-staffordshire-bull-terrier",
+  "how": "tokens"
+ },
+ {
+  "text": "чёрный тереьр",
+  "species": "dog",
+  "id": "dog-black-russian-terrier",
+  "how": "fuzzy"
+ },
+ {
+  "text": "Озёрный терьер",
+  "species": "dog",
+  "id": "dog-group-terrier",
+  "how": "tokens"
+ }
+]
