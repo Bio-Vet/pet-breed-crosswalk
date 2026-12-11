@@ -878,7 +878,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Американский кёрл длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/american-curl/",
@@ -985,11 +987,11 @@
    "replaced_by": null
   },
   {
-   "id": "cat-aphrodite-s-giant",
+   "id": "cat-aphrodites-giant-longhair",
    "kind": "breed",
    "species": "cat",
    "name_ru": null,
-   "name_en": "Aphrodite's Giant",
+   "name_en": "Aphrodite's Giant Longhair",
    "name_orig": null,
    "parent": null,
    "members": [],
@@ -1006,7 +1008,9 @@
    "wikidata": "Q5200515",
    "health_ref": null,
    "aliases_ru": [],
-   "aliases_en": [],
+   "aliases_en": [
+    "Aphrodite's Giant"
+   ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
     "country": "https://www.wikidata.org/wiki/Q5200515",
@@ -1017,7 +1021,7 @@
    "replaced_by": null
   },
   {
-   "id": "cat-aphrodite-s-giant-shorthair",
+   "id": "cat-aphrodites-giant-shorthair",
    "kind": "breed",
    "species": "cat",
    "name_ru": null,
@@ -1133,7 +1137,9 @@
    "country": "GB",
    "wikidata": "Q7986",
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Азиатская длинношёрстная"
+   ],
    "aliases_en": [
     "Tiffanie"
    ],
@@ -1212,6 +1218,44 @@
    "replaced_by": null
   },
   {
+   "id": "cat-balinese",
+   "kind": "breed",
+   "species": "cat",
+   "name_ru": "Балинезийская кошка",
+   "name_en": "Balinese",
+   "name_orig": null,
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "fci": null,
+   "rkf": null,
+   "cat_registries": {
+    "wcf": true,
+    "fife": true,
+    "tica": true,
+    "cfa": true
+   },
+   "country": null,
+   "wikidata": "Q9665",
+   "health_ref": "balinez",
+   "aliases_ru": [
+    "Сиамская длинношёрстная",
+    "балийская кошка",
+    "балинез"
+   ],
+   "aliases_en": [
+    "Siamese Longhair"
+   ],
+   "sources": {
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/balinese/",
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Балинезийская_кошка",
+    "wikidata": "https://www.wikidata.org/wiki/Q9665"
+   },
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
    "id": "cat-bengal",
    "kind": "breed",
    "species": "cat",
@@ -1267,7 +1311,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Бенгальская длинношёрстная"
+   ],
    "aliases_en": [
     "Cashmere"
    ],
@@ -1312,11 +1358,11 @@
    "replaced_by": null
   },
   {
-   "id": "cat-brasilian-shorthair",
+   "id": "cat-brazilian-shorthair",
    "kind": "breed",
    "species": "cat",
    "name_ru": "Бразильская короткошёрстная кошка",
-   "name_en": "Brasilian Shorthair",
+   "name_en": "Brazilian Shorthair",
    "name_orig": null,
    "parent": null,
    "members": [],
@@ -1334,7 +1380,7 @@
    "health_ref": null,
    "aliases_ru": [],
    "aliases_en": [
-    "Brazilian Shorthair"
+    "Brasilian Shorthair"
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -1367,7 +1413,9 @@
    "country": "GB",
    "wikidata": "Q29268",
    "health_ref": "britanskaya-dlinnosherstnaya",
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Британская длинношёрстная"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
@@ -1566,7 +1614,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Бурмилла длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/burmilla/",
@@ -1606,43 +1656,6 @@
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Канадский_сфинкс",
     "wikidata": "https://www.wikidata.org/wiki/Q42712"
-   },
-   "deprecated": false,
-   "replaced_by": null
-  },
-  {
-   "id": "cat-celtic",
-   "kind": "breed",
-   "species": "cat",
-   "name_ru": "Европейская кошка",
-   "name_en": "Celtic",
-   "name_orig": null,
-   "parent": null,
-   "members": [],
-   "parents": [],
-   "fci": null,
-   "rkf": null,
-   "cat_registries": {
-    "wcf": true,
-    "fife": true,
-    "tica": null,
-    "cfa": false
-   },
-   "country": "SE",
-   "wikidata": "Q20793",
-   "health_ref": "evropeyskaya-korotkosherstnaya",
-   "aliases_ru": [
-    "кельтская кошка"
-   ],
-   "aliases_en": [
-    "European Shorthair"
-   ],
-   "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
-    "country": "https://www.wikidata.org/wiki/Q20793",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
-    "name_ru": "https://ru.wikipedia.org/wiki/Европейская_кошка",
-    "wikidata": "https://www.wikidata.org/wiki/Q20793"
    },
    "deprecated": false,
    "replaced_by": null
@@ -1865,7 +1878,9 @@
    "country": null,
    "wikidata": "Q2933986",
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Корниш-рекс длинношёрстный"
+   ],
    "aliases_en": [
     "Californian Rex"
    ],
@@ -1895,10 +1910,11 @@
     "tica": true,
     "cfa": true
    },
-   "country": "CA",
+   "country": null,
    "wikidata": "Q42578",
    "health_ref": "kimrik",
    "aliases_ru": [
+    "Мэнкс длинношёрстный",
     "кимрик"
    ],
    "aliases_en": [
@@ -1906,7 +1922,6 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/manx/",
-    "country": "https://www.wikidata.org/wiki/Q42578",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Кимрийская_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42578"
@@ -2049,6 +2064,44 @@
    "replaced_by": null
   },
   {
+   "id": "cat-european-shorthair",
+   "kind": "breed",
+   "species": "cat",
+   "name_ru": "Европейская кошка",
+   "name_en": "European Shorthair",
+   "name_orig": null,
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "fci": null,
+   "rkf": null,
+   "cat_registries": {
+    "wcf": true,
+    "fife": true,
+    "tica": null,
+    "cfa": false
+   },
+   "country": "SE",
+   "wikidata": "Q20793",
+   "health_ref": "evropeyskaya-korotkosherstnaya",
+   "aliases_ru": [
+    "Европейская короткошёрстная",
+    "кельтская кошка"
+   ],
+   "aliases_en": [
+    "Celtic"
+   ],
+   "sources": {
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
+    "country": "https://www.wikidata.org/wiki/Q20793",
+    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
+    "name_ru": "https://ru.wikipedia.org/wiki/Европейская_кошка",
+    "wikidata": "https://www.wikidata.org/wiki/Q20793"
+   },
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
    "id": "cat-exotic-shorthair",
    "kind": "breed",
    "species": "cat",
@@ -2070,6 +2123,7 @@
    "wikidata": "Q42555",
    "health_ref": "ekzoticheskaya-korotkosherstnaya",
    "aliases_ru": [
+    "Экзотическая короткошёрстная",
     "экзот"
    ],
    "aliases_en": [],
@@ -2205,7 +2259,7 @@
    "fci": null,
    "rkf": null,
    "cat_registries": null,
-   "country": "MM",
+   "country": null,
    "wikidata": "Q42573",
    "health_ref": "burmanskaya",
    "aliases_ru": [
@@ -2218,7 +2272,6 @@
     "Burmese (type)"
    ],
    "sources": {
-    "country": "https://www.wikidata.org/wiki/Q42573",
     "name_en": "curated by BioVet (common name, not a registry fact)",
     "name_ru": "curated by BioVet (common name, not a registry fact)",
     "wikidata": "https://www.wikidata.org/wiki/Q42573"
@@ -2352,7 +2405,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Шотландская вислоухая длинношёрстная"
+   ],
    "aliases_en": [
     "Scottish Fold Longhair"
    ],
@@ -2486,7 +2541,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Японский бобтейл длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/japanese-bobtail/",
@@ -2581,7 +2638,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Карельский бобтейл длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -2742,7 +2801,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Курильский бобтейл длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
@@ -2752,11 +2813,11 @@
    "replaced_by": null
   },
   {
-   "id": "cat-la-perm",
+   "id": "cat-laperm",
    "kind": "breed",
    "species": "cat",
    "name_ru": "Лаперм",
-   "name_en": "La Perm",
+   "name_en": "LaPerm",
    "name_orig": null,
    "parent": null,
    "members": [],
@@ -2773,7 +2834,9 @@
    "wikidata": "Q42639",
    "health_ref": "la-perm",
    "aliases_ru": [],
-   "aliases_en": [],
+   "aliases_en": [
+    "La Perm"
+   ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/laperm/",
     "country": "https://www.wikidata.org/wiki/Q42639",
@@ -2805,7 +2868,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": "la-perm",
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Лаперм длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/laperm/",
@@ -3042,7 +3107,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Менуэт длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -3105,7 +3172,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Манчкин длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -3132,16 +3201,17 @@
     "tica": true,
     "cfa": false
    },
-   "country": "US",
+   "country": null,
    "wikidata": "Q42647",
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Русская голубая длинношёрстная"
+   ],
    "aliases_en": [
     "Russian Blue Longhair"
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
-    "country": "https://www.wikidata.org/wiki/Q42647",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Нибелунг_(порода_кошек)",
     "wikidata": "https://www.wikidata.org/wiki/Q42647"
@@ -3271,7 +3341,9 @@
    "country": null,
    "wikidata": "Q2099338",
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Ориентальная длинношёрстная"
+   ],
    "aliases_en": [
     "Mandarin"
    ],
@@ -3305,6 +3377,7 @@
    "wikidata": "Q42696",
    "health_ref": "orientalnaya",
    "aliases_ru": [
+    "Ориентальная короткошёрстная",
     "ориентал"
    ],
    "aliases_en": [],
@@ -3473,7 +3546,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Пиксибоб длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -3601,7 +3676,7 @@
     "tica": true,
     "cfa": true
    },
-   "country": "FR",
+   "country": null,
    "wikidata": "Q42563",
    "health_ref": null,
    "aliases_ru": [
@@ -3614,7 +3689,6 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/birman/",
-    "country": "https://www.wikidata.org/wiki/Q42563",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Бирманская_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42563"
@@ -3778,7 +3852,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Селкирк-рекс длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/selkirk-rex/",
@@ -3845,44 +3921,6 @@
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Сиамская_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42604"
-   },
-   "deprecated": false,
-   "replaced_by": null
-  },
-  {
-   "id": "cat-siamese-longhair",
-   "kind": "breed",
-   "species": "cat",
-   "name_ru": "Балинезийская кошка",
-   "name_en": "Siamese Longhair",
-   "name_orig": null,
-   "parent": null,
-   "members": [],
-   "parents": [],
-   "fci": null,
-   "rkf": null,
-   "cat_registries": {
-    "wcf": true,
-    "fife": true,
-    "tica": true,
-    "cfa": true
-   },
-   "country": "TH",
-   "wikidata": "Q9665",
-   "health_ref": "balinez",
-   "aliases_ru": [
-    "балийская кошка",
-    "балинез"
-   ],
-   "aliases_en": [
-    "Balinese"
-   ],
-   "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/balinese/",
-    "country": "https://www.wikidata.org/wiki/Q9665",
-    "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
-    "name_ru": "https://ru.wikipedia.org/wiki/Балинезийская_кошка",
-    "wikidata": "https://www.wikidata.org/wiki/Q9665"
    },
    "deprecated": false,
    "replaced_by": null
@@ -4008,14 +4046,13 @@
     "tica": null,
     "cfa": false
    },
-   "country": "KE",
+   "country": null,
    "wikidata": "Q2075066",
    "health_ref": null,
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
-    "country": "https://www.wikidata.org/wiki/Q2075066",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Сококе",
     "wikidata": "https://www.wikidata.org/wiki/Q2075066"
@@ -4107,7 +4144,7 @@
     "tica": true,
     "cfa": false
    },
-   "country": "TH",
+   "country": null,
    "wikidata": "Q42732",
    "health_ref": null,
    "aliases_ru": [],
@@ -4118,7 +4155,6 @@
    ],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml",
-    "country": "https://www.wikidata.org/wiki/Q42732",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Тайская_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42732"
@@ -4144,7 +4180,7 @@
     "tica": true,
     "cfa": true
    },
-   "country": "CA",
+   "country": null,
    "wikidata": "Q42726",
    "health_ref": "tonkinskaya",
    "aliases_ru": [
@@ -4153,7 +4189,6 @@
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/tonkinese/",
-    "country": "https://www.wikidata.org/wiki/Q42726",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Тонкинская_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42726"
@@ -4182,7 +4217,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Тонкинская длинношёрстная"
+   ],
    "aliases_en": [
     "Tibetan"
    ],
@@ -4439,7 +4476,9 @@
    "country": null,
    "wikidata": null,
    "health_ref": null,
-   "aliases_ru": [],
+   "aliases_ru": [
+    "Уральский рекс длинношёрстный"
+   ],
    "aliases_en": [],
    "sources": {
     "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml",
@@ -4517,6 +4556,7 @@
     "country": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html",
     "fci": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html",
     "name_en": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html",
     "name_ru": "https://info.rkf.online/article/6596c61d-14f0-55a3-8abd-1f24022d1d05",
     "rkf": "https://info.rkf.online/article/6596c61d-14f0-55a3-8abd-1f24022d1d05",
     "wikidata": "https://www.wikidata.org/wiki/Q21074"
@@ -4667,8 +4707,12 @@
    "country": "JP",
    "wikidata": "Q29164",
    "health_ref": "akita-inu",
-   "aliases_ru": [],
-   "aliases_en": [],
+   "aliases_ru": [
+    "Акита-ину"
+   ],
+   "aliases_en": [
+    "Akita Inu"
+   ],
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/AKITA-255.html",
     "fci": "https://www.fci.be/en/nomenclature/AKITA-255.html",
@@ -4848,6 +4892,7 @@
     "country": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html",
     "fci": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html",
     "name_en": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html",
     "name_ru": "https://info.rkf.online/article/bff2d4ec-13bd-52c5-933a-350810a11834",
     "rkf": "https://info.rkf.online/article/bff2d4ec-13bd-52c5-933a-350810a11834",
     "wikidata": "https://www.wikidata.org/wiki/Q37498"
@@ -5307,6 +5352,7 @@
     "country": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html",
     "fci": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html",
     "name_en": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html",
     "name_ru": "https://info.rkf.online/article/2e3a9497-ffaf-5a45-9240-e8fbc4604857",
     "rkf": "https://info.rkf.online/article/2e3a9497-ffaf-5a45-9240-e8fbc4604857",
     "wikidata": "https://www.wikidata.org/wiki/Q38209"
@@ -5377,6 +5423,7 @@
     "country": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html",
     "fci": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html",
     "name_en": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html",
     "name_ru": "https://info.rkf.online/article/46865f2c-ddef-5abd-b821-a51430268bea",
     "rkf": "https://info.rkf.online/article/46865f2c-ddef-5abd-b821-a51430268bea",
     "wikidata": "https://www.wikidata.org/wiki/Q1762702"
@@ -5416,6 +5463,7 @@
     "country": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html",
     "fci": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html",
     "name_en": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html",
     "name_ru": "https://info.rkf.online/article/883c179c-4c90-580b-b6f3-a85dede3473d",
     "rkf": "https://info.rkf.online/article/883c179c-4c90-580b-b6f3-a85dede3473d",
     "wikidata": "https://www.wikidata.org/wiki/Q37697"
@@ -5482,6 +5530,7 @@
     "country": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html",
     "fci": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html",
     "name_en": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html",
     "name_ru": "https://info.rkf.online/article/50cf48a3-4ccb-5866-9901-6538a3286f3d",
     "rkf": "https://info.rkf.online/article/50cf48a3-4ccb-5866-9901-6538a3286f3d",
     "wikidata": "https://www.wikidata.org/wiki/Q37664"
@@ -5589,6 +5638,7 @@
     "country": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html",
     "fci": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html",
     "name_en": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html",
     "name_ru": "https://info.rkf.online/article/04f80469-c495-55f6-a1d9-2d982cb8aff0",
     "rkf": "https://info.rkf.online/article/04f80469-c495-55f6-a1d9-2d982cb8aff0",
     "wikidata": "https://www.wikidata.org/wiki/Q37758"
@@ -5632,6 +5682,7 @@
     "country": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html",
     "fci": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html",
     "name_en": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html",
     "name_ru": "https://info.rkf.online/article/1649e175-8a32-54e5-9db5-113562ca1533",
     "rkf": "https://info.rkf.online/article/1649e175-8a32-54e5-9db5-113562ca1533",
     "wikidata": "https://www.wikidata.org/wiki/Q37904"
@@ -5918,6 +5969,7 @@
     "country": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html",
     "fci": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html",
     "name_en": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html",
     "name_ru": "https://info.rkf.online/article/a9b41386-a300-5c3f-a3cd-a02aa25b3313",
     "rkf": "https://info.rkf.online/article/a9b41386-a300-5c3f-a3cd-a02aa25b3313",
     "wikidata": "https://www.wikidata.org/wiki/Q11385"
@@ -5955,6 +6007,7 @@
     "country": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html",
     "fci": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html",
     "name_en": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html",
     "name_ru": "https://info.rkf.online/article/4f3c6bec-ebe8-599b-9ebd-79f764a8c873",
     "rkf": "https://info.rkf.online/article/4f3c6bec-ebe8-599b-9ebd-79f764a8c873",
     "wikidata": "https://www.wikidata.org/wiki/Q38426"
@@ -5994,6 +6047,7 @@
     "country": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html",
     "fci": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html",
     "name_en": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html",
     "name_ru": "https://info.rkf.online/article/e50ecff6-f064-526e-a065-1db7cc4b90c4",
     "rkf": "https://info.rkf.online/article/e50ecff6-f064-526e-a065-1db7cc4b90c4",
     "wikidata": "https://www.wikidata.org/wiki/Q37727"
@@ -6123,7 +6177,7 @@
    "fci": null,
    "rkf": null,
    "cat_registries": null,
-   "country": "ES",
+   "country": null,
    "wikidata": "Q38653",
    "health_ref": null,
    "aliases_ru": [],
@@ -6131,7 +6185,6 @@
     "Euskal Artzain Txakurra"
    ],
    "sources": {
-    "country": "https://www.wikidata.org/wiki/Q38653",
     "name_en": "https://www.wikidata.org/wiki/Q38653",
     "name_ru": "https://ru.wikipedia.org/wiki/Баскская_овчарка",
     "wikidata": "https://www.wikidata.org/wiki/Q38653"
@@ -6249,6 +6302,7 @@
     "country": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html",
     "fci": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html",
     "name_en": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html",
     "name_ru": "https://info.rkf.online/article/54ec69d8-3668-5ed3-a13c-35fd9759fb7a",
     "rkf": "https://info.rkf.online/article/54ec69d8-3668-5ed3-a13c-35fd9759fb7a",
     "wikidata": "https://www.wikidata.org/wiki/Q37576"
@@ -6323,6 +6377,7 @@
     "country": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html",
     "fci": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html",
     "name_en": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html",
     "name_ru": "https://info.rkf.online/article/772bac5a-9734-5ca1-92b3-d388cd91f8f9",
     "rkf": "https://info.rkf.online/article/772bac5a-9734-5ca1-92b3-d388cd91f8f9",
     "wikidata": "https://www.wikidata.org/wiki/Q37478"
@@ -6403,6 +6458,7 @@
     "country": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
     "fci": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
     "name_en": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
     "name_ru": "https://info.rkf.online/article/39d75955-8178-5295-862a-8ee806a72e79",
     "rkf": "https://info.rkf.online/article/39d75955-8178-5295-862a-8ee806a72e79",
     "wikidata": "https://www.wikidata.org/wiki/Q37720"
@@ -6481,6 +6537,7 @@
     "country": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
     "fci": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
     "name_en": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
     "name_ru": "https://info.rkf.online/article/4bc7f2bc-7e80-5857-a0ee-304abe42c448",
     "rkf": "https://info.rkf.online/article/4bc7f2bc-7e80-5857-a0ee-304abe42c448",
     "wikidata": "https://www.wikidata.org/wiki/Q37624"
@@ -6652,6 +6709,7 @@
     "country": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
     "fci": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
     "name_en": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
     "name_ru": "https://info.rkf.online/article/b9a9e8f7-e2dd-5654-8803-88f36f53df7a",
     "rkf": "https://info.rkf.online/article/b9a9e8f7-e2dd-5654-8803-88f36f53df7a",
     "wikidata": "https://www.wikidata.org/wiki/Q38238"
@@ -6691,6 +6749,7 @@
     "country": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
     "fci": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
     "name_en": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
     "name_ru": "https://info.rkf.online/article/5d308ab4-e15d-519e-a692-4debf8f45adf",
     "rkf": "https://info.rkf.online/article/5d308ab4-e15d-519e-a692-4debf8f45adf",
     "wikidata": "https://www.wikidata.org/wiki/Q37608"
@@ -6729,6 +6788,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
     "name_en": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
     "name_ru": "https://info.rkf.online/article/ddb06c4a-8027-51d1-ac27-837ef3d0af9b",
     "rkf": "https://info.rkf.online/article/ddb06c4a-8027-51d1-ac27-837ef3d0af9b",
     "wikidata": "https://www.wikidata.org/wiki/Q37600"
@@ -6880,6 +6940,7 @@
     "country": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
     "fci": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
     "name_en": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
     "name_ru": "https://info.rkf.online/article/3a1b8464-7aad-5dd0-a2f5-2d31740e8a0d",
     "rkf": "https://info.rkf.online/article/3a1b8464-7aad-5dd0-a2f5-2d31740e8a0d",
     "wikidata": "https://www.wikidata.org/wiki/Q21098"
@@ -6917,6 +6978,7 @@
     "country": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html",
     "fci": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html",
     "name_en": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html",
     "name_ru": "https://info.rkf.online/article/83d6cf2d-1793-597f-a203-03c822940c51",
     "rkf": "https://info.rkf.online/article/83d6cf2d-1793-597f-a203-03c822940c51",
     "wikidata": "https://www.wikidata.org/wiki/Q37552"
@@ -6954,6 +7016,7 @@
     "country": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html",
     "fci": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html",
     "name_en": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html",
     "name_ru": "https://info.rkf.online/article/483adf5c-5b0f-54d8-8c56-4aa5b231f1d2",
     "rkf": "https://info.rkf.online/article/483adf5c-5b0f-54d8-8c56-4aa5b231f1d2",
     "wikidata": "https://www.wikidata.org/wiki/Q37991"
@@ -7020,6 +7083,7 @@
     "country": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html",
     "fci": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html",
     "name_en": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html",
     "name_ru": "https://info.rkf.online/article/ae6658c4-09a3-5753-9754-0981ff8d7123",
     "rkf": "https://info.rkf.online/article/ae6658c4-09a3-5753-9754-0981ff8d7123",
     "wikidata": "https://www.wikidata.org/wiki/Q37798"
@@ -7063,6 +7127,7 @@
     "country": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html",
     "fci": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html",
     "name_ru": "https://info.rkf.online/article/c0cc7d91-5e38-56cd-a0d4-392397174546",
     "rkf": "https://info.rkf.online/article/c0cc7d91-5e38-56cd-a0d4-392397174546",
     "wikidata": "https://www.wikidata.org/wiki/Q37746"
@@ -7102,6 +7167,7 @@
     "country": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html",
     "fci": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html",
     "name_ru": "https://info.rkf.online/article/61b7c421-d3fb-5f61-81c8-c44e914308ab",
     "rkf": "https://info.rkf.online/article/61b7c421-d3fb-5f61-81c8-c44e914308ab",
     "wikidata": "https://www.wikidata.org/wiki/Q37666"
@@ -7257,6 +7323,7 @@
     "country": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
     "fci": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
     "name_en": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
     "name_ru": "https://info.rkf.online/article/956218a5-370d-509f-93a4-d0ae96d3aa8e",
     "rkf": "https://info.rkf.online/article/956218a5-370d-509f-93a4-d0ae96d3aa8e",
     "wikidata": "https://www.wikidata.org/wiki/Q37866"
@@ -7295,6 +7362,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html",
     "name_ru": "https://info.rkf.online/article/d05e0b4b-9261-5b57-8682-c67125d26585",
     "rkf": "https://info.rkf.online/article/d05e0b4b-9261-5b57-8682-c67125d26585",
     "wikidata": "https://www.wikidata.org/wiki/Q39133"
@@ -7339,6 +7407,7 @@
     "country": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
     "fci": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
     "name_ru": "https://info.rkf.online/article/d7e3a4e1-1447-5396-9c77-e0568b811819",
     "rkf": "https://info.rkf.online/article/d7e3a4e1-1447-5396-9c77-e0568b811819",
     "wikidata": "https://www.wikidata.org/wiki/Q37692"
@@ -7415,6 +7484,7 @@
     "country": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html",
     "fci": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html",
     "name_ru": "https://info.rkf.online/article/4c7db183-ce22-54d0-b76b-802af6b04247",
     "rkf": "https://info.rkf.online/article/4c7db183-ce22-54d0-b76b-802af6b04247",
     "wikidata": "https://www.wikidata.org/wiki/Q37632"
@@ -7488,6 +7558,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/BOUVIER-DES-FLANDRES-191.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOUVIER-DES-FLANDRES-191.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOUVIER-DES-FLANDRES-191.html",
     "name_ru": "https://info.rkf.online/article/b0d60c27-7a3a-5fac-8bf9-d0eafd8e8fcc",
     "rkf": "https://info.rkf.online/article/b0d60c27-7a3a-5fac-8bf9-d0eafd8e8fcc",
     "wikidata": "https://www.wikidata.org/wiki/Q37896"
@@ -7527,6 +7598,7 @@
     "country": "https://www.fci.be/en/nomenclature/BOXER-144.html",
     "fci": "https://www.fci.be/en/nomenclature/BOXER-144.html",
     "name_en": "https://www.fci.be/en/nomenclature/BOXER-144.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BOXER-144.html",
     "name_ru": "https://info.rkf.online/article/1dbd4156-b3a0-5e5f-9bff-79b3026ebec6",
     "rkf": "https://info.rkf.online/article/1dbd4156-b3a0-5e5f-9bff-79b3026ebec6",
     "wikidata": "https://www.wikidata.org/wiki/Q38496"
@@ -7596,6 +7668,7 @@
     "country": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html",
     "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html",
     "name_en": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html",
     "name_ru": "https://info.rkf.online/article/f4aa0775-f2f1-521f-a5f2-03ecbd71dbcc",
     "rkf": "https://info.rkf.online/article/f4aa0775-f2f1-521f-a5f2-03ecbd71dbcc",
     "wikidata": "https://www.wikidata.org/wiki/Q38509"
@@ -7633,6 +7706,7 @@
     "country": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html",
     "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html",
     "name_en": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html",
     "name_ru": "https://info.rkf.online/article/58cce98f-ac84-5a8f-9ad5-c27266494645",
     "rkf": "https://info.rkf.online/article/58cce98f-ac84-5a8f-9ad5-c27266494645",
     "wikidata": "https://www.wikidata.org/wiki/Q38621"
@@ -7670,6 +7744,7 @@
     "country": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html",
     "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html",
     "name_en": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html",
     "name_ru": "https://info.rkf.online/article/15d6b5a6-043b-59df-9e0c-350fca853e5a",
     "rkf": "https://info.rkf.online/article/15d6b5a6-043b-59df-9e0c-350fca853e5a",
     "wikidata": "https://www.wikidata.org/wiki/Q38202"
@@ -7707,6 +7782,7 @@
     "country": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
     "fci": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
     "name_en": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
     "name_ru": "https://info.rkf.online/article/04083c60-ab14-5906-8892-26b1ceec49d9",
     "rkf": "https://info.rkf.online/article/04083c60-ab14-5906-8892-26b1ceec49d9",
     "wikidata": "https://www.wikidata.org/wiki/Q37821"
@@ -7790,6 +7866,7 @@
     "country": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html",
     "fci": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html",
     "name_en": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html",
     "name_ru": "https://info.rkf.online/article/e465948f-51a3-5a89-b6e9-752aa1d79679",
     "rkf": "https://info.rkf.online/article/e465948f-51a3-5a89-b6e9-752aa1d79679",
     "wikidata": "https://www.wikidata.org/wiki/Q38156"
@@ -7941,7 +8018,9 @@
    "aliases_ru": [
     "Буль-терьер"
    ],
-   "aliases_en": [],
+   "aliases_en": [
+    "English Bull Terrier"
+   ],
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html",
     "fci": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html",
@@ -7977,8 +8056,12 @@
    "country": "GB",
    "wikidata": "Q38383",
    "health_ref": "angliyskiy-bulldog",
-   "aliases_ru": [],
-   "aliases_en": [],
+   "aliases_ru": [
+    "Английский бульдог"
+   ],
+   "aliases_en": [
+    "English Bulldog"
+   ],
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/BULLDOG-149.html",
     "fci": "https://www.fci.be/en/nomenclature/BULLDOG-149.html",
@@ -8059,6 +8142,7 @@
     "country": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html",
     "fci": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html",
     "name_en": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html",
     "name_ru": "https://info.rkf.online/article/8925c251-5458-5d10-9a1e-ea7136cc1b1d",
     "rkf": "https://info.rkf.online/article/8925c251-5458-5d10-9a1e-ea7136cc1b1d",
     "wikidata": "https://www.wikidata.org/wiki/Q38199"
@@ -8243,6 +8327,7 @@
     "country": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html",
     "fci": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html",
     "name_en": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html",
     "name_ru": "https://info.rkf.online/article/64e68ed8-815f-5d7b-aacb-554a1a9e9376",
     "rkf": "https://info.rkf.online/article/64e68ed8-815f-5d7b-aacb-554a1a9e9376",
     "wikidata": "https://www.wikidata.org/wiki/Q38932"
@@ -8342,6 +8427,7 @@
     "country": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html",
     "fci": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html",
     "name_en": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html",
     "name_ru": "https://info.rkf.online/article/8d7a7975-69ed-5c00-bce9-32d7b9d8c5fa",
     "rkf": "https://info.rkf.online/article/8d7a7975-69ed-5c00-bce9-32d7b9d8c5fa",
     "wikidata": "https://www.wikidata.org/wiki/Q38099"
@@ -8411,6 +8497,7 @@
     "country": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html",
     "fci": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html",
     "name_en": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html",
     "name_ru": "https://info.rkf.online/article/c4e29207-f72e-5250-bb95-f706462a776f",
     "rkf": "https://info.rkf.online/article/c4e29207-f72e-5250-bb95-f706462a776f",
     "wikidata": "https://www.wikidata.org/wiki/Q29058"
@@ -8451,6 +8538,7 @@
     "country": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html",
     "fci": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html",
     "name_en": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html",
     "name_ru": "https://info.rkf.online/article/7e6a9e6c-793e-5f4a-83f1-f0937644fb92",
     "rkf": "https://info.rkf.online/article/7e6a9e6c-793e-5f4a-83f1-f0937644fb92",
     "wikidata": "https://www.wikidata.org/wiki/Q38576"
@@ -8541,6 +8629,7 @@
     "country": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html",
     "fci": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html",
     "name_en": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html",
     "name_ru": "https://info.rkf.online/article/324cbbe9-1519-52f5-814b-39cc64606579",
     "rkf": "https://info.rkf.online/article/324cbbe9-1519-52f5-814b-39cc64606579",
     "wikidata": "https://www.wikidata.org/wiki/Q38570"
@@ -8648,6 +8737,7 @@
     "country": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
     "fci": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
     "name_en": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
     "name_ru": "https://info.rkf.online/article/27566242-a12b-5a24-a831-f70f669eb4d5",
     "rkf": "https://info.rkf.online/article/27566242-a12b-5a24-a831-f70f669eb4d5",
     "wikidata": "https://www.wikidata.org/wiki/Q653"
@@ -9137,6 +9227,7 @@
     "country": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html",
     "fci": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html",
     "name_en": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html",
     "name_ru": "https://info.rkf.online/article/56e02e78-6c02-5451-b547-9f79ac80a5c0",
     "rkf": "https://info.rkf.online/article/56e02e78-6c02-5451-b547-9f79ac80a5c0",
     "wikidata": "https://www.wikidata.org/wiki/Q39214"
@@ -9248,6 +9339,7 @@
     "country": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html",
     "fci": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html",
     "name_en": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html",
     "name_ru": "https://info.rkf.online/article/e34a71e7-1106-5b63-ad8a-2033325cb1ce",
     "rkf": "https://info.rkf.online/article/e34a71e7-1106-5b63-ad8a-2033325cb1ce",
     "wikidata": "https://www.wikidata.org/wiki/Q17446281"
@@ -9321,6 +9413,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
     "name_en": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
     "name_ru": "https://info.rkf.online/article/91cc0849-1f1b-5f00-bd23-0bbfc135623f",
     "rkf": "https://info.rkf.online/article/91cc0849-1f1b-5f00-bd23-0bbfc135623f",
     "wikidata": "https://www.wikidata.org/wiki/Q38115"
@@ -9465,6 +9558,7 @@
     "country": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html",
     "fci": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html",
     "name_en": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html",
     "name_ru": "https://info.rkf.online/article/d90bd7df-ab56-52a1-915e-c67e471efcb9",
     "rkf": "https://info.rkf.online/article/d90bd7df-ab56-52a1-915e-c67e471efcb9",
     "wikidata": "https://www.wikidata.org/wiki/Q38537"
@@ -9542,6 +9636,7 @@
     "country": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html",
     "fci": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html",
     "name_en": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html",
     "name_ru": "https://info.rkf.online/article/bc08129f-2c3c-59e8-b59d-d873a12cb70f",
     "rkf": "https://info.rkf.online/article/bc08129f-2c3c-59e8-b59d-d873a12cb70f",
     "wikidata": "https://www.wikidata.org/wiki/Q38642"
@@ -9582,6 +9677,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/CZECHOSLOVAKIAN-WOLFDOG-332.html",
     "name_en": "https://www.fci.be/en/nomenclature/CZECHOSLOVAKIAN-WOLFDOG-332.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/CZECHOSLOVAKIAN-WOLFDOG-332.html",
     "name_ru": "https://info.rkf.online/article/1a2420b5-6baf-5cdc-96f6-5c8e55646ea3",
     "rkf": "https://info.rkf.online/article/1a2420b5-6baf-5cdc-96f6-5c8e55646ea3",
     "wikidata": "https://www.wikidata.org/wiki/Q38651"
@@ -9760,6 +9856,7 @@
     "country": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html",
     "fci": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html",
     "name_en": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html",
     "name_ru": "https://info.rkf.online/article/bfcc6d18-0209-5d13-8e1c-3d740a7008e6",
     "rkf": "https://info.rkf.online/article/bfcc6d18-0209-5d13-8e1c-3d740a7008e6",
     "wikidata": "https://www.wikidata.org/wiki/Q17504"
@@ -9860,6 +9957,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/DANISH-SWEDISH-FARMDOG-356.html",
     "name_en": "https://www.fci.be/en/nomenclature/DANISH-SWEDISH-FARMDOG-356.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DANISH-SWEDISH-FARMDOG-356.html",
     "name_ru": "https://info.rkf.online/article/4a382d55-dcbf-5504-b925-d7e8120c386f",
     "rkf": "https://info.rkf.online/article/4a382d55-dcbf-5504-b925-d7e8120c386f",
     "wikidata": "https://www.wikidata.org/wiki/Q29127"
@@ -10410,6 +10508,7 @@
     "country": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html",
     "fci": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html",
     "name_en": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html",
     "name_ru": "https://info.rkf.online/article/4ab323c4-636a-59ec-9d4e-7e649948e2ac",
     "rkf": "https://info.rkf.online/article/4ab323c4-636a-59ec-9d4e-7e649948e2ac",
     "wikidata": "https://www.wikidata.org/wiki/Q37827"
@@ -10493,6 +10592,7 @@
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html",
     "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html",
     "name_ru": "https://info.rkf.online/article/1d31f048-6d62-5376-b9e0-839c51911623",
     "rkf": "https://info.rkf.online/article/1d31f048-6d62-5376-b9e0-839c51911623",
     "wikidata": "https://www.wikidata.org/wiki/Q39157"
@@ -10533,6 +10633,7 @@
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html",
     "name_ru": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7",
     "rkf": "https://info.rkf.online/article/7364f549-5cfb-5ca6-8172-97f526cc98d7",
     "wikidata": "https://www.wikidata.org/wiki/Q29114"
@@ -10663,6 +10764,7 @@
     "country": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html",
     "fci": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html",
     "name_en": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html",
     "name_ru": "https://info.rkf.online/article/87f8840f-3f48-5545-bfae-6c92626d94b6",
     "rkf": "https://info.rkf.online/article/87f8840f-3f48-5545-bfae-6c92626d94b6",
     "wikidata": "https://www.wikidata.org/wiki/Q37969"
@@ -10736,6 +10838,7 @@
     "country": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
     "fci": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
     "name_en": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
     "name_ru": "https://info.rkf.online/article/adfdde34-1548-5d20-8a99-89ccbf61be99",
     "rkf": "https://info.rkf.online/article/adfdde34-1548-5d20-8a99-89ccbf61be99",
     "wikidata": "https://www.wikidata.org/wiki/Q38416"
@@ -10966,7 +11069,7 @@
    "replaced_by": null
   },
   {
-   "id": "dog-english-toy-terrier-black-tan",
+   "id": "dog-english-toy-terrier-black-and-tan",
    "kind": "breed",
    "species": "dog",
    "name_ru": "Английский той терьер (черно-подпалый)",
@@ -10998,6 +11101,7 @@
     "country": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html",
     "fci": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html",
     "name_en": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html",
     "name_ru": "https://info.rkf.online/article/aea30107-6444-5bc4-84d0-85664cffb1bb",
     "rkf": "https://info.rkf.online/article/aea30107-6444-5bc4-84d0-85664cffb1bb",
     "wikidata": "https://www.wikidata.org/wiki/Q37782"
@@ -11037,6 +11141,7 @@
     "country": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html",
     "fci": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html",
     "name_en": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html",
     "name_ru": "https://info.rkf.online/article/1e1bfaaf-bf24-51f6-99f4-122def5b9dc0",
     "rkf": "https://info.rkf.online/article/1e1bfaaf-bf24-51f6-99f4-122def5b9dc0",
     "wikidata": "https://www.wikidata.org/wiki/Q37986"
@@ -11074,6 +11179,7 @@
     "country": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html",
     "fci": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html",
     "name_en": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html",
     "name_ru": "https://info.rkf.online/article/e2686555-a641-51f3-a9e9-2100c8d7d228",
     "rkf": "https://info.rkf.online/article/e2686555-a641-51f3-a9e9-2100c8d7d228",
     "wikidata": "https://www.wikidata.org/wiki/Q38729"
@@ -11113,6 +11219,7 @@
     "country": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
     "fci": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
     "name_en": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html",
     "name_ru": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2",
     "rkf": "https://info.rkf.online/article/b2545d76-b409-5bf8-9c6b-ce67daa2f5f2",
     "wikidata": "https://www.wikidata.org/wiki/Q38096"
@@ -11214,6 +11321,7 @@
     "country": "https://www.fci.be/en/nomenclature/EURASIAN-291.html",
     "fci": "https://www.fci.be/en/nomenclature/EURASIAN-291.html",
     "name_en": "https://www.fci.be/en/nomenclature/EURASIAN-291.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/EURASIAN-291.html",
     "name_ru": "https://info.rkf.online/article/5470c4d0-9db8-5e38-b410-abe525e08dd0",
     "rkf": "https://info.rkf.online/article/5470c4d0-9db8-5e38-b410-abe525e08dd0",
     "wikidata": "https://www.wikidata.org/wiki/Q37946"
@@ -11251,6 +11359,7 @@
     "country": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html",
     "fci": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html",
     "name_en": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html",
     "name_ru": "https://info.rkf.online/article/f42f69ed-be73-50f4-8f5a-f0e5e2e12359",
     "rkf": "https://info.rkf.online/article/f42f69ed-be73-50f4-8f5a-f0e5e2e12359",
     "wikidata": "https://www.wikidata.org/wiki/Q37993"
@@ -11368,6 +11477,7 @@
     "country": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html",
     "fci": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html",
     "name_en": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html",
     "name_ru": "https://info.rkf.online/article/14f52163-a50e-59b4-9735-a642d638959b",
     "rkf": "https://info.rkf.online/article/14f52163-a50e-59b4-9735-a642d638959b",
     "wikidata": "https://www.wikidata.org/wiki/Q37840"
@@ -11409,6 +11519,7 @@
     "country": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
     "fci": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
     "name_en": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
     "name_ru": "https://info.rkf.online/article/1355ad66-c481-5f46-8c36-7232a0b177d5",
     "rkf": "https://info.rkf.online/article/1355ad66-c481-5f46-8c36-7232a0b177d5",
     "wikidata": "https://www.wikidata.org/wiki/Q29188"
@@ -11443,6 +11554,7 @@
     "country": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
     "fci": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
     "name_en": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
     "name_ru": "https://ru.wikipedia.org/wiki/Финский_шпиц",
     "wikidata": "https://www.wikidata.org/wiki/Q29195"
    },
@@ -11594,6 +11706,7 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
     "name_ru": "https://info.rkf.online/article/9036e04e-23d1-58e8-ab5f-f95775a56ecd",
     "rkf": "https://info.rkf.online/article/9036e04e-23d1-58e8-ab5f-f95775a56ecd",
     "wikidata": "https://www.wikidata.org/wiki/Q29149"
@@ -11631,6 +11744,7 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html",
     "name_ru": "https://info.rkf.online/article/16282b66-3f31-5ec6-ae83-fa407dd8f1ab",
     "rkf": "https://info.rkf.online/article/16282b66-3f31-5ec6-ae83-fa407dd8f1ab",
     "wikidata": "https://www.wikidata.org/wiki/Q112086063"
@@ -11668,6 +11782,7 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html",
     "name_ru": "https://info.rkf.online/article/56ccde3d-fc97-5e02-8441-71b3f48efc6a",
     "rkf": "https://info.rkf.online/article/56ccde3d-fc97-5e02-8441-71b3f48efc6a",
     "wikidata": "https://www.wikidata.org/wiki/Q15284257"
@@ -11707,6 +11822,7 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
     "name_ru": "https://info.rkf.online/article/24752abe-de2b-51fd-91ae-5eb60597efd3",
     "rkf": "https://info.rkf.online/article/24752abe-de2b-51fd-91ae-5eb60597efd3",
     "wikidata": "https://www.wikidata.org/wiki/Q29160"
@@ -11746,6 +11862,7 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html",
     "name_ru": "https://info.rkf.online/article/51b42efb-d816-5f84-ab61-eb97a599a31d",
     "rkf": "https://info.rkf.online/article/51b42efb-d816-5f84-ab61-eb97a599a31d",
     "wikidata": "https://www.wikidata.org/wiki/Q38475"
@@ -11785,9 +11902,50 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html",
     "name_ru": "https://info.rkf.online/article/378f981d-134a-5eee-b946-654ec69dba47",
     "rkf": "https://info.rkf.online/article/378f981d-134a-5eee-b946-654ec69dba47",
     "wikidata": "https://www.wikidata.org/wiki/Q37585"
+   },
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "dog-french-white-and-black-hound",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Французская бело-чёрная гончая",
+   "name_en": "French White & Black Hound",
+   "name_orig": "Français Blanc et Noir",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "fci": {
+    "number": 220,
+    "group": 6,
+    "section": 1,
+    "status": "definitive"
+   },
+   "rkf": {
+    "listed": true,
+    "national": false
+   },
+   "cat_registries": null,
+   "country": "FR",
+   "wikidata": "Q38468",
+   "health_ref": null,
+   "aliases_ru": [],
+   "aliases_en": [
+    "Chien Français Blanc et Noir"
+   ],
+   "sources": {
+    "country": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
+    "name_en": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
+    "name_ru": "https://info.rkf.online/article/64f75c5c-cabf-5b1f-9101-982a6616815f",
+    "rkf": "https://info.rkf.online/article/64f75c5c-cabf-5b1f-9101-982a6616815f",
+    "wikidata": "https://www.wikidata.org/wiki/Q38468"
    },
    "deprecated": false,
    "replaced_by": null
@@ -11824,48 +11982,10 @@
     "country": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
     "fci": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
     "name_en": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
     "name_ru": "https://info.rkf.online/article/8f1d7f66-6513-590a-ab96-341906722fb0",
     "rkf": "https://info.rkf.online/article/8f1d7f66-6513-590a-ab96-341906722fb0",
     "wikidata": "https://www.wikidata.org/wiki/Q38472"
-   },
-   "deprecated": false,
-   "replaced_by": null
-  },
-  {
-   "id": "dog-french-white-black-hound",
-   "kind": "breed",
-   "species": "dog",
-   "name_ru": "Французская бело-чёрная гончая",
-   "name_en": "French White & Black Hound",
-   "name_orig": "Français Blanc et Noir",
-   "parent": null,
-   "members": [],
-   "parents": [],
-   "fci": {
-    "number": 220,
-    "group": 6,
-    "section": 1,
-    "status": "definitive"
-   },
-   "rkf": {
-    "listed": true,
-    "national": false
-   },
-   "cat_registries": null,
-   "country": "FR",
-   "wikidata": "Q38468",
-   "health_ref": null,
-   "aliases_ru": [],
-   "aliases_en": [
-    "Chien Français Blanc et Noir"
-   ],
-   "sources": {
-    "country": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
-    "fci": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
-    "name_en": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html",
-    "name_ru": "https://info.rkf.online/article/64f75c5c-cabf-5b1f-9101-982a6616815f",
-    "rkf": "https://info.rkf.online/article/64f75c5c-cabf-5b1f-9101-982a6616815f",
-    "wikidata": "https://www.wikidata.org/wiki/Q38468"
    },
    "deprecated": false,
    "replaced_by": null
@@ -12039,6 +12159,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html",
     "name_ru": "https://info.rkf.online/article/7c3a7b23-ef33-517b-b6b8-4fa3f8e41e41",
     "rkf": "https://info.rkf.online/article/7c3a7b23-ef33-517b-b6b8-4fa3f8e41e41",
     "wikidata": "https://www.wikidata.org/wiki/Q37838"
@@ -12081,6 +12202,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html",
     "name_ru": "https://info.rkf.online/article/78e10951-43bb-5552-9954-947fc8a8250e",
     "rkf": "https://info.rkf.online/article/78e10951-43bb-5552-9954-947fc8a8250e",
     "wikidata": "https://www.wikidata.org/wiki/Q37899"
@@ -12118,6 +12240,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
     "name_ru": "https://info.rkf.online/article/d94a2732-123a-5e54-932b-6218c68a38b8",
     "rkf": "https://info.rkf.online/article/d94a2732-123a-5e54-932b-6218c68a38b8",
     "wikidata": "https://www.wikidata.org/wiki/Q37793"
@@ -12158,6 +12281,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
     "name_ru": "https://info.rkf.online/article/abe3f859-72ae-5c60-a4d9-4602b1de08ad",
     "rkf": "https://info.rkf.online/article/abe3f859-72ae-5c60-a4d9-4602b1de08ad",
     "wikidata": "https://www.wikidata.org/wiki/Q38280"
@@ -12265,6 +12389,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html",
     "name_ru": "https://info.rkf.online/article/797ad822-b872-5da8-bc87-fb0359146ac5",
     "rkf": "https://info.rkf.online/article/797ad822-b872-5da8-bc87-fb0359146ac5",
     "wikidata": "https://www.wikidata.org/wiki/Q38084"
@@ -12307,6 +12432,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
     "name_ru": "https://info.rkf.online/article/c89d28f9-be10-5161-b5fe-1840536aed81",
     "rkf": "https://info.rkf.online/article/c89d28f9-be10-5161-b5fe-1840536aed81",
     "wikidata": "https://www.wikidata.org/wiki/Q37824"
@@ -12346,6 +12472,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
     "name_ru": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8",
     "rkf": "https://info.rkf.online/article/bd7dad59-03bf-5bd1-9883-9e8b850935f8",
     "wikidata": "https://www.wikidata.org/wiki/Q38655"
@@ -12581,6 +12708,7 @@
     "country": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
     "fci": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
     "name_en": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
     "name_ru": "https://info.rkf.online/article/d6ea921d-b82f-5eb9-a0a6-2bd2b2de5e9e",
     "rkf": "https://info.rkf.online/article/d6ea921d-b82f-5eb9-a0a6-2bd2b2de5e9e",
     "wikidata": "https://www.wikidata.org/wiki/Q37811"
@@ -12620,6 +12748,7 @@
     "country": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
     "fci": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
     "name_en": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
     "name_ru": "https://info.rkf.online/article/1af3c258-50b6-5eb5-ba7f-0cba0d6156d9",
     "rkf": "https://info.rkf.online/article/1af3c258-50b6-5eb5-ba7f-0cba0d6156d9",
     "wikidata": "https://www.wikidata.org/wiki/Q38688"
@@ -12811,6 +12940,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html",
     "name_ru": "https://info.rkf.online/article/4d66c9b2-0acd-5bd0-863c-2e8989e97986",
     "rkf": "https://info.rkf.online/article/4d66c9b2-0acd-5bd0-863c-2e8989e97986",
     "wikidata": "https://www.wikidata.org/wiki/Q38724"
@@ -12848,6 +12978,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html",
     "name_ru": "https://info.rkf.online/article/c9863c72-8a00-531b-8a36-5f8272f94078",
     "rkf": "https://info.rkf.online/article/c9863c72-8a00-531b-8a36-5f8272f94078",
     "wikidata": "https://www.wikidata.org/wiki/Q38722"
@@ -12856,7 +12987,7 @@
    "replaced_by": null
   },
   {
-   "id": "dog-great-anglo-french-white-orange-hound",
+   "id": "dog-great-anglo-french-white-and-orange-hound",
    "kind": "breed",
    "species": "dog",
    "name_ru": "Большая англо-французская бело-оранжевая гончая",
@@ -12885,6 +13016,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html",
     "name_ru": "https://info.rkf.online/article/2c0a3855-73df-5428-8e44-c3b486332767",
     "rkf": "https://info.rkf.online/article/2c0a3855-73df-5428-8e44-c3b486332767",
     "wikidata": "https://www.wikidata.org/wiki/Q38734"
@@ -12926,6 +13058,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
     "name_ru": "https://info.rkf.online/article/2eacc48d-9706-514e-b3f0-3be377b66f17",
     "rkf": "https://info.rkf.online/article/2eacc48d-9706-514e-b3f0-3be377b66f17",
     "wikidata": "https://www.wikidata.org/wiki/Q5414"
@@ -12963,6 +13096,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html",
     "name_ru": "https://info.rkf.online/article/dd3526bd-4f1a-5ca9-ada6-90b9fd5261f0",
     "rkf": "https://info.rkf.online/article/dd3526bd-4f1a-5ca9-ada6-90b9fd5261f0",
     "wikidata": "https://www.wikidata.org/wiki/Q37769"
@@ -13002,6 +13136,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
     "fci": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
     "name_ru": "https://info.rkf.online/article/b3bfe472-1376-5876-8be9-1eb82c45cd8a",
     "rkf": "https://info.rkf.online/article/b3bfe472-1376-5876-8be9-1eb82c45cd8a",
     "wikidata": "https://www.wikidata.org/wiki/Q38121"
@@ -13066,6 +13201,7 @@
     "country": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html",
     "fci": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html",
     "name_en": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html",
     "name_ru": "https://info.rkf.online/article/a7becacd-5345-5876-9d3a-3617373d02d6",
     "rkf": "https://info.rkf.online/article/a7becacd-5345-5876-9d3a-3617373d02d6",
     "wikidata": "https://www.wikidata.org/wiki/Q38515"
@@ -13842,7 +13978,7 @@
    "parent": null,
    "members": [
     "dog-russian-toy",
-    "dog-english-toy-terrier-black-tan"
+    "dog-english-toy-terrier-black-and-tan"
    ],
    "parents": [],
    "fci": null,
@@ -13930,6 +14066,7 @@
     "country": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html",
     "fci": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html",
     "name_en": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html",
     "name_ru": "https://info.rkf.online/article/f3bc670c-cf19-5a2b-b1c8-200e9447bbd0",
     "rkf": "https://info.rkf.online/article/f3bc670c-cf19-5a2b-b1c8-200e9447bbd0",
     "wikidata": "https://www.wikidata.org/wiki/Q37982"
@@ -14040,6 +14177,7 @@
     "country": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html",
     "fci": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html",
     "name_en": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html",
     "name_ru": "https://info.rkf.online/article/8b5519d4-f660-57e4-8ebc-f4d13fd0ec59",
     "rkf": "https://info.rkf.online/article/8b5519d4-f660-57e4-8ebc-f4d13fd0ec59",
     "wikidata": "https://www.wikidata.org/wiki/Q38041"
@@ -14119,6 +14257,7 @@
     "country": "https://www.fci.be/en/nomenclature/HAVANESE-250.html",
     "fci": "https://www.fci.be/en/nomenclature/HAVANESE-250.html",
     "name_en": "https://www.fci.be/en/nomenclature/HAVANESE-250.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HAVANESE-250.html",
     "name_ru": "https://info.rkf.online/article/e871e76d-4d02-57bf-8823-c666bd3b480d",
     "rkf": "https://info.rkf.online/article/e871e76d-4d02-57bf-8823-c666bd3b480d",
     "wikidata": "https://www.wikidata.org/wiki/Q38449"
@@ -14158,6 +14297,7 @@
     "country": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html",
     "fci": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html",
     "name_en": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html",
     "name_ru": "https://info.rkf.online/article/ae8d90ec-248e-5029-9271-09bb4c30b0aa",
     "rkf": "https://info.rkf.online/article/ae8d90ec-248e-5029-9271-09bb4c30b0aa",
     "wikidata": "https://www.wikidata.org/wiki/Q38233"
@@ -14313,6 +14453,7 @@
     "country": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html",
     "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html",
     "name_en": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html",
     "name_ru": "https://info.rkf.online/article/09dd386a-1658-5dc6-a614-3d7aaae2e572",
     "rkf": "https://info.rkf.online/article/09dd386a-1658-5dc6-a614-3d7aaae2e572",
     "wikidata": "https://www.wikidata.org/wiki/Q38871"
@@ -14354,6 +14495,7 @@
     "country": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html",
     "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html",
     "name_en": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html",
     "name_ru": "https://info.rkf.online/article/4535b699-1272-5eae-85a5-8c188e8473ba",
     "rkf": "https://info.rkf.online/article/4535b699-1272-5eae-85a5-8c188e8473ba",
     "wikidata": "https://www.wikidata.org/wiki/Q38394"
@@ -14400,6 +14542,7 @@
     "country": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
     "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
     "name_en": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
     "name_ru": "https://info.rkf.online/article/dbf63e11-1d46-5f21-a5dd-037076f4b4a6",
     "rkf": "https://info.rkf.online/article/dbf63e11-1d46-5f21-a5dd-037076f4b4a6",
     "wikidata": "https://www.wikidata.org/wiki/Q38819"
@@ -14445,6 +14588,7 @@
     "country": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html",
     "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html",
     "name_en": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html",
     "name_ru": "https://info.rkf.online/article/1482bed9-3a88-5987-865d-2e4276eb6d09",
     "rkf": "https://info.rkf.online/article/1482bed9-3a88-5987-865d-2e4276eb6d09",
     "wikidata": "https://www.wikidata.org/wiki/Q39608"
@@ -14511,6 +14655,7 @@
     "country": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html",
     "fci": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html",
     "name_en": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html",
     "name_ru": "https://info.rkf.online/article/c4bc468d-561c-51a8-ad59-cf74543da351",
     "rkf": "https://info.rkf.online/article/c4bc468d-561c-51a8-ad59-cf74543da351",
     "wikidata": "https://www.wikidata.org/wiki/Q38016"
@@ -14552,6 +14697,7 @@
     "country": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
     "fci": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
     "name_en": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html",
     "name_ru": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662",
     "rkf": "https://info.rkf.online/article/1b384860-8400-5452-ba5b-1d92591bb662",
     "wikidata": "https://www.wikidata.org/wiki/Q37755"
@@ -14653,6 +14799,7 @@
     "country": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html",
     "fci": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html",
     "name_en": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html",
     "name_ru": "https://info.rkf.online/article/60ac7782-5109-5134-a1a8-9bf7fc3974fc",
     "rkf": "https://info.rkf.online/article/60ac7782-5109-5134-a1a8-9bf7fc3974fc",
     "wikidata": "https://www.wikidata.org/wiki/Q38710"
@@ -14972,6 +15119,7 @@
     "country": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
     "fci": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
     "name_en": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
     "name_ru": "https://info.rkf.online/article/704e49ba-8325-5a7d-9185-ad019301103a",
     "rkf": "https://info.rkf.online/article/704e49ba-8325-5a7d-9185-ad019301103a",
     "wikidata": "https://www.wikidata.org/wiki/Q38638"
@@ -15013,6 +15161,7 @@
     "country": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html",
     "fci": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html",
     "name_en": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html",
     "name_ru": "https://info.rkf.online/article/9f3e0532-f2f4-5aa6-ba6c-03a6f09f5ac7",
     "rkf": "https://info.rkf.online/article/9f3e0532-f2f4-5aa6-ba6c-03a6f09f5ac7",
     "wikidata": "https://www.wikidata.org/wiki/Q38211"
@@ -15055,6 +15204,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
     "name_ru": "https://info.rkf.online/article/44445489-f033-523c-9fe8-90c629d4d3a3",
     "rkf": "https://info.rkf.online/article/44445489-f033-523c-9fe8-90c629d4d3a3",
     "wikidata": "https://www.wikidata.org/wiki/Q21082"
@@ -15096,6 +15246,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html",
     "name_ru": "https://info.rkf.online/article/bd7a0fdf-e9fa-58d7-b030-2e666792853b",
     "rkf": "https://info.rkf.online/article/bd7a0fdf-e9fa-58d7-b030-2e666792853b",
     "wikidata": "https://www.wikidata.org/wiki/Q38255"
@@ -15133,6 +15284,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html",
     "name_ru": "https://info.rkf.online/article/4a0b52c5-d5dd-5b08-be2b-435272e75ba6",
     "rkf": "https://info.rkf.online/article/4a0b52c5-d5dd-5b08-be2b-435272e75ba6",
     "wikidata": "https://www.wikidata.org/wiki/Q39273"
@@ -15170,6 +15322,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-SHORT-HAIRED-SEGUGIO-337.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-SHORT-HAIRED-SEGUGIO-337.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-SHORT-HAIRED-SEGUGIO-337.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-SHORT-HAIRED-SEGUGIO-337.html",
     "name_ru": "https://info.rkf.online/article/0bf472df-b6a1-534c-8563-80bf0d99705c",
     "rkf": "https://info.rkf.online/article/0bf472df-b6a1-534c-8563-80bf0d99705c",
     "wikidata": "https://www.wikidata.org/wiki/Q39152"
@@ -15213,6 +15366,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html",
     "name_ru": "https://info.rkf.online/article/99af514e-f1c3-5536-a119-20648a92c9d4",
     "rkf": "https://info.rkf.online/article/99af514e-f1c3-5536-a119-20648a92c9d4",
     "wikidata": "https://www.wikidata.org/wiki/Q38503"
@@ -15252,6 +15406,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html",
     "name_ru": "https://info.rkf.online/article/ba7278cc-3393-5def-9636-645cc6d7f79f",
     "rkf": "https://info.rkf.online/article/ba7278cc-3393-5def-9636-645cc6d7f79f",
     "wikidata": "https://www.wikidata.org/wiki/Q39161"
@@ -15292,6 +15447,7 @@
     "country": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html",
     "fci": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html",
     "name_en": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html",
     "name_ru": "https://info.rkf.online/article/073d5c2c-fc0d-5316-a65d-cc2c15f94871",
     "rkf": "https://info.rkf.online/article/073d5c2c-fc0d-5316-a65d-cc2c15f94871",
     "wikidata": "https://www.wikidata.org/wiki/Q38196"
@@ -15416,6 +15572,7 @@
     "country": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html",
     "fci": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html",
     "name_en": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html",
     "name_ru": "https://info.rkf.online/article/555aca2c-0080-55c5-9317-c914783c4c0f",
     "rkf": "https://info.rkf.online/article/555aca2c-0080-55c5-9317-c914783c4c0f",
     "wikidata": "https://www.wikidata.org/wiki/Q38146"
@@ -15453,6 +15610,7 @@
     "country": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
     "fci": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
     "name_en": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
     "name_ru": "https://info.rkf.online/article/7724a6b2-13bc-50aa-a0e4-b3073b1504c2",
     "rkf": "https://info.rkf.online/article/7724a6b2-13bc-50aa-a0e4-b3073b1504c2",
     "wikidata": "https://www.wikidata.org/wiki/Q38126"
@@ -15490,6 +15648,7 @@
     "country": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html",
     "fci": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html",
     "name_en": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html",
     "name_ru": "https://info.rkf.online/article/96eedc9a-233f-53bf-a998-b80ca29e46c4",
     "rkf": "https://info.rkf.online/article/96eedc9a-233f-53bf-a998-b80ca29e46c4",
     "wikidata": "https://www.wikidata.org/wiki/Q37976"
@@ -15569,6 +15728,7 @@
     "country": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html",
     "fci": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html",
     "name_en": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html",
     "name_ru": "https://info.rkf.online/article/6fe36fff-ffac-5754-96ed-2dbe34de5b34",
     "rkf": "https://info.rkf.online/article/6fe36fff-ffac-5754-96ed-2dbe34de5b34",
     "wikidata": "https://www.wikidata.org/wiki/Q38508"
@@ -15633,6 +15793,7 @@
     "country": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
     "fci": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
     "name_en": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
     "name_ru": "https://info.rkf.online/article/a851c467-ac4c-5bba-867b-2e167a7dce3e",
     "rkf": "https://info.rkf.online/article/a851c467-ac4c-5bba-867b-2e167a7dce3e",
     "wikidata": "https://www.wikidata.org/wiki/Q37950"
@@ -15672,6 +15833,7 @@
     "country": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html",
     "fci": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html",
     "name_en": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html",
     "name_ru": "https://info.rkf.online/article/a561c826-e68d-5c60-870d-2de518e3c5a8",
     "rkf": "https://info.rkf.online/article/a561c826-e68d-5c60-870d-2de518e3c5a8",
     "wikidata": "https://www.wikidata.org/wiki/Q37954"
@@ -15831,6 +15993,7 @@
     "country": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html",
     "fci": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html",
     "name_en": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html",
     "name_ru": "https://info.rkf.online/article/8dcd43b7-05db-54bf-981e-c11d883a91f0",
     "rkf": "https://info.rkf.online/article/8dcd43b7-05db-54bf-981e-c11d883a91f0",
     "wikidata": "https://www.wikidata.org/wiki/Q1742290"
@@ -16240,6 +16403,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html",
     "name_en": "https://www.fci.be/en/nomenclature/LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html",
     "name_ru": "https://info.rkf.online/article/06e94ccf-afad-5273-94d0-02f202013fa7",
     "rkf": "https://info.rkf.online/article/06e94ccf-afad-5273-94d0-02f202013fa7",
     "wikidata": "https://www.wikidata.org/wiki/Q38950"
@@ -16283,6 +16447,7 @@
     "country": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
     "fci": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
     "name_en": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
     "name_ru": "https://info.rkf.online/article/487f0742-a1b1-5eaf-b20e-9e1a10d3ad21",
     "rkf": "https://info.rkf.online/article/487f0742-a1b1-5eaf-b20e-9e1a10d3ad21",
     "wikidata": "https://www.wikidata.org/wiki/Q38362"
@@ -16320,6 +16485,7 @@
     "country": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html",
     "fci": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html",
     "name_en": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html",
     "name_ru": "https://info.rkf.online/article/a2896dd5-d8f6-5e1a-becb-ef8008949b62",
     "rkf": "https://info.rkf.online/article/a2896dd5-d8f6-5e1a-becb-ef8008949b62",
     "wikidata": "https://www.wikidata.org/wiki/Q38777"
@@ -16469,6 +16635,7 @@
     "country": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html",
     "fci": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html",
     "name_en": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html",
     "name_ru": "https://info.rkf.online/article/a669d948-1ec3-58c1-9442-7c56387be6f3",
     "rkf": "https://info.rkf.online/article/a669d948-1ec3-58c1-9442-7c56387be6f3",
     "wikidata": "https://www.wikidata.org/wiki/Q38027"
@@ -16506,6 +16673,7 @@
     "country": "https://www.fci.be/en/nomenclature/LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html",
     "fci": "https://www.fci.be/en/nomenclature/LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html",
     "name_en": "https://www.fci.be/en/nomenclature/LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html",
     "name_ru": "https://info.rkf.online/article/7293a088-5d24-534e-b310-dfaf953716e8",
     "rkf": "https://info.rkf.online/article/7293a088-5d24-534e-b310-dfaf953716e8",
     "wikidata": "https://www.wikidata.org/wiki/Q10345998"
@@ -16593,6 +16761,7 @@
     "country": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html",
     "fci": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html",
     "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html",
     "name_ru": "https://info.rkf.online/article/4b3703e8-d02a-5a1c-a025-b219e5eb00c0",
     "rkf": "https://info.rkf.online/article/4b3703e8-d02a-5a1c-a025-b219e5eb00c0",
     "wikidata": "https://www.wikidata.org/wiki/Q37676"
@@ -16633,6 +16802,7 @@
     "country": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
     "fci": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
     "name_en": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html",
     "name_ru": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4",
     "rkf": "https://info.rkf.online/article/35660916-af6f-5bf8-8f2f-4386c5eb87a4",
     "wikidata": "https://www.wikidata.org/wiki/Q37649"
@@ -16805,8 +16975,12 @@
    "country": "GB",
    "wikidata": "Q38418",
    "health_ref": null,
-   "aliases_ru": [],
-   "aliases_en": [],
+   "aliases_ru": [
+    "Английский мастиф"
+   ],
+   "aliases_en": [
+    "English Mastiff"
+   ],
    "sources": {
     "country": "https://www.fci.be/en/nomenclature/MASTIFF-264.html",
     "fci": "https://www.fci.be/en/nomenclature/MASTIFF-264.html",
@@ -16850,6 +17024,7 @@
     "country": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html",
     "fci": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html",
     "name_en": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html",
     "name_ru": "https://info.rkf.online/article/d31d7be5-833d-5af6-b116-9bb0d6d72974",
     "rkf": "https://info.rkf.online/article/d31d7be5-833d-5af6-b116-9bb0d6d72974",
     "wikidata": "https://www.wikidata.org/wiki/Q37482"
@@ -16973,6 +17148,7 @@
     "country": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html",
     "fci": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html",
     "name_en": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html",
     "name_ru": "https://info.rkf.online/article/bf33fadf-db34-5255-9eb6-f4940ed106fb",
     "rkf": "https://info.rkf.online/article/bf33fadf-db34-5255-9eb6-f4940ed106fb",
     "wikidata": "https://www.wikidata.org/wiki/Q38990"
@@ -17015,6 +17191,7 @@
     "country": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
     "fci": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
     "name_en": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
     "name_ru": "https://info.rkf.online/article/15f7c1ad-bb66-5b1e-89b8-f8287aec23ad",
     "rkf": "https://info.rkf.online/article/15f7c1ad-bb66-5b1e-89b8-f8287aec23ad",
     "wikidata": "https://www.wikidata.org/wiki/Q38999"
@@ -17052,6 +17229,7 @@
     "country": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html",
     "fci": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html",
     "name_en": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html",
     "name_ru": "https://info.rkf.online/article/4f6966da-99de-54d6-bfbb-16294258d7fe",
     "rkf": "https://info.rkf.online/article/4f6966da-99de-54d6-bfbb-16294258d7fe",
     "wikidata": "https://www.wikidata.org/wiki/Q38631"
@@ -17160,6 +17338,7 @@
     "country": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html",
     "fci": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html",
     "name_en": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html",
     "name_ru": "https://info.rkf.online/article/d780154c-6d1c-58a5-8831-b78796d67d4b",
     "rkf": "https://info.rkf.online/article/d780154c-6d1c-58a5-8831-b78796d67d4b",
     "wikidata": "https://www.wikidata.org/wiki/Q38529"
@@ -17354,6 +17533,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
     "fci": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
     "name_ru": "https://info.rkf.online/article/18f38b81-8112-556b-ad37-598b5c33cf0b",
     "rkf": "https://info.rkf.online/article/18f38b81-8112-556b-ad37-598b5c33cf0b",
     "wikidata": "https://www.wikidata.org/wiki/Q37561"
@@ -17394,6 +17574,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html",
     "fci": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html",
     "name_ru": "https://info.rkf.online/article/6ea0ddc6-0a45-5145-b308-1cd3f0b14f39",
     "rkf": "https://info.rkf.online/article/6ea0ddc6-0a45-5145-b308-1cd3f0b14f39",
     "wikidata": "https://www.wikidata.org/wiki/Q38925"
@@ -17433,6 +17614,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html",
     "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html",
     "name_ru": "https://info.rkf.online/article/807d8314-81b4-5473-8c98-d17259c682c8",
     "rkf": "https://info.rkf.online/article/807d8314-81b4-5473-8c98-d17259c682c8",
     "wikidata": "https://www.wikidata.org/wiki/Q38478"
@@ -17473,6 +17655,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html",
     "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html",
     "name_ru": "https://info.rkf.online/article/42546d2b-543f-5542-b7c8-b9e4051b5c0e",
     "rkf": "https://info.rkf.online/article/42546d2b-543f-5542-b7c8-b9e4051b5c0e",
     "wikidata": "https://www.wikidata.org/wiki/Q38961"
@@ -17517,6 +17700,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html",
     "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html",
     "name_ru": "https://info.rkf.online/article/9736924a-7dd6-5a65-ac7f-9451ebbaa04e",
     "rkf": "https://info.rkf.online/article/9736924a-7dd6-5a65-ac7f-9451ebbaa04e",
     "wikidata": "https://www.wikidata.org/wiki/Q38803"
@@ -17556,6 +17740,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html",
     "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html",
     "name_ru": "https://info.rkf.online/article/7473d946-f683-5468-b372-3a7a9b7969a7",
     "rkf": "https://info.rkf.online/article/7473d946-f683-5468-b372-3a7a9b7969a7",
     "wikidata": "https://www.wikidata.org/wiki/Q37650"
@@ -17597,6 +17782,7 @@
     "country": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html",
     "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html",
     "name_en": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html",
     "name_ru": "https://info.rkf.online/article/e8cd56d4-8169-54e3-b09a-91bccfccc0de",
     "rkf": "https://info.rkf.online/article/e8cd56d4-8169-54e3-b09a-91bccfccc0de",
     "wikidata": "https://www.wikidata.org/wiki/Q38895"
@@ -17742,6 +17928,7 @@
     "country": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html",
     "fci": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html",
     "name_en": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html",
     "name_ru": "https://info.rkf.online/article/b9915351-2c0c-5650-ba87-19507706e5be",
     "rkf": "https://info.rkf.online/article/b9915351-2c0c-5650-ba87-19507706e5be",
     "wikidata": "https://www.wikidata.org/wiki/Q37494"
@@ -18018,6 +18205,7 @@
     "country": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "fci": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "name_en": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html",
     "name_ru": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967",
     "rkf": "https://info.rkf.online/article/429fee64-5eca-5fbd-89d1-1a38440d0967",
     "wikidata": "https://www.wikidata.org/wiki/Q38874"
@@ -18269,6 +18457,7 @@
     "country": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html",
     "fci": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html",
     "name_en": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html",
     "name_ru": "https://info.rkf.online/article/85cb82d3-89ff-5474-bdce-30082a54701d",
     "rkf": "https://info.rkf.online/article/85cb82d3-89ff-5474-bdce-30082a54701d",
     "wikidata": "https://www.wikidata.org/wiki/Q37635"
@@ -18308,6 +18497,7 @@
     "country": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html",
     "fci": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html",
     "name_en": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html",
     "name_ru": "https://info.rkf.online/article/ab390328-77e2-5f58-b99b-8eb5fe23438c",
     "rkf": "https://info.rkf.online/article/ab390328-77e2-5f58-b99b-8eb5fe23438c",
     "wikidata": "https://www.wikidata.org/wiki/Q38030"
@@ -18414,6 +18604,7 @@
     "country": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html",
     "fci": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html",
     "name_en": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html",
     "name_ru": "https://info.rkf.online/article/7cc7b5b3-47ac-5d5d-8faf-4bcd4fefe615",
     "rkf": "https://info.rkf.online/article/7cc7b5b3-47ac-5d5d-8faf-4bcd4fefe615",
     "wikidata": "https://www.wikidata.org/wiki/Q5429"
@@ -18453,6 +18644,7 @@
     "country": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html",
     "fci": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html",
     "name_en": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html",
     "name_ru": "https://info.rkf.online/article/844a36c4-4206-5208-86a4-25688ff7366d",
     "rkf": "https://info.rkf.online/article/844a36c4-4206-5208-86a4-25688ff7366d",
     "wikidata": "https://www.wikidata.org/wiki/Q38217"
@@ -18492,6 +18684,7 @@
     "country": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html",
     "fci": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html",
     "name_en": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html",
     "name_ru": "https://info.rkf.online/article/a32292f6-cf8d-589a-b4f1-5e810cd742ad",
     "rkf": "https://info.rkf.online/article/a32292f6-cf8d-589a-b4f1-5e810cd742ad",
     "wikidata": "https://www.wikidata.org/wiki/Q38051"
@@ -18555,6 +18748,7 @@
     "country": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html",
     "fci": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html",
     "name_en": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html",
     "name_ru": "https://info.rkf.online/article/0e888f8f-4201-5fa7-ba86-17c88ad0a95a",
     "rkf": "https://info.rkf.online/article/0e888f8f-4201-5fa7-ba86-17c88ad0a95a",
     "wikidata": "https://www.wikidata.org/wiki/Q38836"
@@ -18597,6 +18791,7 @@
     "country": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html",
     "fci": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html",
     "name_en": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html",
     "name_ru": "https://info.rkf.online/article/7d7afc43-91c0-5f30-97e0-3b8ec12d962a",
     "rkf": "https://info.rkf.online/article/7d7afc43-91c0-5f30-97e0-3b8ec12d962a",
     "wikidata": "https://www.wikidata.org/wiki/Q39096"
@@ -18636,6 +18831,7 @@
     "country": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html",
     "fci": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html",
     "name_en": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html",
     "name_ru": "https://info.rkf.online/article/18de420f-50f4-5b54-bff6-e2055dbf0fd4",
     "rkf": "https://info.rkf.online/article/18de420f-50f4-5b54-bff6-e2055dbf0fd4",
     "wikidata": "https://www.wikidata.org/wiki/Q37844"
@@ -18673,6 +18869,7 @@
     "country": "https://www.fci.be/en/nomenclature/POODLE-172.html",
     "fci": "https://www.fci.be/en/nomenclature/POODLE-172.html",
     "name_en": "https://www.fci.be/en/nomenclature/POODLE-172.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POODLE-172.html",
     "name_ru": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d",
     "rkf": "https://info.rkf.online/article/08222b42-ea73-5e3d-b4cf-506063b1262d",
     "wikidata": "https://www.wikidata.org/wiki/Q38904"
@@ -18888,6 +19085,7 @@
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
     "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
     "name_ru": "https://info.rkf.online/article/247ec1e4-1342-5526-9972-c8f6811e4e4f",
     "rkf": "https://info.rkf.online/article/247ec1e4-1342-5526-9972-c8f6811e4e4f",
     "wikidata": "https://www.wikidata.org/wiki/Q38165"
@@ -18925,6 +19123,7 @@
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
     "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
     "name_ru": "https://info.rkf.online/article/97fe1070-2154-5122-a5cb-c2ac205da055",
     "rkf": "https://info.rkf.online/article/97fe1070-2154-5122-a5cb-c2ac205da055",
     "wikidata": "https://www.wikidata.org/wiki/Q37734"
@@ -18965,6 +19164,7 @@
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html",
     "name_ru": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42",
     "rkf": "https://info.rkf.online/article/12cc1adc-3d64-531f-931f-cf6897226f42",
     "wikidata": "https://www.wikidata.org/wiki/Q39063"
@@ -19095,6 +19295,7 @@
     "country": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
     "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
     "name_en": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
     "name_ru": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3",
     "rkf": "https://info.rkf.online/article/9186fe35-66e4-55c2-be19-320da31bb7f3",
     "wikidata": "https://www.wikidata.org/wiki/Q38559"
@@ -19194,6 +19395,7 @@
     "country": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html",
     "fci": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html",
     "name_en": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html",
     "name_ru": "https://info.rkf.online/article/62150bc9-cc18-5314-9e01-97c52b4a0cc5",
     "rkf": "https://info.rkf.online/article/62150bc9-cc18-5314-9e01-97c52b4a0cc5",
     "wikidata": "https://www.wikidata.org/wiki/Q39078"
@@ -19235,6 +19437,7 @@
     "country": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html",
     "fci": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html",
     "name_en": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html",
     "name_ru": "https://info.rkf.online/article/8fede595-8f3a-5790-ab5e-3dd96cb9fc29",
     "rkf": "https://info.rkf.online/article/8fede595-8f3a-5790-ab5e-3dd96cb9fc29",
     "wikidata": "https://www.wikidata.org/wiki/Q38906"
@@ -19489,6 +19692,7 @@
     "country": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html",
     "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html",
     "name_en": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html",
     "name_ru": "https://info.rkf.online/article/03cb32c2-619e-5099-b868-8a04af115ef3",
     "rkf": "https://info.rkf.online/article/03cb32c2-619e-5099-b868-8a04af115ef3",
     "wikidata": "https://www.wikidata.org/wiki/Q38766"
@@ -19530,6 +19734,7 @@
     "country": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
     "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
     "name_en": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
     "name_ru": "https://info.rkf.online/article/29470958-2af3-5e1e-b710-fa7a0a4e7571",
     "rkf": "https://info.rkf.online/article/29470958-2af3-5e1e-b710-fa7a0a4e7571",
     "wikidata": "https://www.wikidata.org/wiki/Q37803"
@@ -19567,6 +19772,7 @@
     "country": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html",
     "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html",
     "name_en": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html",
     "name_ru": "https://info.rkf.online/article/eb97d717-d442-574e-bab2-ec7d19f9c6a5",
     "rkf": "https://info.rkf.online/article/eb97d717-d442-574e-bab2-ec7d19f9c6a5",
     "wikidata": "https://www.wikidata.org/wiki/Q16039619"
@@ -19606,6 +19812,7 @@
     "country": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html",
     "fci": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html",
     "name_en": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html",
     "name_ru": "https://info.rkf.online/article/fe7e9933-98fe-583f-9e16-b4f37c776c3b",
     "rkf": "https://info.rkf.online/article/fe7e9933-98fe-583f-9e16-b4f37c776c3b",
     "wikidata": "https://www.wikidata.org/wiki/Q39073"
@@ -19739,6 +19946,7 @@
     "country": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html",
     "fci": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html",
     "name_en": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html",
     "name_ru": "https://info.rkf.online/article/2dbffff5-12b7-5180-8c1d-fe9b513ea8aa",
     "rkf": "https://info.rkf.online/article/2dbffff5-12b7-5180-8c1d-fe9b513ea8aa",
     "wikidata": "https://www.wikidata.org/wiki/Q38910"
@@ -19780,6 +19988,7 @@
     "country": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html",
     "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html",
     "name_en": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html",
     "name_ru": "https://info.rkf.online/article/d36af7f7-dc69-5d01-9bf5-c2c6f9216149",
     "rkf": "https://info.rkf.online/article/d36af7f7-dc69-5d01-9bf5-c2c6f9216149",
     "wikidata": "https://www.wikidata.org/wiki/Q37917"
@@ -19819,6 +20028,7 @@
     "country": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html",
     "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html",
     "name_en": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html",
     "name_ru": "https://info.rkf.online/article/aba7352f-5322-549a-8746-cb7935d90b80",
     "rkf": "https://info.rkf.online/article/aba7352f-5322-549a-8746-cb7935d90b80",
     "wikidata": "https://www.wikidata.org/wiki/Q1092646"
@@ -19856,6 +20066,7 @@
     "country": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html",
     "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html",
     "name_en": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html",
     "name_ru": "https://info.rkf.online/article/e207982e-ea7f-5d54-89d2-cfb4cf959a06",
     "rkf": "https://info.rkf.online/article/e207982e-ea7f-5d54-89d2-cfb4cf959a06",
     "wikidata": "https://www.wikidata.org/wiki/Q37832"
@@ -19893,6 +20104,7 @@
     "country": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html",
     "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html",
     "name_en": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html",
     "name_ru": "https://info.rkf.online/article/ccae210a-5368-5ab5-b794-237629ca86a6",
     "rkf": "https://info.rkf.online/article/ccae210a-5368-5ab5-b794-237629ca86a6",
     "wikidata": "https://www.wikidata.org/wiki/Q37795"
@@ -19972,6 +20184,7 @@
     "country": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
     "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
     "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
     "name_ru": "https://info.rkf.online/article/393fe631-3da8-53f5-80cb-7a67c02b6710",
     "rkf": "https://info.rkf.online/article/393fe631-3da8-53f5-80cb-7a67c02b6710",
     "wikidata": "https://www.wikidata.org/wiki/Q38634"
@@ -20011,6 +20224,7 @@
     "country": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html",
     "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html",
     "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html",
     "name_ru": "https://info.rkf.online/article/d0081215-0acc-5c5c-937d-a505abf043bb",
     "rkf": "https://info.rkf.online/article/d0081215-0acc-5c5c-937d-a505abf043bb",
     "wikidata": "https://www.wikidata.org/wiki/Q39332"
@@ -20144,6 +20358,7 @@
     "country": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
     "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
     "name_en": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html",
     "name_ru": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988",
     "rkf": "https://info.rkf.online/article/f5743091-d410-5bde-bdfc-2bd4f73ee988",
     "wikidata": "https://www.wikidata.org/wiki/Q39176"
@@ -20315,6 +20530,7 @@
     "country": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html",
     "fci": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html",
     "name_en": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html",
     "name_ru": "https://info.rkf.online/article/ea0ebce1-df71-5f7d-905d-1796904d3a5d",
     "rkf": "https://info.rkf.online/article/ea0ebce1-df71-5f7d-905d-1796904d3a5d",
     "wikidata": "https://www.wikidata.org/wiki/Q39306"
@@ -20352,6 +20568,7 @@
     "country": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html",
     "fci": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html",
     "name_en": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html",
     "name_ru": "https://info.rkf.online/article/37d7cca7-3f92-501b-bebf-da97bbe42cb6",
     "rkf": "https://info.rkf.online/article/37d7cca7-3f92-501b-bebf-da97bbe42cb6",
     "wikidata": "https://www.wikidata.org/wiki/Q37657"
@@ -20395,6 +20612,7 @@
     "country": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html",
     "fci": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html",
     "name_en": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html",
     "name_ru": "https://info.rkf.online/article/bbda2585-14dc-5eab-8221-72732b3a0ced",
     "rkf": "https://info.rkf.online/article/bbda2585-14dc-5eab-8221-72732b3a0ced",
     "wikidata": "https://www.wikidata.org/wiki/Q37730"
@@ -20535,6 +20753,7 @@
     "country": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
     "fci": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
     "name_en": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
     "name_ru": "https://info.rkf.online/article/0ec06d7e-9106-5dba-9bbe-c4856779c932",
     "rkf": "https://info.rkf.online/article/0ec06d7e-9106-5dba-9bbe-c4856779c932",
     "wikidata": "https://www.wikidata.org/wiki/Q39002"
@@ -20812,6 +21031,7 @@
     "country": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
     "fci": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
     "name_en": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
     "name_ru": "https://info.rkf.online/article/aac37db1-a74c-5247-aad4-5767f9e95ae7",
     "rkf": "https://info.rkf.online/article/aac37db1-a74c-5247-aad4-5767f9e95ae7",
     "wikidata": "https://www.wikidata.org/wiki/Q37574"
@@ -20849,6 +21069,7 @@
     "country": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html",
     "fci": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html",
     "name_en": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html",
     "name_ru": "https://info.rkf.online/article/53d7b055-544a-5110-afcb-ae06f2da7501",
     "rkf": "https://info.rkf.online/article/53d7b055-544a-5110-afcb-ae06f2da7501",
     "wikidata": "https://www.wikidata.org/wiki/Q37780"
@@ -21229,6 +21450,7 @@
     "country": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html",
     "fci": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html",
     "name_en": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html",
     "name_ru": "https://info.rkf.online/article/b42ce057-7843-5bf5-8a7d-4055a80655ea",
     "rkf": "https://info.rkf.online/article/b42ce057-7843-5bf5-8a7d-4055a80655ea",
     "wikidata": "https://www.wikidata.org/wiki/Q38963"
@@ -21268,6 +21490,7 @@
     "country": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
     "fci": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
     "name_en": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
     "name_ru": "https://info.rkf.online/article/449c65fc-9146-5616-bbe0-e82b71fc94f5",
     "rkf": "https://info.rkf.online/article/449c65fc-9146-5616-bbe0-e82b71fc94f5",
     "wikidata": "https://www.wikidata.org/wiki/Q38102"
@@ -21344,6 +21567,7 @@
     "country": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html",
     "name_en": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html",
     "name_ru": "https://info.rkf.online/article/8b3fcfec-33b9-5ea5-9fba-64255c814212",
     "rkf": "https://info.rkf.online/article/8b3fcfec-33b9-5ea5-9fba-64255c814212",
     "wikidata": "https://www.wikidata.org/wiki/Q38176"
@@ -21385,6 +21609,7 @@
     "country": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "name_en": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html",
     "name_ru": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc",
     "rkf": "https://info.rkf.online/article/415d84c7-db26-5019-8408-fbae9f67cacc",
     "wikidata": "https://www.wikidata.org/wiki/Q38731"
@@ -21585,6 +21810,7 @@
     "country": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html",
     "fci": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html",
     "name_en": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html",
     "name_ru": "https://info.rkf.online/article/a0690629-a05a-576b-9d5d-e773a3e40676",
     "rkf": "https://info.rkf.online/article/a0690629-a05a-576b-9d5d-e773a3e40676",
     "wikidata": "https://www.wikidata.org/wiki/Q38546"
@@ -21657,6 +21883,7 @@
     "country": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html",
     "fci": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html",
     "name_en": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html",
     "name_ru": "https://info.rkf.online/article/404f9c66-f4c9-58a0-ab2d-8a86b56644d3",
     "rkf": "https://info.rkf.online/article/404f9c66-f4c9-58a0-ab2d-8a86b56644d3",
     "wikidata": "https://www.wikidata.org/wiki/Q37920"
@@ -21694,6 +21921,7 @@
     "country": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html",
     "fci": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html",
     "name_en": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html",
     "name_ru": "https://info.rkf.online/article/3ef73d9c-b411-5b52-8a8e-0054a538806a",
     "rkf": "https://info.rkf.online/article/3ef73d9c-b411-5b52-8a8e-0054a538806a",
     "wikidata": "https://www.wikidata.org/wiki/Q39126"
@@ -21731,6 +21959,7 @@
     "country": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html",
     "fci": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html",
     "name_en": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html",
     "name_ru": "https://info.rkf.online/article/3fdbf820-c53a-5001-a1c1-5e29f286953d",
     "rkf": "https://info.rkf.online/article/3fdbf820-c53a-5001-a1c1-5e29f286953d",
     "wikidata": "https://www.wikidata.org/wiki/Q37939"
@@ -21768,6 +21997,7 @@
     "country": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html",
     "fci": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html",
     "name_en": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html",
     "name_ru": "https://info.rkf.online/article/cdaa963b-fe3a-58fc-8ff1-71a973452513",
     "rkf": "https://info.rkf.online/article/cdaa963b-fe3a-58fc-8ff1-71a973452513",
     "wikidata": "https://www.wikidata.org/wiki/Q39200"
@@ -21808,6 +22038,7 @@
     "country": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
     "fci": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
     "name_en": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
     "name_ru": "https://info.rkf.online/article/5cbe161f-1eb1-5bcb-bc4e-3bed7df44a8b",
     "rkf": "https://info.rkf.online/article/5cbe161f-1eb1-5bcb-bc4e-3bed7df44a8b",
     "wikidata": "https://www.wikidata.org/wiki/Q38090"
@@ -22063,6 +22294,7 @@
     "country": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html",
     "fci": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html",
     "name_en": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html",
     "name_ru": "https://info.rkf.online/article/03e2c372-8243-5fe3-9934-a2826320b893",
     "rkf": "https://info.rkf.online/article/03e2c372-8243-5fe3-9934-a2826320b893",
     "wikidata": "https://www.wikidata.org/wiki/Q39130"
@@ -22102,6 +22334,7 @@
     "country": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html",
     "fci": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html",
     "name_en": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html",
     "name_ru": "https://info.rkf.online/article/07be6b2d-c9f8-5675-859a-1e987b905003",
     "rkf": "https://info.rkf.online/article/07be6b2d-c9f8-5675-859a-1e987b905003",
     "wikidata": "https://www.wikidata.org/wiki/Q39075"
@@ -22174,6 +22407,7 @@
     "country": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "fci": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "name_en": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html",
     "name_ru": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9",
     "rkf": "https://info.rkf.online/article/3e7372a6-60ec-5b18-a216-110d7f4347c9",
     "wikidata": "https://www.wikidata.org/wiki/Q38975"
@@ -22414,6 +22648,7 @@
     "country": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html",
     "fci": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html",
     "name_en": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html",
     "name_ru": "https://info.rkf.online/article/a387e3ff-0322-53a9-88c7-51047720e5ce",
     "rkf": "https://info.rkf.online/article/a387e3ff-0322-53a9-88c7-51047720e5ce",
     "wikidata": "https://www.wikidata.org/wiki/Q111780168"
@@ -22581,6 +22816,7 @@
     "country": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
     "fci": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
     "name_en": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
     "name_ru": "https://info.rkf.online/article/7a6b5116-c23d-51dd-9565-debe62856a75",
     "rkf": "https://info.rkf.online/article/7a6b5116-c23d-51dd-9565-debe62856a75",
     "wikidata": "https://www.wikidata.org/wiki/Q39322"
@@ -22767,6 +23003,7 @@
     "country": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html",
     "fci": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html",
     "name_en": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html",
     "name_ru": "https://info.rkf.online/article/bb741ba1-f936-5c56-b0aa-4bfdd41c1bdd",
     "rkf": "https://info.rkf.online/article/bb741ba1-f936-5c56-b0aa-4bfdd41c1bdd",
     "wikidata": "https://www.wikidata.org/wiki/Q326532"
@@ -22831,6 +23068,7 @@
     "country": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html",
     "fci": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html",
     "name_en": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html",
     "name_ru": "https://info.rkf.online/article/965ce465-4b35-5bed-9faa-f663ba069482",
     "rkf": "https://info.rkf.online/article/965ce465-4b35-5bed-9faa-f663ba069482",
     "wikidata": "https://www.wikidata.org/wiki/Q39084"
@@ -22907,6 +23145,7 @@
     "country": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html",
     "fci": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html",
     "name_en": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html",
     "name_ru": "https://info.rkf.online/article/c6009427-b851-575e-a41d-ec4e53163f18",
     "rkf": "https://info.rkf.online/article/c6009427-b851-575e-a41d-ec4e53163f18",
     "wikidata": "https://www.wikidata.org/wiki/Q38206"
@@ -23246,6 +23485,7 @@
     "country": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
     "fci": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
     "name_en": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
     "name_ru": "https://info.rkf.online/article/f2abf8f3-c85e-5101-8954-5826c89f16b7",
     "rkf": "https://info.rkf.online/article/f2abf8f3-c85e-5101-8954-5826c89f16b7",
     "wikidata": "https://www.wikidata.org/wiki/Q39435"
@@ -23283,6 +23523,7 @@
     "country": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html",
     "fci": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html",
     "name_en": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html",
     "name_ru": "https://info.rkf.online/article/83b7abeb-9d45-5a8d-904e-cff36be2e93c",
     "rkf": "https://info.rkf.online/article/83b7abeb-9d45-5a8d-904e-cff36be2e93c",
     "wikidata": "https://www.wikidata.org/wiki/Q39095"
@@ -23403,6 +23644,7 @@
     "country": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
     "fci": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
     "name_en": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
     "name_ru": "https://info.rkf.online/article/5c638862-d0d0-5893-9201-5058a6bb037c",
     "rkf": "https://info.rkf.online/article/5c638862-d0d0-5893-9201-5058a6bb037c",
     "wikidata": "https://www.wikidata.org/wiki/Q37934"
@@ -23445,6 +23687,7 @@
     "country": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html",
     "fci": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html",
     "name_en": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html",
     "name_ru": "https://info.rkf.online/article/7f417f4d-20ec-5e65-8637-0950380d1b35",
     "rkf": "https://info.rkf.online/article/7f417f4d-20ec-5e65-8637-0950380d1b35",
     "wikidata": "https://www.wikidata.org/wiki/Q38869"
@@ -23487,6 +23730,7 @@
     "country": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html",
     "fci": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html",
     "name_en": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html",
     "name_ru": "https://info.rkf.online/article/5ac87d6a-d267-5400-96c3-7b236550e293",
     "rkf": "https://info.rkf.online/article/5ac87d6a-d267-5400-96c3-7b236550e293",
     "wikidata": "https://www.wikidata.org/wiki/Q39210"
@@ -23661,6 +23905,7 @@
     "country": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html",
     "fci": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html",
     "name_en": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html",
     "name_ru": "https://info.rkf.online/article/04353c81-a19a-5a9a-93df-4fa2de96382a",
     "rkf": "https://info.rkf.online/article/04353c81-a19a-5a9a-93df-4fa2de96382a",
     "wikidata": "https://www.wikidata.org/wiki/Q38020"
@@ -23747,6 +23992,7 @@
    "sources": {
     "fci": "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html",
     "name_en": "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html",
+    "name_orig": "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html",
     "name_ru": "https://info.rkf.online/article/4207375c-8c32-5b33-b675-51154745408b",
     "rkf": "https://info.rkf.online/article/4207375c-8c32-5b33-b675-51154745408b",
     "wikidata": "https://www.wikidata.org/wiki/Q39408"
@@ -23812,6 +24058,8 @@
     "домашняя длинношёрстная",
     "домашняя короткошёрстная",
     "домашняя кошка",
+    "микс",
+    "полукровка",
     "полуперс",
     "помесь"
    ],
@@ -23819,11 +24067,13 @@
     "DLH",
     "DMH",
     "alley cat",
+    "cross",
     "crossbreed",
     "domestic longhair",
     "domestic medium-haired",
     "domestic shorthair",
     "house cat",
+    "mix",
     "mixed",
     "moggie",
     "moggy",
@@ -24543,7 +24793,10 @@
    "wikidata": null,
    "health_ref": null,
    "aliases_ru": [
+    "абиссинская",
+    "абиссинская морская свинка",
     "американский тедди",
+    "розеточная морская свинка",
     "свинка морская",
     "скинни"
    ],

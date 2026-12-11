@@ -12,6 +12,9 @@ class Small(unittest.TestCase):
         self.assertEqual(B.slug("German Spitz"), "german-spitz")
         self.assertEqual(B.slug("Grønlandshund / Fox Terrier (Wire)"), "gronlandshund-fox-terrier-wire")
         self.assertEqual(B.slug("  Cão de Gado  "), "cao-de-gado")
+        self.assertEqual(B.slug("Aphrodite's Giant"), "aphrodites-giant")
+        self.assertEqual(B.slug("French White & Black Hound"), "french-white-and-black-hound")
+        self.assertEqual(B.slug("Cirneco dell'Etna"), "cirneco-dell-etna")
 
     def test_title(self):
         self.assertEqual(B.title("GERMAN SPITZ"), "German Spitz")
@@ -91,7 +94,7 @@ class Built(unittest.TestCase):
     def test_registry_silence_is_not_false(self):
         reg = lambda i: self.by[i]["cat_registries"]  # noqa: E731
         # CFA — по её собственному списку пород, а не по чужой таблице WCF
-        for i in ("cat-havana", "cat-la-perm", "cat-laperm-longhair", "cat-toy-bob", "cat-cymric", "cat-burmilla-longhair",
+        for i in ("cat-havana", "cat-laperm", "cat-laperm-longhair", "cat-toy-bob", "cat-cymric", "cat-burmilla-longhair",
                   "cat-japanese-bobtail-longhair", "cat-bengal-longhair", "cat-scottish-straight", "cat-highland-straight"):
             self.assertIs(reg(i)["cfa"], True, i)
             self.assertIn("https://cfa.org/breed/", self.by[i]["sources"]["cat_registries"], i)
@@ -115,6 +118,9 @@ class Built(unittest.TestCase):
         self.assertEqual(c("dog-bouvier-des-flandres"), (None, ""))
         self.assertFalse([b["id"] for b in self.doc["breeds"] if b["fci"] and "wikidata" in b["sources"].get("country", "")])
         self.assertNotIn("SU", {b["country"] for b in self.doc["breeds"]})
+        for i in ("cat-balinese", "cat-nebelung", "cat-sokoke", "dog-basque-shepherd-dog"):  # в Википедии стран несколько
+            self.assertEqual(c(i), (None, ""), i)
+        self.assertFalse([b["id"] for b in self.doc["breeds"] if b["kind"] == "group" and b["country"]])
 
     def test_health_ref_tail_and_decisions(self):
         h = lambda i: self.by[i]["health_ref"]  # noqa: E731
@@ -144,6 +150,8 @@ class Built(unittest.TestCase):
             self.assertFalse({"lifespan", "weight", "predispositions"} & set(b), b["id"])
             if b["fci"]:
                 self.assertTrue(b["sources"]["fci"].startswith("https://www.fci.be/"), b["id"])
+            if b["name_orig"]:
+                self.assertTrue(b["sources"].get("name_orig"), b["id"])
 
     def test_deterministic(self):
         again, _ = B.build()
@@ -190,7 +198,7 @@ class Built(unittest.TestCase):
         f = self.by["dog-fox-terrier-smooth"]
         self.assertEqual(f["name_ru"], "Фокстерьер (гладкошерстный)")
         self.assertNotIn("гладкошерстный", f["aliases_ru"])
-        self.assertEqual(self.by["dog-english-toy-terrier-black-tan"]["name_ru"], "Английский той терьер (черно-подпалый)")
+        self.assertEqual(self.by["dog-english-toy-terrier-black-and-tan"]["name_ru"], "Английский той терьер (черно-подпалый)")
         self.assertIn("аиди", self.by["dog-atlas-mountain-dog-aidi"]["aliases_ru"])
         g = self.by["dog-group-fox-terrier"]
         self.assertEqual(sorted(g["members"]), ["dog-fox-terrier-smooth", "dog-fox-terrier-wire"])

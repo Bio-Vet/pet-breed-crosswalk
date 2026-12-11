@@ -96,13 +96,25 @@
   "source": "https://ru.wikipedia.org/wiki/Австралийская_дымчатая_кошка"
  },
  {
+  "id": "cat-balinese",
+  "alias": "балийская кошка",
+  "lang": "ru",
+  "source": "wikidata"
+ },
+ {
+  "id": "cat-balinese",
+  "alias": "балинез",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Балинезийская_кошка"
+ },
+ {
   "id": "cat-bengal",
   "alias": "бенгал",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Бенгальская_кошка_(домашняя)"
  },
  {
-  "id": "cat-brasilian-shorthair",
+  "id": "cat-brazilian-shorthair",
   "alias": "Brazilian Shorthair",
   "lang": "en",
   "source": "wikidata"
@@ -124,12 +136,6 @@
   "alias": "Canadian Hairless",
   "lang": "en",
   "source": "wikidata"
- },
- {
-  "id": "cat-celtic",
-  "alias": "кельтская кошка",
-  "lang": "ru",
-  "source": "https://ru.wikipedia.org/wiki/Европейская_кошка"
  },
  {
   "id": "cat-chartreux",
@@ -172,6 +178,12 @@
   "alias": "египетская мау",
   "lang": "ru",
   "source": "wikidata"
+ },
+ {
+  "id": "cat-european-shorthair",
+  "alias": "кельтская кошка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Европейская_кошка"
  },
  {
   "id": "cat-exotic-shorthair",
@@ -354,18 +366,6 @@
   "source": "wikidata"
  },
  {
-  "id": "cat-siamese-longhair",
-  "alias": "балийская кошка",
-  "lang": "ru",
-  "source": "wikidata"
- },
- {
-  "id": "cat-siamese-longhair",
-  "alias": "балинез",
-  "lang": "ru",
-  "source": "https://ru.wikipedia.org/wiki/Балинезийская_кошка"
- },
- {
   "id": "cat-siberian",
   "alias": "сибирский кот",
   "lang": "ru",
@@ -472,6 +472,18 @@
   "alias": "Эрдель",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Эрдельтерьер"
+ },
+ {
+  "id": "dog-akita",
+  "alias": "Akita Inu",
+  "lang": "en",
+  "source": "https://ru.wikipedia.org/wiki/Акита-ину"
+ },
+ {
+  "id": "dog-akita",
+  "alias": "Акита-ину",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Акита-ину"
  },
  {
   "id": "dog-alano-espanol",
@@ -643,13 +655,13 @@
  },
  {
   "id": "dog-american-staffordshire-terrier",
-  "alias": "амстафф",
+  "alias": "Стаффордширский терьер",
   "lang": "ru",
   "source": "wikidata"
  },
  {
   "id": "dog-american-staffordshire-terrier",
-  "alias": "Стаффордширский терьер",
+  "alias": "амстафф",
   "lang": "ru",
   "source": "wikidata"
  },
@@ -1117,9 +1129,27 @@
  },
  {
   "id": "dog-bull-terrier",
+  "alias": "English Bull Terrier",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Bull_Terrier"
+ },
+ {
+  "id": "dog-bull-terrier",
   "alias": "Буль-терьер",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Бультерьер"
+ },
+ {
+  "id": "dog-bulldog",
+  "alias": "English Bulldog",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Bulldog"
+ },
+ {
+  "id": "dog-bulldog",
+  "alias": "Английский бульдог",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английский_бульдог"
  },
  {
   "id": "dog-burgos-pointing-dog",
@@ -1201,13 +1231,13 @@
  },
  {
   "id": "dog-cavalier-king-charles-spaniel",
-  "alias": "Cavalier",
+  "alias": "CKCS",
   "lang": "en",
   "source": "wikidata"
  },
  {
   "id": "dog-cavalier-king-charles-spaniel",
-  "alias": "CKCS",
+  "alias": "Cavalier",
   "lang": "en",
   "source": "wikidata"
  },
@@ -1411,15 +1441,15 @@
  },
  {
   "id": "dog-dachshund",
-  "alias": "dackel",
-  "lang": "en",
-  "source": "wikidata"
- },
- {
-  "id": "dog-dachshund",
   "alias": "Doxie",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Dachshund"
+ },
+ {
+  "id": "dog-dachshund",
+  "alias": "dackel",
+  "lang": "en",
+  "source": "wikidata"
  },
  {
   "id": "dog-dachshund",
@@ -1668,13 +1698,13 @@
   "source": "https://ru.wikipedia.org/wiki/Английский_пойнтер"
  },
  {
-  "id": "dog-english-toy-terrier-black-tan",
+  "id": "dog-english-toy-terrier-black-and-tan",
   "alias": "Английский той-терьер",
   "lang": "ru",
   "source": "wikidata"
  },
  {
-  "id": "dog-english-toy-terrier-black-tan",
+  "id": "dog-english-toy-terrier-black-and-tan",
   "alias": "Английский тойтерьер",
   "lang": "ru",
   "source": "wikidata"
@@ -1758,16 +1788,16 @@
   "source": "wikidata"
  },
  {
+  "id": "dog-french-white-and-black-hound",
+  "alias": "Chien Français Blanc et Noir",
+  "lang": "en",
+  "source": "wikidata"
+ },
+ {
   "id": "dog-french-white-and-orange-hound",
   "alias": "Chien Français Blanc et Orange",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Chien_Français_Blanc_et_Orange"
- },
- {
-  "id": "dog-french-white-black-hound",
-  "alias": "Chien Français Blanc et Noir",
-  "lang": "en",
-  "source": "wikidata"
  },
  {
   "id": "dog-georgian-mountain-dog",
@@ -1783,15 +1813,15 @@
  },
  {
   "id": "dog-georgian-mountain-dog",
-  "alias": "грузинская горная овчарка",
-  "lang": "ru",
-  "source": "wikidata"
- },
- {
-  "id": "dog-georgian-mountain-dog",
   "alias": "Грузинский волкодав",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Волкодав"
+ },
+ {
+  "id": "dog-georgian-mountain-dog",
+  "alias": "грузинская горная овчарка",
+  "lang": "ru",
+  "source": "wikidata"
  },
  {
   "id": "dog-georgian-mountain-dog",
@@ -2728,6 +2758,18 @@
   "alias": "Манчестер терьер",
   "lang": "ru",
   "source": "wikidata"
+ },
+ {
+  "id": "dog-mastiff",
+  "alias": "English Mastiff",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/English_Mastiff"
+ },
+ {
+  "id": "dog-mastiff",
+  "alias": "Английский мастиф",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Английский_мастиф"
  },
  {
   "id": "dog-medium-sized-anglo-french-hound",
@@ -3799,15 +3841,15 @@
  },
  {
   "id": "dog-west-siberian-laika",
-  "alias": "Западно-сибирская лайка",
-  "lang": "ru",
-  "source": "https://ru.wikipedia.org/w/index.php?title=Западно-сибирская_лайка&redirect=no"
- },
- {
-  "id": "dog-west-siberian-laika",
   "alias": "ЗСЛ",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Западносибирская_лайка"
+ },
+ {
+  "id": "dog-west-siberian-laika",
+  "alias": "Западно-сибирская лайка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/w/index.php?title=Западно-сибирская_лайка&redirect=no"
  },
  {
   "id": "dog-wetterhoun",
@@ -3973,12 +4015,6 @@
  },
  {
   "id": "mix",
-  "alias": "alley cat",
-  "lang": "en",
-  "source": "https://en.wikipedia.org/wiki/Moggy"
- },
- {
-  "id": "mix",
   "alias": "DLH",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Moggy"
@@ -3986,6 +4022,12 @@
  {
   "id": "mix",
   "alias": "DMH",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Moggy"
+ },
+ {
+  "id": "mix",
+  "alias": "alley cat",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Moggy"
  },
@@ -4039,6 +4081,12 @@
  },
  {
   "id": "reptile-snake",
+  "alias": "Burmese python",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Burmese_python"
+ },
+ {
+  "id": "reptile-snake",
   "alias": "ball python",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Ball_python"
@@ -4048,12 +4096,6 @@
   "alias": "boa constrictor",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Boa_constrictor"
- },
- {
-  "id": "reptile-snake",
-  "alias": "Burmese python",
-  "lang": "en",
-  "source": "https://en.wikipedia.org/wiki/Burmese_python"
  },
  {
   "id": "reptile-snake",
@@ -4105,9 +4147,27 @@
  },
  {
   "id": "small_pet-guinea-pig",
+  "alias": "абиссинская",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Морская_свинка"
+ },
+ {
+  "id": "small_pet-guinea-pig",
+  "alias": "абиссинская морская свинка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Розеточная_морская_свинка"
+ },
+ {
+  "id": "small_pet-guinea-pig",
   "alias": "американский тедди",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Морская_свинка"
+ },
+ {
+  "id": "small_pet-guinea-pig",
+  "alias": "розеточная морская свинка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Розеточная_морская_свинка"
  },
  {
   "id": "small_pet-guinea-pig",

@@ -6,8 +6,9 @@
     normalize("Абиссинская")            # None — без вида неоднозначно (кошка и морская свинка)
     normalize("Абиссинская", "cat")     # {'id': 'cat-abyssinian', ...}
 
-Порядок: точное название → народное написание → те же слова в другом порядке или с лишними словами →
-опечатка в одну-две буквы. Совпало с записями разных пород — None (лучше ничего, чем догадка).
+Порядок: точное название → народное написание → «метис …» → те же слова в другом порядке или слитно → опечатка в одну-две
+буквы → порода по части слов (partial: остальные слова не распознаны, смотреть глазами).
+Подходит нескольким породам — None: лучше ничего, чем чужая порода.
 Только стандартная библиотека; та же логика — в normalize.mjs, общие проверочные случаи — tests/normalize_*cases.json.
 """
 import json
@@ -21,7 +22,10 @@ _DATA = pathlib.Path(__file__).resolve().parent / "data" / "breeds.json"
 _LOOKALIKE = str.maketrans("aceopxykmt", "асеорхукмт")       # латинские двойники внутри кириллического слова
 _SPECIES_WORDS = {"кошка", "кошки", "кот", "собака", "собаки", "пес", "cat", "dog"}
 _ANY = ("mix", "unknown")                                     # служебные записи подходят любому виду
-_cache = {}
+_MIX_WORDS = set("метис метиска метисы помесь помеси беспородная беспородный беспородное дворняга дворняги дворняжка микс полукровка "
+                 "mix mixed cross crossbreed crossbred mongrel mutt".split())  # одно такое слово в строке — уже не чистая порода
+_default = None
+_indexes = []                                                 # [(набор, индекс)] — сам набор, а не id(): адрес удалённого словаря достаётся новому
 
 
 def canon(text):
@@ -36,9 +40,9 @@ def _strip(c):
 
 
 def _index(data):
-    key = id(data)
-    if key in _cache:
-        return _cache[key]
+    for d, idx in _indexes:
+        if d is data:
+            return idx
     by_id = {b["id"]: b for b in data["breeds"]}
     spell = {}  # canon → [(id, how)]
     for b in data["breeds"]:
@@ -57,7 +61,8 @@ def _index(data):
     for k, lst in spell.items():
         glued.setdefault(k.replace(" ", ""), []).extend(lst)
     idx = {"by_id": by_id, "spell": spell, "glued": glued, "tokens": [(frozenset(k.split()), k) for k in spell]}
-    _cache[key] = idx
+    _indexes.append((data, idx))
+    del _indexes[:-4]
     return idx
 
 
@@ -67,7 +72,7 @@ def _fits(rec, species):
 
 def _one(idx, hits, species):
     """Из совпавших (id, how) — единственная запись нужного вида. Ничью решает смысл: порода уточняет свою группу
-    («амстафф-терьер»), разновидность — свою породу, «метис» главнее породы («метис такса»)."""
+    («амстафф-терьер»), разновидность — свою породу, «домашняя крыса» — крыса, а не беспородная."""
     best = {}
     for i, how in hits:
         if _fits(idx["by_id"][i], species) and (i not in best or how == "exact"):
@@ -77,7 +82,7 @@ def _one(idx, hits, species):
         recs = [idx["by_id"][i] for i in ids]
         parents = {r.get("parent") for r in recs}
         ids = {r["id"] for r in recs if r["id"] not in parents and not ids & set(r.get("members") or [])} or ids
-        ids = {r["id"] for r in recs if r["kind"] == "mix"} or ids
+        ids = {i for i in ids if idx["by_id"][i]["kind"] != "mix"} or ids
     if len(ids) != 1:
         return None
     i = next(iter(ids))
@@ -112,12 +117,50 @@ def _words_close(a, b):
     return len(a) != len(b) or all(_dl(x, y, 2) <= max(1, _limit(len(x))) for x, y in zip(a, b))
 
 
+def _coatless(rec):
+    """«Munchkin Longhair» → munchkin; у балинеза из «Siamese Longhair» → siamese: длина шерсти породу не меняет."""
+    return {re.sub(r" (longhair|shorthair)$", "", canon(n)) for n in [rec.get("name_en")] + (rec.get("aliases_en") or []) if n}
+
+
+def _kin(idx, a, b):
+    """Одна порода, её разновидность, та же порода с другой шерстью или группа, в которую она входит: в одной строке они не спорят."""
+    a, b = idx["by_id"][a], idx["by_id"][b]
+    return a is b or bool(_coatless(a) & _coatless(b)) or a.get("parent") == b["id"] or b.get("parent") == a["id"] or b["id"] in (a.get("members") or []) or a["id"] in (b.get("members") or [])
+
+
+def _partial(idx, q, species):
+    """Порода по части слов: самое длинное написание набора, все слова которого есть в строке. None — если так подходит и другая порода:
+    «бельгийский мастиф» (мастифов много), «немецкая овчарка + хаски» (пород две)."""
+    best_n, keys = 0, []
+    for toks, k in idx["tokens"]:
+        if toks <= q and len(toks) >= best_n and any(_fits(idx["by_id"][i], species) for i, _ in idx["spell"][k]):
+            if len(toks) > best_n:
+                best_n, keys = len(toks), []
+            keys.append((toks, k))
+    hit = _one(idx, [h for _, k in keys for h in idx["spell"][k]], species)
+    if not hit or idx["by_id"][hit[0]]["kind"] in ("group", "mix"):
+        return hit and hit[0]
+    used = [t for t, k in keys if any(i == hit[0] for i, _ in idx["spell"][k])]
+    rest = q - frozenset().union(*used)
+    kids = set()
+    for toks, k in idx["tokens"]:
+        if toks <= rest or any(t < toks for t in used):
+            for i, _ in idx["spell"][k]:
+                r = idx["by_id"][i]
+                if _fits(r, species) and r["kind"] in ("breed", "variety", "designer") and not _kin(idx, hit[0], i):
+                    return None
+                if toks <= rest and r.get("parent") == hit[0]:
+                    kids.add(i)                          # «бельгийская овчарка малинуа» — разновидность, а не порода целиком
+    return kids.pop() if len(kids) == 1 else hit[0]
+
+
 def normalize(text, species=None, data=None):
-    """Написание → {'id', 'kind', 'how'} или None. how: exact | alias | tokens | fuzzy | empty."""
+    """Написание → {'id', 'kind', 'how'} или None. how: exact | alias | tokens | fuzzy | partial | empty."""
+    global _default
     if data is None:
-        if "default" not in _cache:
-            _cache["default"] = json.loads(_DATA.read_text(encoding="utf-8"))
-        data = _cache["default"]
+        if _default is None:
+            _default = json.loads(_DATA.read_text(encoding="utf-8"))
+        data = _default
     idx = _index(data)
 
     def out(i, how):
@@ -133,26 +176,16 @@ def normalize(text, species=None, data=None):
             return out(*hit)
         if any(_fits(idx["by_id"][i], species) for i, _ in idx["spell"].get(v, [])):
             return None                                   # совпало с несколькими породами — не гадаем
-    hit = _one(idx, idx["glued"].get(variants[-1].replace(" ", ""), []), species)
-    if hit:
+    v = variants[-1]
+    q = frozenset(v.split())
+    if q & _MIX_WORDS:                                   # 3. «метис немецкая овчарка», «Labrador mix» — помесь, а не порода
+        mix = next((i for i, b in idx["by_id"].items() if b["kind"] == "mix"), None)
+        return out(mix, "tokens") if mix else None
+    same = [h for toks, k in idx["tokens"] if toks == q for h in idx["spell"][k]]
+    hit = _one(idx, idx["glued"].get(v.replace(" ", ""), []), species) or _one(idx, same, species)
+    if hit:                                              # 4. те же слова слитно или в другом порядке
         return out(hit[0], "tokens")
-    q = frozenset(variants[-1].split())                  # 3. те же слова в другом порядке или с лишними словами
-    best_n, hits = 0, []
-    for toks, k in idx["tokens"]:
-        if toks <= q and len(toks) >= best_n:
-            fit = [(i, how) for i, how in idx["spell"][k] if _fits(idx["by_id"][i], species)]
-            if not fit:
-                continue
-            if len(toks) > best_n:
-                best_n, hits = len(toks), []
-            hits += fit
-    group = None
-    if hits:
-        hit = _one(idx, hits, species)
-        if not hit or idx["by_id"][hit[0]]["kind"] != "group":
-            return out(hit[0], "tokens") if hit else None
-        group = out(hit[0], "tokens")                    # «ёркширский терьер»: сначала опечатка, потом общее слово «терьер»
-    v = variants[-1]                                     # 4. опечатка: одна буква для 5–8 знаков, две — от 9
+    # 5. опечатка: одна буква для 5–8 знаков, две — от 9. Раньше, чем часть слов: «французкий бульдог» — не просто «бульдог»
     limit = _limit(len(v))
     if limit:
         best_d, found = limit + 1, set()
@@ -167,4 +200,5 @@ def normalize(text, species=None, data=None):
                 found |= ids
         if len(found) == 1:
             return out(next(iter(found)), "fuzzy")
-    return group
+    i = _partial(idx, q, species)                        # 6. порода по части слов
+    return out(i, "partial") if i else None

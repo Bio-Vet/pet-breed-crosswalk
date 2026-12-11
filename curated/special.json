@@ -14,6 +14,8 @@
     "беспородная",
     "беспородный",
     "без породы",
+    "микс",
+    "полукровка",
     "б/п",
     "дворняга",
     "дворняжка",
@@ -29,6 +31,8 @@
     "mutt",
     "crossbreed",
     "mixed",
+    "mix",
+    "cross",
     "domestic shorthair",
     "domestic longhair",
     "house cat",
@@ -385,7 +389,7 @@
    },
    "members": [
     "dog-russian-toy",
-    "dog-english-toy-terrier-black-tan"
+    "dog-english-toy-terrier-black-and-tan"
    ],
    "aliases_ru": [
     "Той-терьер",
@@ -1751,6 +1755,41 @@
    "name_en": "Siberian",
    "aliases_en": [
     "Siberian Cat"
+   ]
+  },
+  "BAL": {
+   "id": "cat-balinese",
+   "name_en": "Balinese",
+   "aliases_en": [
+    "Siamese Longhair"
+   ]
+  },
+  "KKH": {
+   "id": "cat-european-shorthair",
+   "name_en": "European Shorthair",
+   "aliases_en": [
+    "Celtic"
+   ]
+  },
+  "BSH": {
+   "id": "cat-brazilian-shorthair",
+   "name_en": "Brazilian Shorthair",
+   "aliases_en": [
+    "Brasilian Shorthair"
+   ]
+  },
+  "LPS": {
+   "id": "cat-laperm",
+   "name_en": "LaPerm",
+   "aliases_en": [
+    "La Perm"
+   ]
+  },
+  "APL": {
+   "id": "cat-aphrodites-giant-longhair",
+   "name_en": "Aphrodite's Giant Longhair",
+   "aliases_en": [
+    "Aphrodite's Giant"
    ]
   },
   "HAV": {

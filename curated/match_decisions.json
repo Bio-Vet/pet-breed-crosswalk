@@ -971,7 +971,7 @@
  },
  {
   "type": "name-ru",
-  "id": "cat-brasilian-shorthair",
+  "id": "cat-brazilian-shorthair",
   "name_ru": "Бразильская короткошёрстная кошка",
   "source": "https://ru.wikipedia.org/wiki/Бразильская_короткошёрстная_кошка",
   "reason": "статья русской Википедии об этой породе (элемент Q29280)",
@@ -1019,7 +1019,7 @@
  },
  {
   "type": "name-ru",
-  "id": "cat-la-perm",
+  "id": "cat-laperm",
   "name_ru": "Лаперм",
   "source": "https://ru.wikipedia.org/wiki/Лаперм",
   "reason": "статья русской Википедии об этой породе (элемент Q42639)",
@@ -1169,7 +1169,7 @@
   "type": "wd-extra",
   "wikidata": "Q29280",
   "decision": "same",
-  "same_as": "cat-brasilian-shorthair",
+  "same_as": "cat-brazilian-shorthair",
   "name_en": null,
   "reason": "Бразильская короткошёрстная = WCF BSH «Brasilian Shorthair» (признана WCF в 1998)",
   "evidence": "https://en.wikipedia.org/wiki/Brazilian_Shorthair",
@@ -1899,7 +1899,7 @@
   "type": "wd-extra",
   "wikidata": "Q42639",
   "decision": "same",
-  "same_as": "cat-la-perm",
+  "same_as": "cat-laperm",
   "name_en": null,
   "reason": "Лаперм; элемент описывает породу целиком (обе длины шерсти), привязка к основной строке WCF LPS «La Perm», cat-laperm-longhair остаётся без своего элемента",
   "evidence": "https://ru.wikipedia.org/wiki/Лаперм",
@@ -2418,7 +2418,7 @@
   "type": "cfa",
   "cfa": "balinese",
   "ids": [
-   "cat-siamese-longhair"
+   "cat-balinese"
   ],
   "reason": "та же порода",
   "evidence": "https://cfa.org/breed/balinese/"
@@ -2583,7 +2583,7 @@
   "type": "cfa",
   "cfa": "laperm",
   "ids": [
-   "cat-la-perm",
+   "cat-laperm",
    "cat-laperm-longhair"
   ],
   "reason": "страница CFA: длинная и короткая шерсть",
@@ -2936,7 +2936,7 @@
   "type": "health",
   "health": "evropeyskaya-korotkosherstnaya",
   "ids": [
-   "cat-celtic"
+   "cat-european-shorthair"
   ],
   "reason": "та же порода (кельтская, European Shorthair)"
  },
@@ -2944,7 +2944,7 @@
   "type": "health",
   "health": "la-perm",
   "ids": [
-   "cat-la-perm",
+   "cat-laperm",
    "cat-laperm-longhair"
   ],
   "reason": "статья о короткой и длинной шерсти"
@@ -3026,5 +3026,53 @@
    "bird-macaw"
   ],
   "reason": "запись уровня вида"
+ },
+ {
+  "type": "country",
+  "id": "cat-balinese",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Таиланд, затем США"
+ },
+ {
+  "type": "country",
+  "id": "cat-thai",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Таиланд, современная порода — Европа и Северная Америка"
+ },
+ {
+  "type": "country",
+  "id": "cat-nebelung",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — США, Россия, Нидерланды"
+ },
+ {
+  "type": "country",
+  "id": "cat-sacred-birman",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Швеция, Франция, Бирма"
+ },
+ {
+  "type": "country",
+  "id": "cat-sokoke",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Кения, Дания"
+ },
+ {
+  "type": "country",
+  "id": "cat-cymric",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Канада и остров Мэн"
+ },
+ {
+  "type": "country",
+  "id": "cat-tonkinese",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Таиланд, затем Канада"
+ },
+ {
+  "type": "country",
+  "id": "dog-basque-shepherd-dog",
+  "country": null,
+  "reason": "Wikidata называет одну страну, английская Википедия — Испания и Франция"
  }
 ]

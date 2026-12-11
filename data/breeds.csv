@@ -32,17 +32,18 @@ cat-american-curl-longhair,breed,cat,,American Curl Longhair,,,,,,,1,1,1,1,,,
 cat-american-shorthair,breed,cat,Американская короткошёрстная кошка,American Shorthair,,,,,,,1,0,1,1,,Q7962,amerikanskaya-korotkosherstnaya
 cat-american-wirehair,breed,cat,Американская жесткошёрстная кошка,American Wirehair,,,,,,,1,0,1,1,US,Q7964,amerikanskaya-zhestkosherstnaya
 cat-anatoli,breed,cat,Анатолийская кошка,Anatoli,,,,,,,1,0,,0,,Q42539,
-cat-aphrodite-s-giant,breed,cat,,Aphrodite's Giant,,,,,,,1,0,,0,CY,Q5200515,
-cat-aphrodite-s-giant-shorthair,breed,cat,,Aphrodite's Giant Shorthair,,,,,,,1,0,,0,,,
+cat-aphrodites-giant-longhair,breed,cat,,Aphrodite's Giant Longhair,,,,,,,1,0,,0,CY,Q5200515,
+cat-aphrodites-giant-shorthair,breed,cat,,Aphrodite's Giant Shorthair,,,,,,,1,0,,0,,,
 cat-arabian-mau,breed,cat,Аравийский мау,Arabian Mau,,,,,,,1,0,,0,,Q7970,
 cat-asian,breed,cat,Азиатская кошка,Asian,,,,,,,0,0,,0,,Q7974,
 cat-asian-longhair,breed,cat,,Asian Longhair,,,,,,,0,0,,0,GB,Q7986,
 cat-australian-mist,breed,cat,Австралийская дымчатая кошка,Australian Mist,,,,,,,1,0,1,0,AU,Q7989,
 cat-aztek,breed,cat,,Aztek,,,,,,,0,0,,0,,,
+cat-balinese,breed,cat,Балинезийская кошка,Balinese,,,,,,,1,1,1,1,,Q9665,balinez
 cat-bengal,breed,cat,Бенгальская кошка,Bengal,,,,,,,1,1,1,1,US,Q42583,bengalskaya
 cat-bengal-longhair,breed,cat,,Bengal Longhair,,,,,,,1,0,1,1,,,
 cat-bombay,breed,cat,Бомбейская кошка,Bombay,,,,,,,1,1,1,1,US,Q42566,bombey
-cat-brasilian-shorthair,breed,cat,Бразильская короткошёрстная кошка,Brasilian Shorthair,,,,,,,1,0,,0,BR,Q29280,
+cat-brazilian-shorthair,breed,cat,Бразильская короткошёрстная кошка,Brazilian Shorthair,,,,,,,1,0,,0,BR,Q29280,
 cat-british-longhair,breed,cat,Британская длинношёрстная кошка,British Longhair,,,,,,,1,1,1,0,GB,Q29268,britanskaya-dlinnosherstnaya
 cat-british-shorthair,breed,cat,Британская короткошёрстная кошка,British Shorthair,,,,,,,1,1,1,1,GB,Q29273,britanskaya
 cat-burmese-american,breed,cat,,Burmese American,,,,,,,1,0,1,1,US,Q2928526,burmanskaya
@@ -51,7 +52,6 @@ cat-burmese-longhair,breed,cat,,Burmese Longhair,,,,,,,0,0,,0,,,
 cat-burmilla,breed,cat,Бурмилла,Burmilla,,,,,,,1,1,1,1,GB,Q29258,burmilla
 cat-burmilla-longhair,breed,cat,,Burmilla Longhair,,,,,,,0,0,1,1,,,
 cat-canadian-sphynx,breed,cat,Канадский сфинкс,Canadian Sphynx,,,,,,,1,1,1,1,CA,Q42712,sfinks
-cat-celtic,breed,cat,Европейская кошка,Celtic,,,,,,,1,1,,0,SE,Q20793,evropeyskaya-korotkosherstnaya
 cat-ceylon,breed,cat,Цейлонская кошка,Ceylon,,,,,,,1,0,,0,LK,Q2947192,cejlonskaya
 cat-chartreux,breed,cat,Картезианская кошка,Chartreux,,,,,,,1,1,1,1,FR,Q42588,shartrez
 cat-chausie,breed,cat,Хауси,Chausie,,,,,,,1,0,1,0,,Q42546,chauzi
@@ -59,16 +59,17 @@ cat-chinchilla-longhair,breed,cat,,Chinchilla Longhair,,,,,,,0,0,,0,,,
 cat-colourpoint-shorthair,breed,cat,,Colourpoint Shorthair,,,,,,,0,0,,1,,Q4115865,
 cat-cornish-rex,breed,cat,Корниш-рекс,Cornish Rex,,,,,,,1,1,1,1,,Q42559,kornish-reks
 cat-cornish-rex-longhair,breed,cat,,Cornish Rex Longhair,,,,,,,0,0,,0,,Q2933986,
-cat-cymric,breed,cat,Кимрийская кошка,Cymric,,,,,,,1,1,1,1,CA,Q42578,kimrik
+cat-cymric,breed,cat,Кимрийская кошка,Cymric,,,,,,,1,1,1,1,,Q42578,kimrik
 cat-deutsch-langhaar,breed,cat,,Deutsch Langhaar,,,,,,,1,0,,0,,Q1203311,
 cat-devon-rex,breed,cat,Девон-рекс,Devon Rex,,,,,,,1,1,1,1,,Q42570,devon-reks
 cat-don-sphynx,breed,cat,Донской сфинкс,Don Sphynx,,,,,,,1,1,1,0,RU,Q7303,donskoy-sfinks
 cat-egyptian-mau,breed,cat,Египетский мау,Egyptian Mau,,,,,,,,1,1,1,EG,Q7295,
+cat-european-shorthair,breed,cat,Европейская кошка,European Shorthair,,,,,,,1,1,,0,SE,Q20793,evropeyskaya-korotkosherstnaya
 cat-exotic-shorthair,breed,cat,Экзотическая кошка,Exotic Shorthair,,,,,,,1,1,1,1,US,Q42555,ekzoticheskaya-korotkosherstnaya
 cat-german-rex,breed,cat,Немецкий рекс,German Rex,,,,,,,1,1,,0,DE,Q42551,
 cat-group-bobtail,group,cat,Бобтейл (порода не уточнена),Bobtail (unspecified),,,,,,,,,,,,,
 cat-group-british,group,cat,Британская (порода не уточнена),British (unspecified),,,,,,,,,,,,,britanskaya
-cat-group-burmese,group,cat,Бурманская (порода не уточнена),Burmese (type) (unspecified),,,,,,,,,,,MM,Q42573,burmanskaya
+cat-group-burmese,group,cat,Бурманская (порода не уточнена),Burmese (type) (unspecified),,,,,,,,,,,,Q42573,burmanskaya
 cat-group-scottish,group,cat,Шотландская (порода не уточнена),Scottish (unspecified),,,,,,,,,,,,,
 cat-group-sphynx,group,cat,Сфинкс (порода не уточнена),Sphynx (type) (unspecified),,,,,,,,,,,,,sfinks
 cat-havana,breed,cat,Гавана,Havana,,,,,,,1,0,1,1,,Q42645,gavana-braun
@@ -85,7 +86,7 @@ cat-konja,breed,cat,,Konja,,,,,,,1,0,,0,,,
 cat-korat,breed,cat,Корат,Korat,,,,,,,1,1,1,1,TH,Q42691,korat
 cat-kurilian-bobtail,breed,cat,Курильский бобтейл,Kurilian Bobtail,,,,,,,1,1,1,0,RU,Q7338,kurilskiy-bobteyl
 cat-kurilian-bobtail-longhair,breed,cat,,Kurilian Bobtail Longhair,,,,,,,1,1,1,0,,,
-cat-la-perm,breed,cat,Лаперм,La Perm,,,,,,,1,1,1,1,US,Q42639,la-perm
+cat-laperm,breed,cat,Лаперм,LaPerm,,,,,,,1,1,1,1,US,Q42639,la-perm
 cat-laperm-longhair,breed,cat,,LaPerm Longhair,,,,,,,1,1,1,1,,,la-perm
 cat-lykoi,breed,cat,Ликой,Lykoi,,,,,,,1,1,1,1,US,Q16913794,
 cat-maine-coon,breed,cat,Мейн-кун,Maine Coon,,,,,,,1,1,1,1,US,Q42659,meyn-kun
@@ -96,7 +97,7 @@ cat-minuet,breed,cat,Менуэт,Minuet,,,,,,,1,0,1,0,US,Q6965006,
 cat-minuet-longhair,breed,cat,,Minuet Longhair,,,,,,,1,0,1,0,,,
 cat-munchkin,breed,cat,Манчкин,Munchkin,,,,,,,1,0,1,0,US,Q686698,munchkin
 cat-munchkin-longhair,breed,cat,,Munchkin Longhair,,,,,,,1,0,1,0,,,
-cat-nebelung,breed,cat,Нибелунг,Nebelung,,,,,,,1,0,1,0,US,Q42647,
+cat-nebelung,breed,cat,Нибелунг,Nebelung,,,,,,,1,0,1,0,,Q42647,
 cat-neva-masquerade,variety,cat,Невская маскарадная кошка,Neva Masquerade,cat-siberian,,,,,,1,1,,,RU,Q42599,nevskaya-maskaradnaya
 cat-norwegian-forest,breed,cat,Норвежская лесная кошка,Norwegian Forest Cat,,,,,,,1,1,1,1,NO,Q42667,norvezhskaya-lesnaya
 cat-ocicat,breed,cat,Оцикет,Ocicat,,,,,,,1,1,1,1,US,Q42685,oktsikat
@@ -110,7 +111,7 @@ cat-pixiebob-longhair,breed,cat,,Pixiebob Longhair,,,,,,,1,0,1,0,,,
 cat-ragamuffin,breed,cat,Рагамаффин,Ragamuffin,,,,,,,1,0,,1,US,Q42637,ragamuffin
 cat-ragdoll,breed,cat,Рэгдолл,Ragdoll,,,,,,,1,1,1,1,US,Q42688,ragdoll
 cat-russian-blue,breed,cat,Русская голубая кошка,Russian Blue,,,,,,,1,1,1,1,RU,Q42654,russkaya-golubaya
-cat-sacred-birman,breed,cat,Бирманская кошка,Sacred Birman,,,,,,,1,1,1,1,FR,Q42563,
+cat-sacred-birman,breed,cat,Бирманская кошка,Sacred Birman,,,,,,,1,1,1,1,,Q42563,
 cat-savannah,breed,cat,Саванна,Savannah,,,,,,,1,0,1,0,,Q42670,savanna
 cat-scottish-fold,breed,cat,Шотландская вислоухая кошка,Scottish Fold,,,,,,,1,0,1,1,,Q42636,shotlandskaya-vislouhaya
 cat-scottish-straight,breed,cat,Шотландская прямоухая кошка,Scottish Straight,,,,,,,1,0,1,1,,,shotlandskaya-pryamouhaya
@@ -118,15 +119,14 @@ cat-selkirk-rex,breed,cat,Селкирк-рекс,Selkirk Rex,,,,,,,1,1,1,1,US,Q
 cat-selkirk-rex-longhair,breed,cat,,Selkirk Rex Longhair,,,,,,,1,1,1,1,,,
 cat-serengeti,breed,cat,Серенгети,Serengeti,,,,,,,,,,,US,Q7308,
 cat-siamese,breed,cat,Сиамская кошка,Siamese,,,,,,,1,1,1,1,TH,Q42604,siamskaya
-cat-siamese-longhair,breed,cat,Балинезийская кошка,Siamese Longhair,,,,,,,1,1,1,1,TH,Q9665,balinez
 cat-siberian,breed,cat,Сибирская кошка,Siberian,,,,,,,1,1,1,1,,Q42630,sibirskaya
 cat-singapura,breed,cat,Сингапурская кошка,Singapura,,,,,,,1,1,1,1,,Q42679,singapurskaya
 cat-snowshoe,breed,cat,Сноу-шу,Snowshoe,,,,,,,1,1,1,0,US,Q42633,snou-shu
-cat-sokoke,breed,cat,Сококе,Sokoke,,,,,,,0,1,,0,KE,Q2075066,
+cat-sokoke,breed,cat,Сококе,Sokoke,,,,,,,0,1,,0,,Q2075066,
 cat-somali,breed,cat,Сомали,Somali,,,,,,,1,1,1,1,,Q42715,somali
 cat-suphalak,breed,cat,,Suphalak,,,,,,,1,0,,0,TH,Q21002394,
-cat-thai,breed,cat,Тайская кошка,Thai,,,,,,,1,1,1,0,TH,Q42732,
-cat-tonkinese,breed,cat,Тонкинская кошка,Tonkinese,,,,,,,1,0,1,1,CA,Q42726,tonkinskaya
+cat-thai,breed,cat,Тайская кошка,Thai,,,,,,,1,1,1,0,,Q42732,
+cat-tonkinese,breed,cat,Тонкинская кошка,Tonkinese,,,,,,,1,0,1,1,,Q42726,tonkinskaya
 cat-tonkinese-longhair,breed,cat,,Tonkinese Longhair,,,,,,,0,0,,0,,,
 cat-toy-bob,breed,cat,Скиф-той-боб,Toy Bob,,,,,,,1,0,,1,RU,Q30595152,
 cat-toyger,breed,cat,Тойгер,Toyger,,,,,,,1,0,1,0,,Q7323,toyger
@@ -181,7 +181,7 @@ dog-auvergne-pointer,breed,dog,Овернский бракк,Auvergne Pointer,,1
 dog-azawakh,breed,dog,Азавак,Azawakh,,307,10,3,definitive,0,,,,,ML,Q37859,
 dog-bakhmull,breed,dog,Афганская аборигенная борзая,Bakhmull,,,,,,1,,,,,AF,Q1770291,
 dog-basenji,breed,dog,Басенджи,Basenji,,43,5,6,definitive,0,,,,,,Q37871,basendzhi
-dog-basque-shepherd-dog,breed,dog,Баскская овчарка,Basque Shepherd Dog,,,,,,,,,,,ES,Q38653,
+dog-basque-shepherd-dog,breed,dog,Баскская овчарка,Basque Shepherd Dog,,,,,,,,,,,,Q38653,
 dog-basset-fauve-de-bretagne,breed,dog,Бретонский рыжий бассет,Basset Fauve de Bretagne,,36,6,1,definitive,0,,,,,FR,Q37570,
 dog-basset-hound,breed,dog,Бассет хаунд,Basset Hound,,163,6,1,definitive,0,,,,,GB,Q37716,basset-haund
 dog-bavarian-mountain-scent-hound,breed,dog,Баварская горная гончая,Bavarian Mountain Scent Hound,,217,6,2,definitive,0,,,,,DE,Q37576,
@@ -315,7 +315,7 @@ dog-english-pointer,breed,dog,Английский пойнтер,English Pointe
 dog-english-setter,breed,dog,Английский сеттер,English Setter,,2,7,2,definitive,0,,,,,GB,Q38309,
 dog-english-shepherd,breed,dog,Английская овчарка,English Shepherd,,,,,,,,,,,US,Q37830,
 dog-english-springer-spaniel,breed,dog,Английский спрингер спаниель,English Springer Spaniel,,125,8,2,definitive,0,,,,,GB,Q29022,angliyskiy-springer-spaniel
-dog-english-toy-terrier-black-tan,breed,dog,Английский той терьер (черно-подпалый),English Toy Terrier (Black & Tan),,13,3,4,definitive,0,,,,,GB,Q37782,
+dog-english-toy-terrier-black-and-tan,breed,dog,Английский той терьер (черно-подпалый),English Toy Terrier (Black & Tan),,13,3,4,definitive,0,,,,,GB,Q37782,
 dog-entlebuch-cattle-dog,breed,dog,Энтлебухер зенненхунд,Entlebuch Cattle Dog,,47,2,3,definitive,0,,,,,CH,Q37986,
 dog-estonian-hound,breed,dog,Эстонская гончая,Estonian Hound,,366,6,1,provisional,0,,,,,EE,Q38729,
 dog-estrela-mountain-dog,breed,dog,Эштрельская горная собака,Estrela Mountain Dog,,173,2,2,definitive,0,,,,,PT,Q38096,
@@ -337,8 +337,8 @@ dog-french-pointing-dog-pyrenean-type,breed,dog,Французская лега�
 dog-french-spaniel,breed,dog,Французский эпаньоль,French Spaniel,,175,7,1,definitive,0,,,,,FR,Q29160,
 dog-french-tricolour-hound,breed,dog,Французская трехцветная гончая,French Tricolour Hound,,219,6,1,definitive,0,,,,,FR,Q38475,
 dog-french-water-dog,breed,dog,Французская водяная собака,French Water Dog,,105,8,3,definitive,0,,,,,FR,Q37585,
+dog-french-white-and-black-hound,breed,dog,Французская бело-чёрная гончая,French White & Black Hound,,220,6,1,definitive,0,,,,,FR,Q38468,
 dog-french-white-and-orange-hound,breed,dog,Французская бело-оранжевая гончая,French White and Orange Hound,,316,6,1,definitive,0,,,,,FR,Q38472,
-dog-french-white-black-hound,breed,dog,Французская бело-чёрная гончая,French White & Black Hound,,220,6,1,definitive,0,,,,,FR,Q38468,
 dog-gascon-saintongeois,breed,dog,Гасконский сентонжуа,Gascon Saintongeois,,21,6,1,definitive,0,,,,,FR,Q37997,
 dog-gascon-saintongeois-great,variety,dog,,Gascon Saintongeois (Great),dog-gascon-saintongeois,21,6,1,definitive,,,,,,FR,,
 dog-gascon-saintongeois-small,variety,dog,,Gascon Saintongeois (Small),dog-gascon-saintongeois,21,6,1,definitive,,,,,,FR,,
@@ -365,7 +365,7 @@ dog-grand-basset-griffon-vendeen,breed,dog,Большой вандейский �
 dog-grand-griffon-vendeen,breed,dog,Большой вандейский гриффон,Grand Griffon Vendeen,,282,6,1,definitive,0,,,,,FR,Q37941,
 dog-great-anglo-french-tricolour-hound,breed,dog,Большая англо-французская трехцветная гончая,Great Anglo-French Tricolour Hound,,322,6,1,definitive,0,,,,,FR,Q38724,
 dog-great-anglo-french-white-and-black-hound,breed,dog,Большая англо-французская бело-чёрная гончая,Great Anglo-French White and Black Hound,,323,6,1,definitive,0,,,,,FR,Q38722,
-dog-great-anglo-french-white-orange-hound,breed,dog,Большая англо-французская бело-оранжевая гончая,Great Anglo-French White & Orange Hound,,324,6,1,definitive,0,,,,,FR,Q38734,
+dog-great-anglo-french-white-and-orange-hound,breed,dog,Большая англо-французская бело-оранжевая гончая,Great Anglo-French White & Orange Hound,,324,6,1,definitive,0,,,,,FR,Q38734,
 dog-great-dane,breed,dog,Немецкий дог,Great Dane,,235,2,2,definitive,0,,,,,DE,Q5414,nemetskiy-dog
 dog-great-gascony-blue,breed,dog,Большая голубая гасконская гончая,Great Gascony Blue,,22,6,1,definitive,0,,,,,FR,Q37769,
 dog-great-swiss-mountain-dog,breed,dog,Большой швейцарский зенненхунд,Great Swiss Mountain Dog,,58,2,3,definitive,0,,,,,CH,Q38121,

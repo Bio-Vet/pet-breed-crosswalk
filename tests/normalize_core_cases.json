@@ -123,7 +123,7 @@
   "text": "Такса Кроличья Гладкошерстная",
   "species": "dog",
   "id": "dog-dachshund-rabbit-dachshund",
-  "how": "tokens"
+  "how": "partial"
  },
  {
   "text": "такса",
@@ -327,13 +327,13 @@
   "text": "Йоркширский терьер (мини)",
   "species": "dog",
   "id": "dog-yorkshire-terrier",
-  "how": "tokens"
+  "how": "partial"
  },
  {
   "text": "Амстафф-терьер",
   "species": "dog",
   "id": "dog-american-staffordshire-terrier",
-  "how": "tokens"
+  "how": "partial"
  },
  {
   "text": "терьер",
@@ -375,6 +375,72 @@
   "text": "Озёрный терьер",
   "species": "dog",
   "id": "dog-group-terrier",
+  "how": "partial"
+ },
+ {
+  "text": "стафордширский бультерьер",
+  "species": "dog",
+  "id": "dog-staffordshire-bull-terrier",
+  "how": "fuzzy"
+ },
+ {
+  "text": "лабрадор палевый",
+  "species": "dog",
+  "id": "dog-labrador-retriever",
+  "how": "partial"
+ },
+ {
+  "text": "бельгийский бультерьер",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "лабрадор ретривер + чихуахуа",
+  "species": "dog",
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "Labrador Retriever / Yorkshire Terrier",
+  "species": null,
+  "id": null,
+  "how": null
+ },
+ {
+  "text": "метис лабрадор ретривер",
+  "species": "dog",
+  "id": "mix",
   "how": "tokens"
+ },
+ {
+  "text": "Йоркширский терьер (метис)",
+  "species": "dog",
+  "id": "mix",
+  "how": "tokens"
+ },
+ {
+  "text": "Labrador Retriever mix",
+  "species": null,
+  "id": "mix",
+  "how": "tokens"
+ },
+ {
+  "text": "Помесь йорка",
+  "species": "dog",
+  "id": "mix",
+  "how": "tokens"
+ },
+ {
+  "text": "полукровка",
+  "species": "dog",
+  "id": "mix",
+  "how": "tokens"
+ },
+ {
+  "text": "домашняя крыса",
+  "species": "small_pet",
+  "id": "small_pet-rat",
+  "how": "partial"
  }
 ]

@@ -12,7 +12,7 @@
  {
   "text": "Мини йорк",
   "species": "dog",
-  "id": "dog-yorkshire-terrier"
+  "id": null
  },
  {
   "text": "Ёркширский терьер",
@@ -388,5 +388,225 @@
   "text": "бегемот",
   "species": "dog",
   "id": null
+ },
+ {
+  "text": "французкий бульдог",
+  "species": "dog",
+  "id": "dog-french-bulldog"
+ },
+ {
+  "text": "стафордширский бультерьер",
+  "species": "dog",
+  "id": "dog-staffordshire-bull-terrier"
+ },
+ {
+  "text": "американска акита",
+  "species": "dog",
+  "id": "dog-american-akita"
+ },
+ {
+  "text": "Ковалер кинг чарльз спаниель",
+  "species": "dog",
+  "id": "dog-cavalier-king-charles-spaniel"
+ },
+ {
+  "text": "метис немецкая овчарка",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "дворняга немецкая овчарка",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Йоркширский терьер (метис)",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Labrador Mix",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Siberian Husky Mix",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "mix",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "микс",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "полукровка",
+  "species": "dog",
+  "id": "mix"
+ },
+ {
+  "text": "Golden Retriever/Poodle",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "немецкая овчарка + хаски",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "Фр. бульдог",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "бельгийский мастиф",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "Бургосский Пойнтер",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "Португальский Пойнтер",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "метис британская короткошерстная",
+  "species": "cat",
+  "id": "mix"
+ },
+ {
+  "text": "Абиссинская",
+  "species": null,
+  "id": null
+ },
+ {
+  "text": "Абиссинская",
+  "species": "small_pet",
+  "id": "small_pet-guinea-pig"
+ },
+ {
+  "text": "Абиссинская",
+  "species": "cat",
+  "id": "cat-abyssinian"
+ },
+ {
+  "text": "балинез",
+  "species": "cat",
+  "id": "cat-balinese"
+ },
+ {
+  "text": "европейская короткошёрстная",
+  "species": "cat",
+  "id": "cat-european-shorthair"
+ },
+ {
+  "text": "ла-перм",
+  "species": "cat",
+  "id": "cat-laperm"
+ },
+ {
+  "text": "Бельгийская овчарка Малинуа",
+  "species": "dog",
+  "id": "dog-belgian-shepherd-dog-malinois"
+ },
+ {
+  "text": "Акита-ину",
+  "species": "dog",
+  "id": "dog-akita"
+ },
+ {
+  "text": "Биро Йорк",
+  "species": "dog",
+  "id": null
+ },
+ {
+  "text": "лабрадор палевый",
+  "species": "dog",
+  "id": "dog-labrador-retriever"
+ },
+ {
+  "text": "Манчкин длинношёрстная",
+  "species": "cat",
+  "id": "cat-munchkin-longhair"
+ },
+ {
+  "text": "Манчкин короткошёрстная",
+  "species": "cat",
+  "id": "cat-munchkin"
+ },
+ {
+  "text": "манчкин рыжий",
+  "species": "cat",
+  "id": "cat-munchkin"
+ },
+ {
+  "text": "сиамская длинношерстная",
+  "species": "cat",
+  "id": "cat-balinese"
+ },
+ {
+  "text": "Ориентальная длинношёрстная",
+  "species": "cat",
+  "id": "cat-oriental-longhair"
+ },
+ {
+  "text": "Курильский бобтейл длинношёрстный",
+  "species": "cat",
+  "id": "cat-kurilian-bobtail-longhair"
+ },
+ {
+  "text": "Английский бульдог",
+  "species": "dog",
+  "id": "dog-bulldog"
+ },
+ {
+  "text": "English Bulldog",
+  "species": null,
+  "id": "dog-bulldog"
+ },
+ {
+  "text": "Английский мастиф",
+  "species": "dog",
+  "id": "dog-mastiff"
+ },
+ {
+  "text": "Ориентальная короткошёрстная",
+  "species": "cat",
+  "id": "cat-oriental-shorthair"
+ },
+ {
+  "text": "Ориентальная биколор",
+  "species": "cat",
+  "id": "cat-oriental-shorthair"
+ },
+ {
+  "text": "Экзотическая короткошёрстная",
+  "species": "cat",
+  "id": "cat-exotic-shorthair"
+ },
+ {
+  "text": "Европейская короткошёрстная",
+  "species": "cat",
+  "id": "cat-european-shorthair"
+ },
+ {
+  "text": "сиамская голубоглазая",
+  "species": "cat",
+  "id": "cat-siamese"
+ },
+ {
+  "text": "Мэнкс белый",
+  "species": "cat",
+  "id": "cat-manx"
  }
 ]

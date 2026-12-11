@@ -32,9 +32,9 @@ def sp(species, key, ru, en, aliases_ru=(), aliases_en=()):
 
 RECORDS = [
     rec("mix", "mix", "other", "Метис", "Mixed breed",
-        aliases_ru=["беспородная", "беспородный", "без породы", "б/п", "дворняга", "дворняжка", "помесь", "домашняя", "домашняя кошка",
+        aliases_ru=["беспородная", "беспородный", "без породы", "микс", "полукровка", "б/п", "дворняга", "дворняжка", "помесь", "домашняя", "домашняя кошка",
                     "домашняя короткошёрстная", "домашняя длинношёрстная", "полуперс"],
-        aliases_en=["mongrel", "mutt", "crossbreed", "mixed", "domestic shorthair", "domestic longhair", "house cat", "moggy"]),
+        aliases_en=["mongrel", "mutt", "crossbreed", "mixed", "mix", "cross", "domestic shorthair", "domestic longhair", "house cat", "moggy"]),
     rec("unknown", "unknown", "other", "Порода не указана", "Unknown",
         aliases_ru=["не указана", "не указано", "неизвестно", "неизвестна", "нет данных"], aliases_en=["not specified", "n/a"]),
 
@@ -65,7 +65,7 @@ RECORDS = [
                                                      "dog-cavalier-king-charles-spaniel", "dog-king-charles-spaniel"]),
     group("dog", "bolonka", "Болонка", "Bichon-type dog", ["dog-maltese", "dog-bichon-frise", "dog-bolognese", "dog-havanese", "dog-russkaya-tsvetnaya-bolonka"]),
 
-    group("dog", "toy-terrier", "Той-терьер", "Toy Terrier", ["dog-russian-toy", "dog-english-toy-terrier-black-tan"], aliases_ru=["тойтерьер", "той"]),
+    group("dog", "toy-terrier", "Той-терьер", "Toy Terrier", ["dog-russian-toy", "dog-english-toy-terrier-black-and-tan"], aliases_ru=["тойтерьер", "той"]),
     group("dog", "griffon", "Гриффон", "Griffon", ["dog-griffon-bruxellois", "dog-griffon-belge", "dog-petit-brabancon",
                                                    "dog-wire-haired-pointing-griffon-korthals", "dog-petit-basset-griffon-vendeen"], aliases_ru=["грифон"]),
     group("dog", "staffordshire", "Стаффорд", "Staffordshire", ["dog-american-staffordshire-terrier", "dog-staffordshire-bull-terrier"]),
@@ -161,6 +161,13 @@ RECORDS = [
 # Строки таблицы WCF, которым нужно своё имя или вид записи.
 WCF_OVERRIDES = {
     "SIB": {"name_en": "Siberian", "aliases_en": ["Siberian Cat"]},  # «Siberian Cat / Neva Masquerade»: невская — отдельной записью ниже
+    # id вечный, поэтому в нём принятое название породы, а не внутреннее имя строки таблицы WCF
+    "BAL": {"id": "cat-balinese", "name_en": "Balinese", "aliases_en": ["Siamese Longhair"]},
+    "KKH": {"id": "cat-european-shorthair", "name_en": "European Shorthair", "aliases_en": ["Celtic"]},
+    "BSH": {"id": "cat-brazilian-shorthair", "name_en": "Brazilian Shorthair", "aliases_en": ["Brasilian Shorthair"]},
+    "LPS": {"id": "cat-laperm", "name_en": "LaPerm", "aliases_en": ["La Perm"]},
+    # у WCF голое «Aphrodite's Giant» — длинношёрстная, а у остальных пород голое название — короткошёрстная: пишем шерсть явно
+    "APL": {"id": "cat-aphrodites-giant-longhair", "name_en": "Aphrodite's Giant Longhair", "aliases_en": ["Aphrodite's Giant"]},
     "HAV": {"name_en": "Havana", "aliases_en": ["Havana Brown"]},  # «Havana (Suffolk / Havana Brown)»: Suffolk у CFA и LOOF — другая порода
     "PER": {"name_en": "Persian", "aliases_en": []},  # «Persian / Colourpoint Himalayan»: гималайская — отдельной записью ниже
 }

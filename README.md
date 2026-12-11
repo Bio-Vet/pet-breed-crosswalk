@@ -71,20 +71,21 @@ normalize("йорк", "dog"); // { id: "dog-yorkshire-terrier", kind: "breed", h
 | `how` | Что совпало | Доверие |
 |---|---|---|
 | `exact`, `alias` | название или известное написание | можно брать |
-| `tokens` | слова названия нашлись внутри строки, в другом порядке или слитно | обычно верно; просмотрите, если лишнее слово меняет смысл |
-| `fuzzy` | опечатка в одну-две буквы | просмотрите глазами |
+| `tokens` | те же слова в другом порядке или слитно («шпиц померанский»); для помеси — слово «метис», «микс», mix в любом месте строки | можно брать |
+| `fuzzy` | опечатка в одну-две буквы | обычно верно, но просмотрите |
+| `partial` | порода найдена по части слов, остальные не распознаны («лабрадор палевый») | без просмотра не берите: лишнее слово может означать другую породу |
 | `empty` | пусто, прочерк, цифра | `unknown` |
 
-Если строка подходит нескольким породам и подходящей группы нет, вернётся `None` / `null`: лучше ничего, чем чужая порода в карте животного.
+Если строка подходит нескольким породам и подходящей группы нет, вернётся `None` / `null`: лучше ничего, чем чужая порода в карте животного. Так же — если в строке две породы («Golden Retriever/Poodle») или к слову, общему для многих пород, добавлено незнакомое («бельгийский мастиф»).
 
 ## Правила
 
 - **Номера не меняются и не удаляются.** Ошибочная запись получает `deprecated: true` и `replaced_by`.
-- **У каждого факта есть источник** в `sources`. Не нашли источник — поле пустое. Русского названия нет у 36 разновидностей собак и 33 пород кошек: берите `name_en` или название родительской породы. Разошлись источники — поле тоже пустое: у турецкого вана, например, нет страны.
+- **У каждого факта есть источник** в `sources`: у названий, номера и признания, страны, элемента Wikidata. Не нашли источник — поле пустое. Русского названия нет у 36 разновидностей собак и 33 пород кошек: берите `name_en` или название родительской породы. Разошлись источники — поле тоже пустое: у турецкого вана, например, нет страны.
 - **`cat_registries`**: `true` — реестр признаёт породу, `false` — породы нет в его списке, `null` — неизвестно. FIFe и CFA сверены по их собственным спискам, WCF — по её таблице кодов. Сайт TICA закрыт для автоматических запросов, поэтому её признание известно только из таблицы WCF, а `false` у TICA не бывает.
 - **`members`** у групп — самые вероятные породы, а не полный перечень: терьеров десятки.
-- **`aliases_en`** — все написания латиницей, включая немецкие, чешские и другие названия.
-- **Длинношёрстные и короткошёрстные кошки** — отдельные записи там, где они отдельные у WCF. Если у WCF название одно на обе, длину шерсти добавили мы: American Bobtail Longhair, American Bobtail Shorthair.
+- **Написания** (`aliases_ru`, `aliases_en`) взяты из трёх мест. У 693 из 921 указано в [`curated/aliases.json`](curated/aliases.json), где они встречаются: Wikidata, Википедия, поиск нашего сайта. 30 — вторые названия из самих реестров. Остальные 198 добавил составитель: обиходные слова у групп, видов и метисов и русские формы вроде «манчкин длинношёрстный». В `aliases_en` лежат все написания латиницей, включая немецкие и чешские.
+- **Длинношёрстные и короткошёрстные кошки** — отдельные записи там, где они отдельные у WCF. `-longhair` в номере — длинношёрстная, номер без уточнения — короткошёрстная. У American Bobtail и Aphrodite's Giant шерсть указана в обоих номерах, потому что у WCF так, без уточнения, названа и длинношёрстная.
 - **Медицинских данных здесь нет.** `health_ref` ведёт в [breed-health-reference](https://github.com/Bio-Vet/breed-health-reference), где предрасположенности проверены врачами.
 - Помета `curated by BioVet` в источниках стоит у служебных записей: групп, помесей и видов. Это удобные корзины, а не факты из реестров.
 
@@ -92,14 +93,23 @@ normalize("йорк", "dog"); // { id: "dog-yorkshire-terrier", kind: "breed", h
 
 Источники на 11 декабря 2026 года: [номенклатура FCI](https://www.fci.be/en/Nomenclature/), [стандарты пород РКФ](https://info.rkf.online/), [таблица кодов WCF](https://wcf.de/pdf-en/WCF-EMS_EN.pdf), [список пород FIFe](https://fifeweb.org/cats/breeds/), [породы CFA](https://cfa.org/breeds/), [Wikidata](https://www.wikidata.org/), перенаправления и статьи русской и английской Википедии.
 
-Собаки FCI и РКФ сведены по номеру FCI. Страну пород FCI берём только у FCI, пород РКФ — со страниц стандартов РКФ, остальных — из Wikidata со сверкой по Википедии. Там, где совпадения по названию не хватало, решение принималось вручную и затем проверялось вторым, независимым проходом по первоисточникам; все решения с обоснованиями лежат в [`curated/match_decisions.json`](curated/match_decisions.json). Написания — в [`curated/aliases.json`](curated/aliases.json), у каждого указано, где оно встречается.
+Собаки FCI и РКФ сведены по номеру FCI. Страну пород FCI берём только у FCI, пород РКФ — со страницы стандарта РКФ, если она там названа, остальных — из Wikidata. Карточки английской Википедии просмотрены для сверки: другая страна или несколько стран — поле пустое. Там, где совпадения по названию не хватало, решение принималось вручную и затем проверялось вторым, независимым проходом по первоисточникам; все решения с обоснованиями лежат в [`curated/match_decisions.json`](curated/match_decisions.json). 
 
 Что спорно и как решено:
 
 - **Порода или разновидность** — как в FCI: пять шпицев FCI 97 — разновидности одной породы, а бельгийские овчарки — одной FCI 15. У других клубов бывает иначе.
-- **Слабо признанные породы** (армянский гампр, пхунсан, рюкю, украинский левкой, серенгети) включены, если нашёлся хотя бы один реестр или стандарт. Ландрасы без стандарта не включены.
-- **Гималайская кошка** — разновидность персидской, как у WCF и FIFe; в TICA она самостоятельная порода.
+- **Слабо признанные породы** (армянский гампр, пхунсан, рюкю, украинский левкой, серенгети) включены, потому что у каждой нашёлся реестр или стандарт.
+- **Гималайская кошка** — разновидность персидской, как у WCF; в TICA она самостоятельная порода.
 - **«Британской вислоухой»** породы не существует, строка ведёт на шотландскую вислоухую.
+
+## Что не вошло
+
+- **Часть пород вне FCI и РКФ.** Мы просмотрели не все породы Wikidata, и набор здесь неполон. Нет, например, Bluetick Coonhound, Redbone Coonhound, Plott Hound, Mountain Cur, Treeing Tennessee Brindle, American Leopard Hound, Barbado da Terceira и Calupoh. Их можно добавить в следующих версиях, номера прежних записей от этого не изменятся.
+- **Породы, признания которых мы не нашли**: африканис, валлийская овчарка, кули, минскин, ламбкин, эльф, двельф, «петербургская орхидея».
+- **Окрасы** разновидностями не считаются, даже если FCI перечисляет их отдельно.
+- **Породы кроликов, грызунов, птиц и рептилий** — пока только уровень вида.
+
+Другой открытый справочник пород — [Vertebrate Breed Ontology](https://github.com/monarch-initiative/vertebrate-breed-ontology): он намного шире по видам животных, но русских названий в нём почти нет, а признания РКФ нет совсем.
 
 ## Сборка
 
@@ -123,11 +133,13 @@ npm run validate && npm test
 
 **One breed, one id.** 697 records: all 364 FCI breeds (20 provisional), 29 breeds recognised only by the Russian Kynological Federation (RKF), 39 breeds of other kennel clubs, 62 dog varieties, 106 cat breeds and 2 varieties from the WCF EMS table cross-checked with FIFe, 24 “breed not specified” groups, 9 designer crosses, 60 species-level records for other pets, plus `mix` and `unknown`.
 
-Each record carries the FCI number, group and section, RKF / WCF / FIFe / TICA / CFA recognition, country of origin, Wikidata QID, Russian and English names, common spellings, and a source URL for every field. Nothing is guessed: no source means `null`. Where sources disagree the field is `null` too. In `cat_registries`, `false` means the breed is missing from that registry's own list and `null` means unknown; TICA blocks automated access, so its recognition comes from the WCF table and is never `false`. `members` of a group lists the likeliest breeds, not all of them. `aliases_en` holds every Latin-script spelling, including German or Czech ones.
+Each record carries the FCI number, group and section, RKF / WCF / FIFe / TICA / CFA recognition, country of origin, Wikidata QID, Russian and English names, and common spellings. Names, numbers, recognition, country and Wikidata links each have a source URL in `sources`. Nothing is guessed: no source means `null`. Of the 921 spellings, 693 have a source in `curated/aliases.json`, 30 come from the registries themselves and 198 were added by the curator. Where sources disagree the field is `null` too. In `cat_registries`, `false` means the breed is missing from that registry's own list and `null` means unknown; TICA blocks automated access, so its recognition comes from the WCF table and is never `false`. `members` of a group lists the likeliest breeds, not all of them. `aliases_en` holds every Latin-script spelling, including German or Czech ones.
 
 Ids are permanent. A wrong record is marked `deprecated` with `replaced_by`, never renamed or removed.
 
-`normalize.py` and `normalize.mjs` map free-text breed strings to ids with no dependencies. Always pass the species when you know it. `how` tells you how far to trust the match: `exact` and `alias` are safe, `tokens` is usually right, `fuzzy` (a one- or two-letter typo) deserves a look. Ambiguous strings go to a group record (“spitz” → `dog-group-spitz`) or return nothing.
+`normalize.py` and `normalize.mjs` map free-text breed strings to ids with no dependencies. Always pass the species when you know it. `how` tells you how far to trust the match: `exact`, `alias` and `tokens` (same words, other order) are safe; `fuzzy` (a one- or two-letter typo) is usually right; `partial` means only some of the words were recognised, so check it by eye. Any “mix”, “cross” or “mongrel” in the string gives the `mix` record. Ambiguous strings go to a group record (“spitz” → `dog-group-spitz`) or return nothing.
+
+Not complete for breeds outside FCI and RKF: several AKC coonhounds and curs, among others, are missing for now. Rabbits, rodents, birds and reptiles are covered at species level only.
 
 No medical data here: `health_ref` links to the vet-reviewed [breed-health-reference](https://github.com/Bio-Vet/breed-health-reference).
 

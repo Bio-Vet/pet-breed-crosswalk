@@ -5,8 +5,9 @@
  *   normalize("йорк", "dog");        // { id: "dog-yorkshire-terrier", kind: "breed", how: "alias" }
  *   normalize("Абиссинская");        // null — без вида неоднозначно (кошка и морская свинка)
  *
- * Порядок: точное название → народное написание → те же слова в другом порядке или с лишними словами →
- * опечатка в одну-две буквы. Совпало с записями разных пород — null (лучше ничего, чем догадка).
+ * Порядок: точное название → народное написание → «метис …» → те же слова в другом порядке или слитно → опечатка в одну-две
+ * буквы → порода по части слов (partial: остальные слова не распознаны, смотреть глазами).
+ * Подходит нескольким породам — null: лучше ничего, чем чужая порода.
  * Без зависимостей; та же логика — в normalize.py, общие проверочные случаи — tests/normalize_*cases.json.
  */
 import { readFileSync } from "node:fs";
@@ -14,6 +15,8 @@ import { readFileSync } from "node:fs";
 const LOOKALIKE = { a: "а", c: "с", e: "е", o: "о", p: "р", x: "х", y: "у", k: "к", m: "м", t: "т" }; // латинские двойники в кириллическом слове
 const SPECIES_WORDS = new Set(["кошка", "кошки", "кот", "собака", "собаки", "пес", "cat", "dog"]);
 const ANY = new Set(["mix", "unknown"]); // служебные записи подходят любому виду
+const MIX_WORDS = new Set(("метис метиска метисы помесь помеси беспородная беспородный беспородное дворняга дворняги дворняжка микс полукровка " +
+	"mix mixed cross crossbreed crossbred mongrel mutt").split(" ")); // одно такое слово в строке — уже не чистая порода
 const cache = new WeakMap();
 let defaultData = null;
 
@@ -61,7 +64,7 @@ function index(data) {
 const fits = (rec, species) => species == null || rec.species === species || ANY.has(rec.kind);
 
 /** Из совпавших [id, how] — единственная запись нужного вида. Ничью решает смысл: порода уточняет свою группу
- * («амстафф-терьер»), разновидность — свою породу, «метис» главнее породы («метис такса»). */
+ * («амстафф-терьер»), разновидность — свою породу, «домашняя крыса» — крыса, а не беспородная. */
 function one(idx, hits, species) {
 	const best = new Map();
 	for (const [i, how] of hits) if (fits(idx.byId.get(i), species) && (!best.has(i) || how === "exact")) best.set(i, how);
@@ -70,9 +73,9 @@ function one(idx, hits, species) {
 		const recs = ids.map((i) => idx.byId.get(i));
 		const parents = new Set(recs.map((r) => r.parent));
 		const kids = recs.filter((r) => !parents.has(r.id) && !(r.members ?? []).some((m) => best.has(m)));
-		const mix = recs.filter((r) => r.kind === "mix");
 		if (kids.length) ids = kids.map((r) => r.id);
-		if (mix.length) ids = mix.map((r) => r.id);
+		const pure = ids.filter((i) => idx.byId.get(i).kind !== "mix");
+		if (pure.length) ids = pure;
 	}
 	return ids.length === 1 ? [ids[0], best.get(ids[0])] : null;
 }
@@ -107,7 +110,50 @@ function wordsClose(a, b) {
 	return a.length !== b.length || a.every((x, i) => dl(x, b[i], 2) <= Math.max(1, limitOf([...x].length)));
 }
 
-/** Написание → { id, kind, how } или null. how: exact | alias | tokens | fuzzy | empty. */
+const subset = (a, b) => [...a].every((t) => b.has(t));
+
+/** «Munchkin Longhair» → munchkin; у балинеза из «Siamese Longhair» → siamese: длина шерсти породу не меняет. */
+const coatless = (r) => new Set([r.name_en, ...(r.aliases_en ?? [])].filter(Boolean).map((n) => canon(n).replace(/ (longhair|shorthair)$/, "")));
+
+/** Одна порода, её разновидность, та же порода с другой шерстью или группа, в которую она входит: в одной строке они не спорят. */
+function kin(idx, x, y) {
+	const a = idx.byId.get(x);
+	const b = idx.byId.get(y);
+	const names = coatless(b);
+	return x === y || [...coatless(a)].some((n) => names.has(n)) || a.parent === y || b.parent === x || (a.members ?? []).includes(y) || (b.members ?? []).includes(x);
+}
+
+/** Порода по части слов: самое длинное написание набора, все слова которого есть в строке. null — если так подходит и другая порода:
+ * «бельгийский мастиф» (мастифов много), «немецкая овчарка + хаски» (пород две). */
+function partial(idx, q, species) {
+	let bestN = 0;
+	let keys = [];
+	for (const [toks, k] of idx.tokens) {
+		if (toks.size < bestN || !subset(toks, q) || !idx.spell.get(k).some(([i]) => fits(idx.byId.get(i), species))) continue;
+		if (toks.size > bestN) {
+			bestN = toks.size;
+			keys = [];
+		}
+		keys.push([toks, k]);
+	}
+	const hit = one(idx, keys.flatMap(([, k]) => idx.spell.get(k)), species);
+	if (!hit || ["group", "mix"].includes(idx.byId.get(hit[0]).kind)) return hit && hit[0];
+	const used = keys.filter(([, k]) => idx.spell.get(k).some(([i]) => i === hit[0])).map(([t]) => t);
+	const rest = new Set([...q].filter((w) => !used.some((t) => t.has(w))));
+	const kids = new Set();
+	for (const [toks, k] of idx.tokens) {
+		const inRest = subset(toks, rest);
+		if (!inRest && !used.some((t) => toks.size > t.size && subset(t, toks))) continue;
+		for (const [i] of idx.spell.get(k)) {
+			const r = idx.byId.get(i);
+			if (fits(r, species) && ["breed", "variety", "designer"].includes(r.kind) && !kin(idx, hit[0], i)) return null;
+			if (inRest && r.parent === hit[0]) kids.add(i); // «бельгийская овчарка малинуа» — разновидность, а не порода целиком
+		}
+	}
+	return kids.size === 1 ? [...kids][0] : hit[0];
+}
+
+/** Написание → { id, kind, how } или null. how: exact | alias | tokens | fuzzy | partial | empty. */
 export function normalize(text, species = null, data = null) {
 	if (!data) {
 		defaultData ??= JSON.parse(readFileSync(new URL("./data/breeds.json", import.meta.url), "utf8"));
@@ -127,28 +173,16 @@ export function normalize(text, species = null, data = null) {
 		if (hits.some(([i]) => fits(idx.byId.get(i), species))) return null; // совпало с несколькими породами — не гадаем
 	}
 	const last = variants[variants.length - 1];
-	const whole = one(idx, idx.glued.get(last.replaceAll(" ", "")) ?? [], species);
-	if (whole) return out(whole[0], "tokens");
-	const q = new Set(last.split(" ")); // 3. те же слова в другом порядке или с лишними словами
-	let bestN = 0;
-	let hits = [];
-	for (const [toks, k] of idx.tokens) {
-		if (toks.size < bestN || ![...toks].every((t) => q.has(t))) continue;
-		const fit = idx.spell.get(k).filter(([i]) => fits(idx.byId.get(i), species));
-		if (!fit.length) continue;
-		if (toks.size > bestN) {
-			bestN = toks.size;
-			hits = [];
-		}
-		hits.push(...fit);
+	const q = new Set(last.split(" "));
+	if ([...q].some((w) => MIX_WORDS.has(w))) { // 3. «метис немецкая овчарка», «Labrador mix» — помесь, а не порода
+		const mix = data.breeds.find((b) => b.kind === "mix");
+		return mix ? out(mix.id, "tokens") : null;
 	}
-	let group = null;
-	if (hits.length) {
-		const hit = one(idx, hits, species);
-		if (!hit || idx.byId.get(hit[0]).kind !== "group") return hit ? out(hit[0], "tokens") : null;
-		group = out(hit[0], "tokens"); // «ёркширский терьер»: сначала опечатка, потом общее слово «терьер»
-	}
-	const limit = limitOf([...last].length); // 4. опечатка: одна буква для 5–8 знаков, две — от 9
+	const same = idx.tokens.filter(([toks]) => toks.size === q.size && subset(toks, q)).flatMap(([, k]) => idx.spell.get(k));
+	const whole = one(idx, idx.glued.get(last.replaceAll(" ", "")) ?? [], species) ?? one(idx, same, species);
+	if (whole) return out(whole[0], "tokens"); // 4. те же слова слитно или в другом порядке
+	// 5. опечатка: одна буква для 5–8 знаков, две — от 9. Раньше, чем часть слов: «французкий бульдог» — не просто «бульдог»
+	const limit = limitOf([...last].length);
 	if (limit) {
 		let bestD = limit + 1;
 		let found = new Set();
@@ -165,5 +199,6 @@ export function normalize(text, species = null, data = null) {
 		}
 		if (found.size === 1) return out([...found][0], "fuzzy");
 	}
-	return group;
+	const i = partial(idx, q, species); // 6. порода по части слов
+	return i ? out(i, "partial") : null;
 }

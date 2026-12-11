@@ -99,6 +99,7 @@ American Bobtail Longhair,en,cat,cat-american-bobtail-longhair
 American Bobtail Shorthair,en,cat,cat-american-bobtail-shorthair
 Американский кёрл,ru,cat,cat-american-curl
 American Curl,en,cat,cat-american-curl
+Американский кёрл длинношёрстный,ru,cat,cat-american-curl-longhair
 American Curl Longhair,en,cat,cat-american-curl-longhair
 Американская короткошёрстная кошка,ru,cat,cat-american-shorthair
 American Shorthair,en,cat,cat-american-shorthair
@@ -106,30 +107,40 @@ American Shorthair,en,cat,cat-american-shorthair
 American Wirehair,en,cat,cat-american-wirehair
 Анатолийская кошка,ru,cat,cat-anatoli
 Anatoli,en,cat,cat-anatoli
-Aphrodite's Giant,en,cat,cat-aphrodite-s-giant
-Aphrodite's Giant Shorthair,en,cat,cat-aphrodite-s-giant-shorthair
+Aphrodite's Giant Longhair,en,cat,cat-aphrodites-giant-longhair
+Aphrodite's Giant,en,cat,cat-aphrodites-giant-longhair
+Aphrodite's Giant Shorthair,en,cat,cat-aphrodites-giant-shorthair
 Аравийский мау,ru,cat,cat-arabian-mau
 арабский мау,ru,cat,cat-arabian-mau
 Arabian Mau,en,cat,cat-arabian-mau
 Азиатская кошка,ru,cat,cat-asian
 Asian,en,cat,cat-asian
+Азиатская длинношёрстная,ru,cat,cat-asian-longhair
 Asian Longhair,en,cat,cat-asian-longhair
 Tiffanie,en,cat,cat-asian-longhair
 Австралийская дымчатая кошка,ru,cat,cat-australian-mist
 австралийский мист,ru,cat,cat-australian-mist
 Australian Mist,en,cat,cat-australian-mist
 Aztek,en,cat,cat-aztek
+Балинезийская кошка,ru,cat,cat-balinese
+Сиамская длинношёрстная,ru,cat,cat-balinese
+балийская кошка,ru,cat,cat-balinese
+балинез,ru,cat,cat-balinese
+Balinese,en,cat,cat-balinese
+Siamese Longhair,en,cat,cat-balinese
 Бенгальская кошка,ru,cat,cat-bengal
 бенгал,ru,cat,cat-bengal
 Bengal,en,cat,cat-bengal
+Бенгальская длинношёрстная,ru,cat,cat-bengal-longhair
 Bengal Longhair,en,cat,cat-bengal-longhair
 Cashmere,en,cat,cat-bengal-longhair
 Бомбейская кошка,ru,cat,cat-bombay
 Bombay,en,cat,cat-bombay
-Бразильская короткошёрстная кошка,ru,cat,cat-brasilian-shorthair
-Brasilian Shorthair,en,cat,cat-brasilian-shorthair
-Brazilian Shorthair,en,cat,cat-brasilian-shorthair
+Бразильская короткошёрстная кошка,ru,cat,cat-brazilian-shorthair
+Brazilian Shorthair,en,cat,cat-brazilian-shorthair
+Brasilian Shorthair,en,cat,cat-brazilian-shorthair
 Британская длинношёрстная кошка,ru,cat,cat-british-longhair
+Британская длинношёрстная,ru,cat,cat-british-longhair
 British Longhair,en,cat,cat-british-longhair
 Британская короткошёрстная кошка,ru,cat,cat-british-shorthair
 British Shorthair,en,cat,cat-british-shorthair
@@ -141,14 +152,11 @@ Burmese Longhair,en,cat,cat-burmese-longhair
 Tiffany,en,cat,cat-burmese-longhair
 Бурмилла,ru,cat,cat-burmilla
 Burmilla,en,cat,cat-burmilla
+Бурмилла длинношёрстный,ru,cat,cat-burmilla-longhair
 Burmilla Longhair,en,cat,cat-burmilla-longhair
 Канадский сфинкс,ru,cat,cat-canadian-sphynx
 Canadian Sphynx,en,cat,cat-canadian-sphynx
 Canadian Hairless,en,cat,cat-canadian-sphynx
-Европейская кошка,ru,cat,cat-celtic
-кельтская кошка,ru,cat,cat-celtic
-Celtic,en,cat,cat-celtic
-European Shorthair,en,cat,cat-celtic
 Цейлонская кошка,ru,cat,cat-ceylon
 Ceylon,en,cat,cat-ceylon
 Картезианская кошка,ru,cat,cat-chartreux
@@ -162,9 +170,11 @@ Colourpoint Shorthair,en,cat,cat-colourpoint-shorthair
 Colorpoint Shorthair,en,cat,cat-colourpoint-shorthair
 Корниш-рекс,ru,cat,cat-cornish-rex
 Cornish Rex,en,cat,cat-cornish-rex
+Корниш-рекс длинношёрстный,ru,cat,cat-cornish-rex-longhair
 Cornish Rex Longhair,en,cat,cat-cornish-rex-longhair
 Californian Rex,en,cat,cat-cornish-rex-longhair
 Кимрийская кошка,ru,cat,cat-cymric
+Мэнкс длинношёрстный,ru,cat,cat-cymric
 кимрик,ru,cat,cat-cymric
 Cymric,en,cat,cat-cymric
 Manx Longhair,en,cat,cat-cymric
@@ -178,7 +188,13 @@ Donskoy,en,cat,cat-don-sphynx
 Египетский мау,ru,cat,cat-egyptian-mau
 египетская мау,ru,cat,cat-egyptian-mau
 Egyptian Mau,en,cat,cat-egyptian-mau
+Европейская кошка,ru,cat,cat-european-shorthair
+Европейская короткошёрстная,ru,cat,cat-european-shorthair
+кельтская кошка,ru,cat,cat-european-shorthair
+European Shorthair,en,cat,cat-european-shorthair
+Celtic,en,cat,cat-european-shorthair
 Экзотическая кошка,ru,cat,cat-exotic-shorthair
+Экзотическая короткошёрстная,ru,cat,cat-exotic-shorthair
 экзот,ru,cat,cat-exotic-shorthair
 Exotic Shorthair,en,cat,cat-exotic-shorthair
 Немецкий рекс,ru,cat,cat-german-rex
@@ -216,6 +232,7 @@ Sphynx (type),en,cat,cat-group-sphynx
 Havana,en,cat,cat-havana
 Havana Brown,en,cat,cat-havana
 Хайленд-фолд,ru,cat,cat-highland-fold
+Шотландская вислоухая длинношёрстная,ru,cat,cat-highland-fold
 Highland Fold,en,cat,cat-highland-fold
 Scottish Fold Longhair,en,cat,cat-highland-fold
 Highland Straight,en,cat,cat-highland-straight
@@ -226,11 +243,13 @@ Himalayan,en,cat,cat-himalayan
 Colourpoint Himalayan,en,cat,cat-himalayan
 Японский бобтейл,ru,cat,cat-japanese-bobtail
 Japanese Bobtail,en,cat,cat-japanese-bobtail
+Японский бобтейл длинношёрстный,ru,cat,cat-japanese-bobtail-longhair
 Japanese Bobtail Longhair,en,cat,cat-japanese-bobtail-longhair
 Канаани,ru,cat,cat-kanaani
 Kanaani,en,cat,cat-kanaani
 Карельский бобтейл,ru,cat,cat-karelian-bobtail
 Karelian Bobtail,en,cat,cat-karelian-bobtail
+Карельский бобтейл длинношёрстный,ru,cat,cat-karelian-bobtail-longhair
 Karelian Bobtail Longhair,en,cat,cat-karelian-bobtail-longhair
 Кхао-мани,ru,cat,cat-khao-manee
 Khao Manee,en,cat,cat-khao-manee
@@ -240,9 +259,12 @@ Konja,en,cat,cat-konja
 Korat,en,cat,cat-korat
 Курильский бобтейл,ru,cat,cat-kurilian-bobtail
 Kurilian Bobtail,en,cat,cat-kurilian-bobtail
+Курильский бобтейл длинношёрстный,ru,cat,cat-kurilian-bobtail-longhair
 Kurilian Bobtail Longhair,en,cat,cat-kurilian-bobtail-longhair
-Лаперм,ru,cat,cat-la-perm
-La Perm,en,cat,cat-la-perm
+Лаперм,ru,cat,cat-laperm
+LaPerm,en,cat,cat-laperm
+La Perm,en,cat,cat-laperm
+Лаперм длинношёрстный,ru,cat,cat-laperm-longhair
 LaPerm Longhair,en,cat,cat-laperm-longhair
 Ликой,ru,cat,cat-lykoi
 Lykoi,en,cat,cat-lykoi
@@ -262,11 +284,14 @@ Mekong Bobtail,en,cat,cat-mekong-bobtail
 наполеон,ru,cat,cat-minuet
 Minuet,en,cat,cat-minuet
 Napoleon,en,cat,cat-minuet
+Менуэт длинношёрстный,ru,cat,cat-minuet-longhair
 Minuet Longhair,en,cat,cat-minuet-longhair
 Манчкин,ru,cat,cat-munchkin
 Munchkin,en,cat,cat-munchkin
+Манчкин длинношёрстный,ru,cat,cat-munchkin-longhair
 Munchkin Longhair,en,cat,cat-munchkin-longhair
 Нибелунг,ru,cat,cat-nebelung
+Русская голубая длинношёрстная,ru,cat,cat-nebelung
 Nebelung,en,cat,cat-nebelung
 Russian Blue Longhair,en,cat,cat-nebelung
 Невская маскарадная кошка,ru,cat,cat-neva-masquerade
@@ -276,9 +301,11 @@ Norwegian Forest Cat,en,cat,cat-norwegian-forest
 Wegie,en,cat,cat-norwegian-forest
 Оцикет,ru,cat,cat-ocicat
 Ocicat,en,cat,cat-ocicat
+Ориентальная длинношёрстная,ru,cat,cat-oriental-longhair
 Oriental Longhair,en,cat,cat-oriental-longhair
 Mandarin,en,cat,cat-oriental-longhair
 Ориентальная кошка,ru,cat,cat-oriental-shorthair
+Ориентальная короткошёрстная,ru,cat,cat-oriental-shorthair
 ориентал,ru,cat,cat-oriental-shorthair
 Oriental Shorthair,en,cat,cat-oriental-shorthair
 Original Longhair,en,cat,cat-original-longhair
@@ -291,6 +318,7 @@ Persian,en,cat,cat-persian
 Peterbald,en,cat,cat-peterbald
 Пиксибоб,ru,cat,cat-pixiebob
 Pixiebob,en,cat,cat-pixiebob
+Пиксибоб длинношёрстный,ru,cat,cat-pixiebob-longhair
 Pixiebob Longhair,en,cat,cat-pixiebob-longhair
 Рагамаффин,ru,cat,cat-ragamuffin
 Ragamuffin,en,cat,cat-ragamuffin
@@ -318,17 +346,13 @@ Scottish Fold,en,cat,cat-scottish-fold
 Scottish Straight,en,cat,cat-scottish-straight
 Селкирк-рекс,ru,cat,cat-selkirk-rex
 Selkirk Rex,en,cat,cat-selkirk-rex
+Селкирк-рекс длинношёрстный,ru,cat,cat-selkirk-rex-longhair
 Selkirk Rex Longhair,en,cat,cat-selkirk-rex-longhair
 Серенгети,ru,cat,cat-serengeti
 Serengeti,en,cat,cat-serengeti
 Сиамская кошка,ru,cat,cat-siamese
 сиамский кот,ru,cat,cat-siamese
 Siamese,en,cat,cat-siamese
-Балинезийская кошка,ru,cat,cat-siamese-longhair
-балийская кошка,ru,cat,cat-siamese-longhair
-балинез,ru,cat,cat-siamese-longhair
-Siamese Longhair,en,cat,cat-siamese-longhair
-Balinese,en,cat,cat-siamese-longhair
 Сибирская кошка,ru,cat,cat-siberian
 сибирский кот,ru,cat,cat-siberian
 Siberian,en,cat,cat-siberian
@@ -352,6 +376,7 @@ Wichien Maat,en,cat,cat-thai
 Тонкинская кошка,ru,cat,cat-tonkinese
 тонкинез,ru,cat,cat-tonkinese
 Tonkinese,en,cat,cat-tonkinese
+Тонкинская длинношёрстная,ru,cat,cat-tonkinese-longhair
 Tonkinese Longhair,en,cat,cat-tonkinese-longhair
 Tibetan,en,cat,cat-tonkinese-longhair
 Скиф-той-боб,ru,cat,cat-toy-bob
@@ -370,6 +395,7 @@ Turkish Van,en,cat,cat-turkish-van
 Ukrainian Levkoy,en,cat,cat-ukrainian-levkoy
 Уральский рекс,ru,cat,cat-ural-rex
 Ural Rex,en,cat,cat-ural-rex
+Уральский рекс длинношёрстный,ru,cat,cat-ural-rex-longhair
 Ural Rex Longhair,en,cat,cat-ural-rex-longhair
 Йоркская шоколадная кошка,ru,cat,cat-york-chocolate
 York Chocolate,en,cat,cat-york-chocolate
@@ -390,7 +416,9 @@ Afghan Hound,en,dog,dog-afghan-hound
 Airedale Terrier,en,dog,dog-airedale-terrier
 Airedale,en,dog,dog-airedale-terrier
 Акита,ru,dog,dog-akita
+Акита-ину,ru,dog,dog-akita
 Akita,en,dog,dog-akita
+Akita Inu,en,dog,dog-akita
 Испанский алано,ru,dog,dog-alano-espanol
 Алано,ru,dog,dog-alano-espanol
 Испанский бульдог,ru,dog,dog-alano-espanol
@@ -680,8 +708,11 @@ Bulgarian Shepherd Dog,en,dog,dog-bulgarian-shepherd-dog
 Бультерьер,ru,dog,dog-bull-terrier
 Буль-терьер,ru,dog,dog-bull-terrier
 Bull Terrier,en,dog,dog-bull-terrier
+English Bull Terrier,en,dog,dog-bull-terrier
 Бульдог,ru,dog,dog-bulldog
+Английский бульдог,ru,dog,dog-bulldog
 Bulldog,en,dog,dog-bulldog
+English Bulldog,en,dog,dog-bulldog
 Бульмастиф,ru,dog,dog-bullmastiff
 Bullmastiff,en,dog,dog-bullmastiff
 Бургосская легавая,ru,dog,dog-burgos-pointing-dog
@@ -934,10 +965,10 @@ English Setter,en,dog,dog-english-setter
 English Shepherd,en,dog,dog-english-shepherd
 Английский спрингер спаниель,ru,dog,dog-english-springer-spaniel
 English Springer Spaniel,en,dog,dog-english-springer-spaniel
-Английский той терьер (черно-подпалый),ru,dog,dog-english-toy-terrier-black-tan
-Английский той-терьер,ru,dog,dog-english-toy-terrier-black-tan
-Английский тойтерьер,ru,dog,dog-english-toy-terrier-black-tan
-English Toy Terrier (Black & Tan),en,dog,dog-english-toy-terrier-black-tan
+Английский той терьер (черно-подпалый),ru,dog,dog-english-toy-terrier-black-and-tan
+Английский той-терьер,ru,dog,dog-english-toy-terrier-black-and-tan
+Английский тойтерьер,ru,dog,dog-english-toy-terrier-black-and-tan
+English Toy Terrier (Black & Tan),en,dog,dog-english-toy-terrier-black-and-tan
 Энтлебухер зенненхунд,ru,dog,dog-entlebuch-cattle-dog
 Entlebuch Cattle Dog,en,dog,dog-entlebuch-cattle-dog
 Entlebucher Mountain Dog,en,dog,dog-entlebuch-cattle-dog
@@ -992,12 +1023,12 @@ Chien Français Tricolore,en,dog,dog-french-tricolour-hound
 Французская водяная собака,ru,dog,dog-french-water-dog
 барбе,ru,dog,dog-french-water-dog
 French Water Dog,en,dog,dog-french-water-dog
+Французская бело-чёрная гончая,ru,dog,dog-french-white-and-black-hound
+French White & Black Hound,en,dog,dog-french-white-and-black-hound
+Chien Français Blanc et Noir,en,dog,dog-french-white-and-black-hound
 Французская бело-оранжевая гончая,ru,dog,dog-french-white-and-orange-hound
 French White and Orange Hound,en,dog,dog-french-white-and-orange-hound
 Chien Français Blanc et Orange,en,dog,dog-french-white-and-orange-hound
-Французская бело-чёрная гончая,ru,dog,dog-french-white-black-hound
-French White & Black Hound,en,dog,dog-french-white-black-hound
-Chien Français Blanc et Noir,en,dog,dog-french-white-black-hound
 Гасконский сентонжуа,ru,dog,dog-gascon-saintongeois
 Gascon Saintongeois,en,dog,dog-gascon-saintongeois
 Gascon Saintongeois (Great),en,dog,dog-gascon-saintongeois-great
@@ -1094,8 +1125,8 @@ Grand Griffon Vendeen,en,dog,dog-grand-griffon-vendeen
 Great Anglo-French Tricolour Hound,en,dog,dog-great-anglo-french-tricolour-hound
 Большая англо-французская бело-чёрная гончая,ru,dog,dog-great-anglo-french-white-and-black-hound
 Great Anglo-French White and Black Hound,en,dog,dog-great-anglo-french-white-and-black-hound
-Большая англо-французская бело-оранжевая гончая,ru,dog,dog-great-anglo-french-white-orange-hound
-Great Anglo-French White & Orange Hound,en,dog,dog-great-anglo-french-white-orange-hound
+Большая англо-французская бело-оранжевая гончая,ru,dog,dog-great-anglo-french-white-and-orange-hound
+Great Anglo-French White & Orange Hound,en,dog,dog-great-anglo-french-white-and-orange-hound
 Немецкий дог,ru,dog,dog-great-dane
 Датский дог,ru,dog,dog-great-dane
 Great Dane,en,dog,dog-great-dane
@@ -1466,7 +1497,9 @@ Maltese terrier,en,dog,dog-maltese
 Манчестер терьер,ru,dog,dog-manchester-terrier
 Manchester Terrier,en,dog,dog-manchester-terrier
 Мастиф,ru,dog,dog-mastiff
+Английский мастиф,ru,dog,dog-mastiff
 Mastiff,en,dog,dog-mastiff
+English Mastiff,en,dog,dog-mastiff
 Англо-французская малая гончая,ru,dog,dog-medium-sized-anglo-french-hound
 Medium-Sized Anglo-French Hound,en,dog,dog-medium-sized-anglo-french-hound
 Anglo-Français de Petite Vénerie,en,dog,dog-medium-sized-anglo-french-hound
@@ -2043,17 +2076,21 @@ Ferret,en,ferret,ferret-ferret
 домашняя длинношёрстная,ru,other,mix
 домашняя короткошёрстная,ru,other,mix
 домашняя кошка,ru,other,mix
+микс,ru,other,mix
+полукровка,ru,other,mix
 полуперс,ru,other,mix
 помесь,ru,other,mix
 Mixed breed,en,other,mix
 DLH,en,other,mix
 DMH,en,other,mix
 alley cat,en,other,mix
+cross,en,other,mix
 crossbreed,en,other,mix
 domestic longhair,en,other,mix
 domestic medium-haired,en,other,mix
 domestic shorthair,en,other,mix
 house cat,en,other,mix
+mix,en,other,mix
 mixed,en,other,mix
 moggie,en,other,mix
 moggy,en,other,mix
@@ -2155,7 +2192,10 @@ winter white hamster,en,small_pet,small_pet-djungarian-hamster
 Песчанка,ru,small_pet,small_pet-gerbil
 Gerbil,en,small_pet,small_pet-gerbil
 Морская свинка,ru,small_pet,small_pet-guinea-pig
+абиссинская,ru,small_pet,small_pet-guinea-pig
+абиссинская морская свинка,ru,small_pet,small_pet-guinea-pig
 американский тедди,ru,small_pet,small_pet-guinea-pig
+розеточная морская свинка,ru,small_pet,small_pet-guinea-pig
 свинка морская,ru,small_pet,small_pet-guinea-pig
 скинни,ru,small_pet,small_pet-guinea-pig
 Guinea pig,en,small_pet,small_pet-guinea-pig

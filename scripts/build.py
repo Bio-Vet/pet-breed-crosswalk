@@ -44,7 +44,8 @@ FIELDS = ["id", "kind", "species", "name_ru", "name_en", "name_orig", "parent", 
 
 
 def slug(name):
-    s = unicodedata.normalize("NFKD", name or "").replace("ø", "o").replace("Ø", "O").replace("ł", "l").replace("ß", "ss")
+    name = re.sub(r"(?<=\w)['’]s\b", "s", (name or "").replace("&", " and "))  # «Aphrodite's» → aphrodites, «Black & Tan» → black-and-tan
+    s = unicodedata.normalize("NFKD", name).replace("ø", "o").replace("Ø", "O").replace("ł", "l").replace("ß", "ss")
     s = "".join(c for c in s if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
@@ -138,7 +139,7 @@ def _attach_wd(rec, w, name_ru_ok=True):
             rec["name_ru"], rec["sources"]["name_ru"] = w["label_ru"], WD + w["qid"]
         if rec["name_ru"]:
             filled.append("name_ru")
-    if not rec["country"] and w["country"] and not rec["fci"]:  # у FCI пусто — значит, регион или две страны: Wikidata не перебивает
+    if not rec["country"] and w["country"] and not rec["fci"] and rec["kind"] != "group":  # у FCI пусто — значит, регион или две страны: Wikidata не перебивает
         rec["country"], rec["sources"]["country"] = w["country"], WD + w["qid"]
         filled.append("country")
     return filled
@@ -182,6 +183,8 @@ def build(extra_decisions=()):
                    fci={"number": b["number"], "group": b["group"], "section": b["section"], "status": b["status"]},
                    country=b["country"], aliases_en=[title(p) for p in en_parts[1:]])
         rec["sources"].update(fci=b["url"], name_en=b["url"])
+        if rec["name_orig"]:
+            rec["sources"]["name_orig"] = b["url"]
         if b["country"]:
             rec["sources"]["country"] = b["url"]
         r = rk.get(b["number"])
@@ -385,6 +388,19 @@ def build(extra_decisions=()):
         key = "aliases_ru" if a["lang"] == "ru" else "aliases_en"
         if canon(a["alias"]) not in {canon(x) for x in [r["name_ru"], r["name_en"]] + r[key] if x}:
             r[key].append(a["alias"])
+    # «Munchkin Longhair» без русского названия всё равно ищут по-русски: «манчкин длинношёрстный» — от названия короткошёрстной записи
+    short = {r["name_en"]: r for r in recs if r["species"] == "cat" and r["kind"] == "breed" and r["name_ru"]}
+    for r in short.values():  # «Oriental Shorthair» — «Ориентальная кошка»: шерсть есть только в английском названии
+        ru = re.sub(r"\s+кошка$", "", r["name_ru"])
+        if r["name_en"].endswith(" Shorthair") and ru != r["name_ru"] and "короткош" not in ru:
+            r["aliases_ru"].append(ru + " короткошёрстная")
+    for r in recs:
+        for n in [r["name_en"]] + r["aliases_en"] if r["species"] == "cat" and r["kind"] == "breed" else []:
+            base = n[:-9] if n.endswith(" Longhair") else None
+            s = short.get(base) or short.get("%s Shorthair" % base)
+            if s and s is not r:
+                ru = re.sub(r"\s+(короткошёрстная\s+)?кошка$", "", s["name_ru"])
+                r["aliases_ru"].append(ru + (" длинношёрстная" if ru.endswith("ая") else " длинношёрстный"))
     if HEALTH.exists():
         ru_idx = {}
         for r in recs:

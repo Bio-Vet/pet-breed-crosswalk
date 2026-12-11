@@ -30,6 +30,11 @@ class Core(unittest.TestCase):
                 bad.append((c["text"], c["species"], want, got))
         self.assertEqual(bad, [])
 
+    def test_index_is_not_shared_between_datasets(self):
+        # индекс помнит сам набор, а не его адрес в памяти: адрес удалённого словаря достаётся следующему
+        one = lambda n: {"breeds": [{"id": "x-%d" % n, "kind": "breed", "species": "dog", "name_ru": "Такса", "name_en": None}]}  # noqa: E731
+        self.assertEqual([n for n in range(200) if N.normalize("такса", "dog", one(n))["id"] != "x-%d" % n], [])
+
     def test_result_shape(self):
         r = N.normalize("йорк", "dog", MINI)
         self.assertEqual(r, {"id": "dog-yorkshire-terrier", "kind": "breed", "how": "alias"})
