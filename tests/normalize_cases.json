@@ -608,5 +608,80 @@
   "text": "Мэнкс белый",
   "species": "cat",
   "id": "cat-manx"
+ },
+ {
+  "text": "Дамбо",
+  "species": "small_pet",
+  "id": "small_pet-rat-dumbo"
+ },
+ {
+  "text": "Крыса",
+  "species": "small_pet",
+  "id": "small_pet-rat"
+ },
+ {
+  "text": "Монах",
+  "species": "bird",
+  "id": "bird-monk-parakeet"
+ },
+ {
+  "text": "Голубь",
+  "species": "bird",
+  "id": "bird-pigeon"
+ },
+ {
+  "text": "Курица",
+  "species": "bird",
+  "id": "bird-chicken"
+ },
+ {
+  "text": "Перепел",
+  "species": "bird",
+  "id": "bird-quail"
+ },
+ {
+  "text": "Николаевский голубь",
+  "species": "bird",
+  "id": "bird-pigeon-nikolaevskiy-vysokoletnyy-golub"
+ },
+ {
+  "text": "Орпингтон",
+  "species": "bird",
+  "id": "bird-chicken-orpington"
+ },
+ {
+  "text": "Брама",
+  "species": "bird",
+  "id": "bird-chicken-brahma"
+ },
+ {
+  "text": "Pomeranian",
+  "species": null,
+  "id": "dog-german-spitz-pomeranian"
+ },
+ {
+  "text": "Maltese",
+  "species": null,
+  "id": "dog-maltese"
+ },
+ {
+  "text": "Лори",
+  "species": "bird",
+  "id": "bird-lory"
+ },
+ {
+  "text": "Амазонский попугай",
+  "species": "bird",
+  "id": "bird-amazon-parrot"
+ },
+ {
+  "text": "Африканский карликовый ёж",
+  "species": "small_pet",
+  "id": "small_pet-four-toed-hedgehog"
+ },
+ {
+  "text": "Пекинская утка",
+  "species": "bird",
+  "id": "bird-duck-american-pekin"
  }
 ]

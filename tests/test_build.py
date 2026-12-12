@@ -217,6 +217,11 @@ class Built(unittest.TestCase):
         # исключение — сомнительное чтение (бирманские, лаосские, гуамские названия) и названия, которые совпали бы с другой
         # породой: лучше пусто, чем неверно; но не у пород FCI и РКФ и не больше двадцати
         bare = [i for i, b in self.by.items() if not b["name_ru"] and (b["species"] in ("dog", "cat") or b["kind"] != "species")]
+        # с 1.2: породы птиц (голуби, куры) без русского названия остаются, только если их ведёт клуб или о них есть элемент
+        # Wikidata — английское название и номер у них надёжны; остальные без названия в набор не входят
+        birds = [i for i in bare if self.by[i]["species"] == "bird"]
+        self.assertEqual([i for i in birds if not (self.by[i]["clubs"] or self.by[i]["wikidata"])], [])
+        bare = [i for i in bare if i not in birds]
         self.assertLessEqual(len(bare), 20, bare)
         self.assertEqual([i for i in bare if self.by[i]["fci"] or self.by[i]["rkf"]], [])
         self.assertEqual(self.by["dog-swiss-hound-schwyz-hound"]["name_ru"], "Швицкая гончая")
@@ -224,6 +229,24 @@ class Built(unittest.TestCase):
                and b["name_ru"] and not b["sources"]["name_ru"].startswith("http")]
         self.assertGreaterEqual(len(own), 21)  # в 1.0 переводов было 21, в 1.1 их больше; любой помечен в источнике
         self.assertTrue(all("translated by BioVet" in self.by[i]["sources"]["name_ru"] for i in own))
+
+    def test_bird_and_rodent_breeds_1_2(self):
+        # 1.2: породы голубей, кур, уток, гусей, индеек, перепелов, цесарок крепятся к домашней форме вида
+        kids = lambda p: [b for b in self.by.values() if b["parent"] == p and b["kind"] == "breed"]
+        for parent, least in (("bird-domestic-pigeon", 800), ("bird-chicken", 600), ("bird-domestic-goose", 100), ("bird-domestic-duck", 60),
+                              ("bird-domestic-turkey", 40), ("bird-japanese-quail", 10), ("bird-helmeted-guinea-fowl", 4)):
+            self.assertGreaterEqual(len(kids(parent)), least, parent)
+        self.assertEqual(self.by["bird-chicken-orpington"]["name_ru"], "Орпингтон")
+        self.assertEqual(self.by["bird-duck-orpington"]["name_ru"], "Утка орпингтон")  # одно написание — одной записи
+        # имя, занятое другим видом, у породы птиц идёт со словом вида: «Maltese» остаётся мальтийской болонкой
+        self.assertEqual(self.by["bird-pigeon-maltese"]["name_en"], "Maltese pigeon")
+        # «дамбо» переехало с общей «Крысы» на свою запись, «африканский карликовый ёж» — на белобрюхого ежа
+        self.assertNotIn("дамбо", self.by["small_pet-rat"]["aliases_ru"])
+        self.assertEqual(self.by["small_pet-rat-dumbo"]["parent"], "small_pet-rat")
+        self.assertIn("Африканский карликовый ёж", self.by["small_pet-four-toed-hedgehog"]["aliases_ru"])
+        # промышленных кроссов в наборе нет
+        names = {(b["name_en"] or "").lower() for b in self.by.values()}
+        self.assertFalse(names & {"hy-line brown", "lohmann brown", "ross 308", "cobb 500"})
 
     def test_rkf_typos_fixed(self):
         self.assertEqual([self.by[i]["name_ru"] for i in ("dog-hygen-hound", "dog-little-lion-dog")], ["Хигенская гончая", "Малая львиная собака"])
