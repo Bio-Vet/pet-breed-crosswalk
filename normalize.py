@@ -24,6 +24,7 @@ _SPECIES_WORDS = {"кошка", "кошки", "кот", "собака", "соб�
 _ANY = ("mix", "unknown")                                     # служебные записи подходят любому виду
 _MIX_WORDS = set("метис метиска метисы помесь помеси беспородная беспородный беспородное дворняга дворняги дворняжка микс полукровка "
                  "mix mixed cross crossbreed crossbred mongrel mutt".split())  # одно такое слово в строке — уже не чистая порода
+_RARE = {"extinct", "experimental", "unrecognized"}           # такие записи находятся только по своему полному названию
 _default = None
 _indexes = []                                                 # [(набор, индекс)] — сам набор, а не id(): адрес удалённого словаря достаётся новому
 
@@ -60,7 +61,10 @@ def _index(data):
     glued = {}                                            # «буль терьер» = «бультерьер»: те же буквы без пробелов
     for k, lst in spell.items():
         glued.setdefault(k.replace(" ", ""), []).extend(lst)
-    idx = {"by_id": by_id, "spell": spell, "glued": glued, "tokens": [(frozenset(k.split()), k) for k in spell]}
+    # опечатка и часть слов ищутся среди обычных пород: вымершая однофамилица не должна ни находиться по ошибке, ни мешать
+    common = {k: c for k, c in ((k, [h for h in lst if by_id[h[0]].get("status") not in _RARE]) for k, lst in spell.items()) if c}
+    idx = {"by_id": by_id, "spell": spell, "glued": glued, "tokens": [(frozenset(k.split()), k) for k in spell],
+           "common": common, "common_tokens": [(frozenset(k.split()), k) for k in common]}
     _indexes.append((data, idx))
     del _indexes[:-4]
     return idx
@@ -132,20 +136,20 @@ def _partial(idx, q, species):
     """Порода по части слов: самое длинное написание набора, все слова которого есть в строке. None — если так подходит и другая порода:
     «бельгийский мастиф» (мастифов много), «немецкая овчарка + хаски» (пород две)."""
     best_n, keys = 0, []
-    for toks, k in idx["tokens"]:
-        if toks <= q and len(toks) >= best_n and any(_fits(idx["by_id"][i], species) for i, _ in idx["spell"][k]):
+    for toks, k in idx["common_tokens"]:
+        if toks <= q and len(toks) >= best_n and any(_fits(idx["by_id"][i], species) for i, _ in idx["common"][k]):
             if len(toks) > best_n:
                 best_n, keys = len(toks), []
             keys.append((toks, k))
-    hit = _one(idx, [h for _, k in keys for h in idx["spell"][k]], species)
+    hit = _one(idx, [h for _, k in keys for h in idx["common"][k]], species)
     if not hit or idx["by_id"][hit[0]]["kind"] in ("group", "mix"):
         return hit and hit[0]
-    used = [t for t, k in keys if any(i == hit[0] for i, _ in idx["spell"][k])]
+    used = [t for t, k in keys if any(i == hit[0] for i, _ in idx["common"][k])]
     rest = q - frozenset().union(*used)
     kids = set()
-    for toks, k in idx["tokens"]:
+    for toks, k in idx["common_tokens"]:
         if toks <= rest or any(t < toks for t in used):
-            for i, _ in idx["spell"][k]:
+            for i, _ in idx["common"][k]:
                 r = idx["by_id"][i]
                 if _fits(r, species) and r["kind"] in ("breed", "variety", "designer") and not _kin(idx, hit[0], i):
                     return None
@@ -189,7 +193,7 @@ def normalize(text, species=None, data=None):
     limit = _limit(len(v))
     if limit:
         best_d, found = limit + 1, set()
-        for k, lst in idx["spell"].items():
+        for k, lst in idx["common"].items():
             d = _dl(v, k, min(limit, best_d))
             if d <= limit and d <= best_d and _words_close(v, k):
                 ids = {i for i, _ in lst if _fits(idx["by_id"][i], species)}

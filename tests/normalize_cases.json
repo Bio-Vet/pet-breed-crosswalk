@@ -357,7 +357,7 @@
  {
   "text": "красноухая",
   "species": "reptile",
-  "id": "reptile-turtle"
+  "id": "reptile-pond-slider"
  },
  {
   "text": "Burmese python",
@@ -462,7 +462,7 @@
  {
   "text": "Фр. бульдог",
   "species": "dog",
-  "id": null
+  "id": "dog-french-bulldog"
  },
  {
   "text": "бельгийский мастиф",
@@ -492,7 +492,7 @@
  {
   "text": "Абиссинская",
   "species": "small_pet",
-  "id": "small_pet-guinea-pig"
+  "id": "small_pet-guinea-pig-abyssinian"
  },
  {
   "text": "Абиссинская",

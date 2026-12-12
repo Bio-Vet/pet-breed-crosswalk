@@ -60,3 +60,20 @@ test("meta: лицензия и версия", () => {
 });
 test("deprecated требует replaced_by или объяснимой пустоты; replaced_by без deprecated — ошибка", () =>
 	has(validate(doc(breed({ replaced_by: "dog-german-spitz" }))), "replaced_by without deprecated"));
+test("поля 1.1: status, clubs, vbo, latin", () => {
+	{ const b = breed({ status: "recognized", clubs: { AKC: "https://www.akc.org/dog-breeds/x/" }, vbo: "VBO:0200001", latin: null }); b.sources.vbo = "http://purl.obolibrary.org/obo/VBO_0200001"; assert.deepEqual(validate(doc(b)), []); }
+	has(validate(doc(breed({ status: "famous" }))), "bad status");
+	has(validate(doc(breed({ clubs: { akc: "https://www.akc.org/" } }))), "bad club");
+	has(validate(doc(breed({ clubs: { AKC: "есть" } }))), "bad club");
+	has(validate(doc(breed({ vbo: "0200001" }))), "bad vbo");
+	has(validate(doc(breed({ status: "extinct" }))), "extinct"); // у породы из номенклатуры FCI статус «вымершая» — ошибка
+});
+test("1.1: латынь, VBO и статус вне FCI — только с источником", () => {
+	const free = { fci: null, rkf: null, sources: { name_ru: "x", name_en: "x", country: "x", wikidata: "x" } };
+	has(validate(doc(breed({ ...free, id: "dog-old", status: "extinct" }))), "no source for status");
+	has(validate(doc(breed({ ...free, id: "dog-old", vbo: "VBO:0200001" }))), "no source for vbo");
+	has(validate(doc(breed({ ...free, id: "dog-old", latin: "Canis familiaris" }))), "no source for latin");
+	assert.deepEqual(validate(doc(breed({ ...free, id: "dog-old", status: "extinct", sources: { ...free.sources, status: "https://fi.wikipedia.org/wiki/X" } }))), []);
+	// помесь без источника статуса — норма: unrecognized у designer выводится из вида записи
+	assert.deepEqual(validate(doc(breed({ ...free, id: "dog-cockapoo", kind: "designer", parents: ["dog-german-spitz", "dog-german-spitz"], status: "unrecognized" }), breed())).filter((e) => !e.includes("ambiguous") && !e.includes("duplicate")), []);
+});

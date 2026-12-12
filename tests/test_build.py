@@ -42,6 +42,46 @@ class Small(unittest.TestCase):
         self.assertEqual(B.cat_name("Persian / Colourpoint Himalayan"), ("Persian", ["Colourpoint Himalayan"]))
         self.assertEqual(B.cat_name("Maine Coon"), ("Maine Coon", []))
 
+    def test_status_of(self):
+        r = B._rec
+        self.assertEqual(B.status_of(r(id="dog-a", species="dog", fci={"number": 1, "group": 1, "section": 1, "status": "provisional"})), "recognized")
+        self.assertEqual(B.status_of(r(id="dog-a", species="dog", rkf={"listed": True, "national": True})), "recognized")
+        self.assertEqual(B.status_of(r(id="cat-a", species="cat", cat_registries={"wcf": False, "fife": None, "tica": True, "cfa": False})), "recognized")
+        self.assertEqual(B.status_of(r(id="dog-a", species="dog", clubs={"AKC": "https://akc.org/x"})), "recognized")
+        self.assertEqual(B.status_of(r(id="dog-a", kind="designer", species="dog")), "unrecognized")
+        for k in ("group", "species", "mix", "unknown"):
+            self.assertIsNone(B.status_of(r(id="dog-a", kind=k, species="dog")))
+        # заданный явно статус (вымершая, экспериментальная) не перебивается
+        self.assertEqual(B.status_of(r(id="dog-a", species="dog", status="extinct")), "extinct")
+        # разновидность без своих признаков (FCI, клубы) статуса не получает
+        self.assertIsNone(B.status_of(r(id="dog-a-b", kind="variety", parent="dog-a", species="dog")))
+
+    def test_apply_additions(self):
+        recs = [B._rec(id="dog-a", species="dog", name_en="A"), B._rec(id="small_pet-rat", kind="species", species="small_pet", name_en="Rat")]
+        add = {"records": [{"id": "dog-b", "species": "dog", "name_en": "B", "status": "unrecognized", "clubs": {"UKC": "https://ukc/b"},
+                            "sources": {"name_en": "https://ukc/b"}, "aliases_en": [{"alias": "Bee", "source": "https://ukc/b"}]}],
+               "updates": [{"id": "dog-a", "clubs": {"AKC": "https://akc/a"}, "aliases_en": [{"alias": "Ay", "source": "https://akc/a"}]},
+                           {"id": "small_pet-rat", "wikidata": "Q184224", "latin": "Rattus norvegicus", "sources": {"wikidata": "https://en.wikipedia.org/wiki/Brown_rat"}},
+                           {"id": "dog-zzz", "clubs": {"KC": "https://kc/z"}}]}
+        todo = []
+        out = B.apply_additions(recs, add, todo)
+        by = {r["id"]: r for r in out}
+        self.assertEqual(by["dog-b"]["clubs"], {"UKC": "https://ukc/b"})
+        self.assertEqual(by["dog-b"]["status"], "unrecognized")
+        self.assertEqual(by["dog-b"]["aliases_en"], ["Bee"])  # источник написания живёт в additions.json, в данных — строка
+        self.assertEqual(by["dog-a"]["clubs"], {"AKC": "https://akc/a"})
+        self.assertIn("Ay", by["dog-a"]["aliases_en"])
+        self.assertEqual(by["small_pet-rat"]["wikidata"], "Q184224")
+        self.assertEqual(by["small_pet-rat"]["latin"], "Rattus norvegicus")
+        self.assertEqual(by["small_pet-rat"]["sources"]["wikidata"], "https://en.wikipedia.org/wiki/Brown_rat")
+        self.assertEqual([t["type"] for t in todo], ["update-unknown-id"])
+        # написание переезжает от общей записи к конкретной: «снегирь» был у «Дикой птицы», теперь у вида
+        recs2 = [B._rec(id="bird-wild-bird", kind="species", species="bird", name_ru="Дикая птица", aliases_ru=["снегирь", "грач"])]
+        B.apply_additions(recs2, {"updates": [{"id": "bird-wild-bird", "remove_aliases_ru": ["Снегирь"]}]}, [])
+        self.assertEqual(recs2[0]["aliases_ru"], ["грач"])
+        with self.assertRaises(SystemExit):  # новая запись не может занять выданный id
+            B.apply_additions(recs, {"records": [{"id": "dog-a", "species": "dog", "name_en": "A2"}]}, [])
+
     def test_id_stability(self):
         old = [{"id": "dog-a"}, {"id": "dog-b"}]
         self.assertEqual(B.lost_ids(old, [{"id": "dog-a"}, {"id": "dog-b", "deprecated": True}]), [])
@@ -54,6 +94,14 @@ class Built(unittest.TestCase):
     def setUpClass(cls):
         cls.doc, cls.report = B.build()
         cls.by = {b["id"]: b for b in cls.doc["breeds"]}
+
+    def test_cat_clubs_from_wcf_table(self):
+        # таблица WCF называет, какие ещё организации ведут породу: LOOF, ACF, GCCF … — это клубы записи
+        b = self.by["cat-american-shorthair"]
+        self.assertIn("LOOF", b["clubs"])
+        self.assertNotIn("WCF", b["clubs"])  # четыре крупных реестра живут в cat_registries
+        self.assertNotIn("ALL", b["clubs"])
+        self.assertEqual(b["status"], "recognized")
 
     def test_every_fci_breed_exactly_once(self):
         fci = json.loads((ROOT / "build" / "fci.json").read_text(encoding="utf-8"))["breeds"]
@@ -99,9 +147,14 @@ class Built(unittest.TestCase):
             self.assertIs(reg(i)["cfa"], True, i)
             self.assertIn("https://cfa.org/breed/", self.by[i]["sources"]["cat_registries"], i)
         self.assertIs(reg("cat-kurilian-bobtail")["cfa"], False)
-        # TICA закрыта для выгрузки: нет в таблице WCF — неизвестно, а не «не признаёт»
-        self.assertIsNone(reg("cat-toy-bob")["tica"])
-        self.assertFalse([b["id"] for b in self.doc["breeds"] if (b["cat_registries"] or {}).get("tica") is False])
+        # TICA: с версии 1.1 — по её собственному списку пород (Standing Rules, июнь 2025, копия в веб-архиве);
+        # «нет» ставится только по этому списку, молчание таблицы WCF по-прежнему «неизвестно»
+        self.assertIs(reg("cat-toy-bob")["tica"], True)
+        self.assertIs(reg("cat-asian")["tica"], False)
+        self.assertIn("tica.org", self.by["cat-asian"]["sources"]["cat_registries"])
+        for b in self.doc["breeds"]:
+            if (b["cat_registries"] or {}).get("tica") is False:
+                self.assertIn("tica.org", b["sources"]["cat_registries"], b["id"])
         # таблица WCF и список стандартов WCF противоречат друг другу
         self.assertIsNone(reg("cat-egyptian-mau")["wcf"])
         self.assertIs(reg("cat-sokoke")["wcf"], False)
@@ -129,7 +182,8 @@ class Built(unittest.TestCase):
         self.assertEqual(h("dog-akita"), "akita-inu")
         self.assertEqual((h("dog-welsh-corgi-pembroke"), h("dog-group-welsh-corgi")), ("velsh-korgi", "velsh-korgi"))
         self.assertEqual(h("rabbit-rabbit"), "dekorativnyy-krolik")
-        self.assertIsNone(h("reptile-turtle"))  # под записью два разных справочника — ни одного
+        self.assertIsNone(h("reptile-turtle"))  # обобщённая «Черепаха» — ни к одной статье
+        self.assertEqual((h("reptile-pond-slider"), h("reptile-central-asian-tortoise")), ("krasnouhaya-cherepaha", "suhoputnaya-cherepaha"))
 
     def test_groups_and_species_after_review(self):
         self.assertEqual(len(self.by["dog-group-swiss-mountain-dog"]["members"]), 4)
@@ -158,11 +212,17 @@ class Built(unittest.TestCase):
         self.assertEqual(json.dumps(again, ensure_ascii=False, sort_keys=True), json.dumps(self.doc, ensure_ascii=False, sort_keys=True))
 
     def test_every_breed_has_russian_name(self):
-        self.assertEqual([i for i, b in self.by.items() if not b["name_ru"]], [])
+        # с 1.1: у собак, кошек и у всех пород, разновидностей, помесей — обязательно (наш перевод помечен);
+        # у видов экзотов русского названия может не быть, если его нет ни на одной странице-источнике
+        # исключение — сомнительное чтение (бирманские, лаосские, гуамские названия) и названия, которые совпали бы с другой
+        # породой: лучше пусто, чем неверно; но не у пород FCI и РКФ и не больше двадцати
+        bare = [i for i, b in self.by.items() if not b["name_ru"] and (b["species"] in ("dog", "cat") or b["kind"] != "species")]
+        self.assertLessEqual(len(bare), 20, bare)
+        self.assertEqual([i for i in bare if self.by[i]["fci"] or self.by[i]["rkf"]], [])
         self.assertEqual(self.by["dog-swiss-hound-schwyz-hound"]["name_ru"], "Швицкая гончая")
         own = [i for i, b in self.by.items() if b["species"] in ("dog", "cat") and b["kind"] in ("breed", "variety")
-               and not b["sources"]["name_ru"].startswith("http")]
-        self.assertEqual(len(own), 21)  # перевод БиоВет, а не название из реестра: помечен в источнике
+               and b["name_ru"] and not b["sources"]["name_ru"].startswith("http")]
+        self.assertGreaterEqual(len(own), 21)  # в 1.0 переводов было 21, в 1.1 их больше; любой помечен в источнике
         self.assertTrue(all("translated by BioVet" in self.by[i]["sources"]["name_ru"] for i in own))
 
     def test_rkf_typos_fixed(self):

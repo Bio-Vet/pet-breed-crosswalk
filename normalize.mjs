@@ -15,6 +15,7 @@ import { readFileSync } from "node:fs";
 const LOOKALIKE = { a: "а", c: "с", e: "е", o: "о", p: "р", x: "х", y: "у", k: "к", m: "м", t: "т" }; // латинские двойники в кириллическом слове
 const SPECIES_WORDS = new Set(["кошка", "кошки", "кот", "собака", "собаки", "пес", "cat", "dog"]);
 const ANY = new Set(["mix", "unknown"]); // служебные записи подходят любому виду
+const RARE = new Set(["extinct", "experimental", "unrecognized"]); // такие записи находятся только по своему полному названию
 const MIX_WORDS = new Set(("метис метиска метисы помесь помеси беспородная беспородный беспородное дворняга дворняги дворняжка микс полукровка " +
 	"mix mixed cross crossbreed crossbred mongrel mutt").split(" ")); // одно такое слово в строке — уже не чистая порода
 const cache = new WeakMap();
@@ -56,7 +57,10 @@ function index(data) {
 		const g = k.replaceAll(" ", "");
 		glued.set(g, [...(glued.get(g) ?? []), ...lst]);
 	}
-	idx = { byId, spell, glued, tokens: [...spell.keys()].map((k) => [new Set(k.split(" ")), k]) };
+	// опечатка и часть слов ищутся среди обычных пород: вымершая однофамилица не должна ни находиться по ошибке, ни мешать
+	const common = new Map([...spell].map(([k, lst]) => [k, lst.filter(([i]) => !RARE.has(byId.get(i).status))]).filter(([, lst]) => lst.length));
+	const tokens = (m) => [...m.keys()].map((k) => [new Set(k.split(" ")), k]);
+	idx = { byId, spell, glued, tokens: tokens(spell), common, commonTokens: tokens(common) };
 	cache.set(data, idx);
 	return idx;
 }
@@ -128,23 +132,23 @@ function kin(idx, x, y) {
 function partial(idx, q, species) {
 	let bestN = 0;
 	let keys = [];
-	for (const [toks, k] of idx.tokens) {
-		if (toks.size < bestN || !subset(toks, q) || !idx.spell.get(k).some(([i]) => fits(idx.byId.get(i), species))) continue;
+	for (const [toks, k] of idx.commonTokens) {
+		if (toks.size < bestN || !subset(toks, q) || !idx.common.get(k).some(([i]) => fits(idx.byId.get(i), species))) continue;
 		if (toks.size > bestN) {
 			bestN = toks.size;
 			keys = [];
 		}
 		keys.push([toks, k]);
 	}
-	const hit = one(idx, keys.flatMap(([, k]) => idx.spell.get(k)), species);
+	const hit = one(idx, keys.flatMap(([, k]) => idx.common.get(k)), species);
 	if (!hit || ["group", "mix"].includes(idx.byId.get(hit[0]).kind)) return hit && hit[0];
-	const used = keys.filter(([, k]) => idx.spell.get(k).some(([i]) => i === hit[0])).map(([t]) => t);
+	const used = keys.filter(([, k]) => idx.common.get(k).some(([i]) => i === hit[0])).map(([t]) => t);
 	const rest = new Set([...q].filter((w) => !used.some((t) => t.has(w))));
 	const kids = new Set();
-	for (const [toks, k] of idx.tokens) {
+	for (const [toks, k] of idx.commonTokens) {
 		const inRest = subset(toks, rest);
 		if (!inRest && !used.some((t) => toks.size > t.size && subset(t, toks))) continue;
-		for (const [i] of idx.spell.get(k)) {
+		for (const [i] of idx.common.get(k)) {
 			const r = idx.byId.get(i);
 			if (fits(r, species) && ["breed", "variety", "designer"].includes(r.kind) && !kin(idx, hit[0], i)) return null;
 			if (inRest && r.parent === hit[0]) kids.add(i); // «бельгийская овчарка малинуа» — разновидность, а не порода целиком
@@ -186,7 +190,7 @@ export function normalize(text, species = null, data = null) {
 	if (limit) {
 		let bestD = limit + 1;
 		let found = new Set();
-		for (const [k, lst] of idx.spell) {
+		for (const [k, lst] of idx.common) {
 			const d = dl(last, k, Math.min(limit, bestD));
 			if (d > limit || d > bestD || !wordsClose(last, k)) continue;
 			const ids = lst.filter(([i]) => fits(idx.byId.get(i), species)).map(([i]) => i);

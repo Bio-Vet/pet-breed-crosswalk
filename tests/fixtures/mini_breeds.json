@@ -353,6 +353,36 @@
    "replaced_by": null
   },
   {
+   "id": "dog-rare-rat-dachshund",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Крысиная такса",
+   "name_en": "Rat Dachshund",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null,
+   "status": "extinct"
+  },
+  {
+   "id": "dog-chihuahin",
+   "kind": "breed",
+   "species": "dog",
+   "name_ru": "Чихуахин",
+   "name_en": "Chihuahin",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null,
+   "status": "unrecognized"
+  },
+  {
    "id": "mix",
    "kind": "mix",
    "species": "other",

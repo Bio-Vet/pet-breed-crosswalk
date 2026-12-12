@@ -8,7 +8,8 @@ const SPECIES = new Set(["dog", "cat", "rabbit", "small_pet", "ferret", "bird", 
 const ID = /^(dog|cat|rabbit|small_pet|ferret|bird|reptile|other)-[a-z0-9]+(-[a-z0-9]+)*$/;
 const SPECIAL = new Set(["mix", "unknown"]); // ids без вида: подходят любому виду
 const FORBIDDEN = ["lifespan", "weight", "predispositions", "size_tag", "size", "diseases", "health"]; // медицина живёт в breed-health-reference
-const SOURCED = ["name_ru", "name_en", "name_orig", "fci", "rkf", "cat_registries", "country", "wikidata"];
+const SOURCED = ["name_ru", "name_en", "name_orig", "fci", "rkf", "cat_registries", "country", "wikidata", "vbo", "latin"];
+const STATUS = new Set(["recognized", "unrecognized", "experimental", "extinct"]); // null — не порода (группа, вид, метис)
 const REGISTRIES = ["wcf", "fife", "tica", "cfa"];
 
 export function validate(d) {
@@ -61,6 +62,13 @@ export function validate(d) {
 			for (const r of REGISTRIES) if (![true, false, null].includes(b.cat_registries[r])) err(`${at}: bad cat_registries.${r}`);
 		if (b.country != null && !/^[A-Z]{2}$/.test(b.country)) err(`${at}: country must be ISO 3166-1 alpha-2`);
 		if (b.wikidata != null && !/^Q\d+$/.test(b.wikidata)) err(`${at}: bad wikidata id`);
+
+		if (b.status != null && !STATUS.has(b.status)) err(`${at}: bad status "${b.status}"`);
+		if (b.status === "extinct" && (b.fci || b.rkf)) err(`${at}: extinct, but listed by FCI or RKF`);
+		// «вымершая», «экспериментальная», «непризнанная» — утверждение о породе: нужен источник (у помеси unrecognized выводится из kind)
+		if (["extinct", "experimental", "unrecognized"].includes(b.status) && b.kind !== "designer" && !b.sources?.status) err(`${at}: no source for status`);
+		for (const [c, u] of Object.entries(b.clubs ?? {})) if (!/^[A-Z][A-Z-]{1,9}$/.test(c) || !/^https?:\/\//.test(u)) err(`${at}: bad club ${c}: ${u}`);
+		if (b.vbo != null && !/^VBO:\d{7}$/.test(b.vbo)) err(`${at}: bad vbo id`);
 
 		if (b.deprecated) continue;
 		for (const s of new Set([b.name_ru, b.name_en, b.name_orig, ...(b.aliases_ru ?? []), ...(b.aliases_en ?? [])].filter(Boolean).map(canon))) {

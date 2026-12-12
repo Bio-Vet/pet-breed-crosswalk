@@ -27,7 +27,7 @@ from normalize import canon  # noqa: E402
 
 BUILD, CUR, DATA = ROOT / "build", ROOT / "curated", ROOT / "data"
 HEALTH = ROOT.parent / "breed-health-reference" / "data" / "breed-health.json"
-VERSION = "1.0.1"
+VERSION = "1.1.0"
 WD = "https://www.wikidata.org/wiki/"
 SMALL = {"of", "de", "du", "da", "do", "del", "della", "dell", "di", "and", "et", "the", "a", "von", "van", "des", "la", "le"}
 ELISION = {"l", "d", "dell"}
@@ -40,7 +40,9 @@ GENERIC = {"standard", "miniature", "toy", "medium", "size", "sized", "large", "
 RKF_ABBR = {"к-ш": "короткошёрстная", "ж-ш": "жесткошёрстная"}
 RKF_QUALIFIER = {"гладкошерстный", "черно-подпалый"}  # в скобках у РКФ — уточнение породы, а не второе название
 FIELDS = ["id", "kind", "species", "name_ru", "name_en", "name_orig", "parent", "members", "parents", "fci", "rkf", "cat_registries",
-          "country", "wikidata", "health_ref", "aliases_ru", "aliases_en", "sources", "deprecated", "replaced_by"]
+          "status", "clubs", "country", "wikidata", "vbo", "latin", "health_ref", "aliases_ru", "aliases_en", "sources", "deprecated",
+          "replaced_by"]
+NOT_BREED = {"group", "species", "mix", "unknown"}  # у этих записей статуса признания нет
 
 
 def slug(name):
@@ -121,10 +123,55 @@ def _wd_index(items, ru=True):
 
 def _rec(**kw):
     r = {"id": None, "kind": "breed", "species": None, "name_ru": None, "name_en": None, "name_orig": None, "parent": None,
-         "members": [], "parents": [], "fci": None, "rkf": None, "cat_registries": None, "country": None, "wikidata": None,
-         "health_ref": None, "aliases_ru": [], "aliases_en": [], "sources": {}, "deprecated": False, "replaced_by": None}
+         "members": [], "parents": [], "fci": None, "rkf": None, "cat_registries": None, "status": None, "clubs": {}, "country": None,
+         "wikidata": None, "vbo": None, "latin": None, "health_ref": None, "aliases_ru": [], "aliases_en": [], "sources": {}, "deprecated": False, "replaced_by": None}
     r.update(kw)
     return r
+
+
+def status_of(rec):
+    """recognized — породу ведёт FCI, РКФ, кошачий реестр или клуб (в том числе предварительно); designer — unrecognized;
+    группа, вид, метис — без статуса. Явно заданный статус (extinct, experimental) не перебивается."""
+    if rec.get("status"):
+        return rec["status"]
+    if rec["kind"] in NOT_BREED:
+        return None
+    if rec["kind"] == "designer":
+        return "unrecognized"
+    if rec["fci"] or rec["rkf"] or rec["clubs"] or any((rec["cat_registries"] or {}).values()):
+        return "recognized"
+    return None
+
+
+def apply_additions(recs, add, todo):
+    """curated/additions.json: records — новые записи целиком (с источниками), updates — дополнения к выданным:
+    клубы, написания с источником, Wikidata, латынь, VBO. Новая запись не может занять выданный id."""
+    by = {r["id"]: r for r in recs}
+    for s in add.get("records", []):
+        if s["id"] in by:
+            raise SystemExit("additions: id %s уже выдан" % s["id"])
+        r = _rec(**{k: v for k, v in s.items() if k != "note"})
+        for lang in ("aliases_en", "aliases_ru"):
+            r[lang] = [a["alias"] if isinstance(a, dict) else a for a in r[lang]]
+        recs.append(r)
+        by[r["id"]] = r
+    for u in add.get("updates", []):
+        r = by.get(u["id"])
+        if r is None:
+            todo.append({"type": "update-unknown-id", "update": u})
+            continue
+        r["clubs"] = {**r["clubs"], **u.get("clubs", {})}
+        for f in ("wikidata", "latin", "vbo", "status", "name_ru", "country"):
+            if u.get(f) and not r.get(f):
+                r[f] = u[f]
+                if (u.get("sources") or {}).get(f):
+                    r["sources"][f] = u["sources"][f]
+        for lang in ("en", "ru"):
+            gone = {canon(a) for a in u.get("remove_aliases_" + lang, [])}  # написание переехало к более точной записи
+            r["aliases_" + lang] = [a for a in r["aliases_" + lang] if canon(a) not in gone]
+            for a in u.get("aliases_" + lang, []):
+                r["aliases_" + lang].append(a["alias"] if isinstance(a, dict) else a)
+    return recs
 
 
 def _attach_wd(rec, w, name_ru_ok=True):
@@ -278,6 +325,8 @@ def build(extra_decisions=()):
         rec = _rec(id=ov.get("id") or "cat-" + slug(re.sub(r"\s+Cat$", "", name)), species="cat", name_en=name, aliases_en=alias,
                    cat_registries={**row["registries"], "tica": row["registries"]["tica"] or None, "cfa": False}, kind=ov.get("kind", "breed"), parent=ov.get("parent"))
         rec["sources"].update(name_en=wcf_url, cat_registries=wcf_url)
+        # прочие организации из той же строки таблицы WCF («ALL» — все сразу, конкретных клубов не называет)
+        rec["clubs"] = {b: wcf_url for b in row.get("recognized_by", []) if b not in ("WCF", "FIFE", "TICA", "CFA", "ALL")}
         d = d_wcf.get(row["ems"])
         if d:
             if d.get("wikidata") and d["wikidata"] in wd_by and claim(rec, d["wikidata"], "decision"):
@@ -350,6 +399,8 @@ def build(extra_decisions=()):
             recs.append(rec)
     for s in special.get("records", []):
         recs.append(_rec(**s))
+    additions = _load(CUR / "additions.json", {})
+    apply_additions(recs, additions, todo)  # версия 1.1: клубы, новые породы и виды
     by_id = {r["id"]: r for r in recs}
     for d in d_extra:  # элемент Wikidata — та же порода, что уже есть в наборе: QID достаётся этой записи
         r, w = by_id.get(d.get("same_as")), wd_by.get(d["wikidata"])
@@ -376,7 +427,11 @@ def build(extra_decisions=()):
             if d["country"]:
                 r["sources"]["country"] = d["source"]
         elif d.get("type") == "registry" and d.get("id") in by_id:
-            by_id[d["id"]]["cat_registries"][d["registry"]] = d["value"]
+            r = by_id[d["id"]]
+            r["cat_registries"] = r["cat_registries"] or {"wcf": None, "fife": None, "tica": None, "cfa": None}
+            r["cat_registries"][d["registry"]] = d["value"]
+            if d.get("source") and d["source"] not in r["sources"].get("cat_registries", ""):
+                r["sources"]["cat_registries"] = " ; ".join(x for x in (r["sources"].get("cat_registries"), d["source"]) if x)
 
     # ── народные написания, ссылка на breed-health-reference ────────────────────────────────────────────
     by_id = {r["id"]: r for r in recs}
@@ -388,6 +443,11 @@ def build(extra_decisions=()):
         key = "aliases_ru" if a["lang"] == "ru" else "aliases_en"
         if canon(a["alias"]) not in {canon(x) for x in [r["name_ru"], r["name_en"]] + r[key] if x}:
             r[key].append(a["alias"])
+    for u in additions.get("updates", []):  # написания из curated/aliases.json, переехавшие к более точной записи
+        r = by_id.get(u["id"])
+        for lang in ("en", "ru") if r else ():
+            gone = {canon(a) for a in u.get("remove_aliases_" + lang, [])}
+            r["aliases_" + lang] = [a for a in r["aliases_" + lang] if canon(a) not in gone]
     # «Munchkin Longhair» без русского названия всё равно ищут по-русски: «манчкин длинношёрстный» — от названия короткошёрстной записи
     short = {r["name_en"]: r for r in recs if r["species"] == "cat" and r["kind"] == "breed" and r["name_ru"]}
     for r in short.values():  # «Oriental Shorthair» — «Ориентальная кошка»: шерсть есть только в английском названии
@@ -423,6 +483,7 @@ def build(extra_decisions=()):
                 by_id[i]["health_ref"] = hs.pop()
 
     for r in recs:
+        r["status"] = status_of(r)
         r["aliases_ru"] = sorted(a for a in set(r["aliases_ru"]) if canon(a) != canon(r["name_ru"] or ""))
         r["aliases_en"] = sorted(set(r["aliases_en"]))
         r["sources"] = dict(sorted(r["sources"].items()))
@@ -468,14 +529,15 @@ def write(doc):
     with open(DATA / "breeds.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["id", "kind", "species", "name_ru", "name_en", "parent", "fci_number", "fci_group", "fci_section", "fci_status",
-                    "rkf_national", "wcf", "fife", "tica", "cfa", "country", "wikidata", "health_ref"])
+                    "rkf_national", "wcf", "fife", "tica", "cfa", "country", "wikidata", "health_ref", "status", "clubs", "vbo", "latin"])
         for r in doc["breeds"]:
             f_, c = r["fci"] or {}, r["cat_registries"] or {}
             w.writerow([r["id"], r["kind"], r["species"], r["name_ru"] or "", r["name_en"] or "", r["parent"] or "",
                         f_.get("number", ""), f_.get("group", ""), f_.get("section") or "", f_.get("status", ""),
                         "" if not r["rkf"] else int(r["rkf"]["national"]),
                         *["" if c.get(k) is None else int(c[k]) for k in ("wcf", "fife", "tica", "cfa")],
-                        r["country"] or "", r["wikidata"] or "", r["health_ref"] or ""])
+                        r["country"] or "", r["wikidata"] or "", r["health_ref"] or "", r["status"] or "", ";".join(sorted(r["clubs"])),
+                        r["vbo"] or "", r["latin"] or ""])
     with open(DATA / "aliases.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["spelling", "lang", "species", "id"])

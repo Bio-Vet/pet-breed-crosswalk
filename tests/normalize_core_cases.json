@@ -442,5 +442,35 @@
   "species": "small_pet",
   "id": "small_pet-rat",
   "how": "partial"
+ },
+ {
+  "text": "Крысиная такса",
+  "species": "dog",
+  "id": "dog-rare-rat-dachshund",
+  "how": "exact"
+ },
+ {
+  "text": "такса крысиная",
+  "species": "dog",
+  "id": "dog-rare-rat-dachshund",
+  "how": "tokens"
+ },
+ {
+  "text": "такса рыжая крупная",
+  "species": "dog",
+  "id": "dog-dachshund",
+  "how": "partial"
+ },
+ {
+  "text": "Крысиноя такса",
+  "species": "dog",
+  "id": "dog-dachshund",
+  "how": "partial"
+ },
+ {
+  "text": "чихуахуи",
+  "species": "dog",
+  "id": "dog-chihuahua",
+  "how": "fuzzy"
  }
 ]

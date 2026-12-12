@@ -4104,13 +4104,13 @@
   "source": "https://en.wikipedia.org/wiki/Ball_python"
  },
  {
-  "id": "reptile-turtle",
+  "id": "reptile-pond-slider",
   "alias": "red-eared terrapin",
   "lang": "en",
   "source": "https://en.wikipedia.org/wiki/Red-eared_slider"
  },
  {
-  "id": "reptile-turtle",
+  "id": "reptile-pond-slider",
   "alias": "красноухая",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Красноухая_черепаха"
@@ -4204,5 +4204,17 @@
   "alias": "сирийский",
   "lang": "ru",
   "source": "https://ru.wikipedia.org/wiki/Сирийский_хомячок"
+ },
+ {
+  "id": "cat-oriental-longhair",
+  "alias": "Яванез",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
+ },
+ {
+  "id": "cat-oriental-longhair",
+  "alias": "Яванская кошка",
+  "lang": "ru",
+  "source": "https://ru.wikipedia.org/wiki/Список_пород_кошек"
  }
 ]
