@@ -19,7 +19,11 @@ test("годная запись проходит", () => assert.deepEqual(valida
 test("плохой id", () => has(validate(doc(breed({ id: "Dog_Spitz" }))), "bad id"));
 test("дубль id", () => has(validate(doc(breed(), breed({ name_ru: "Другой", name_en: "Other", fci: null }))), "duplicate id"));
 test("kind вне списка", () => has(validate(doc(breed({ kind: "race" }))), "bad kind"));
-test("species вне списка", () => has(validate(doc(breed({ species: "horse" }))), "bad species"));
+test("species вне списка", () => has(validate(doc(breed({ species: "unicorn" }))), "bad species"));
+test("с 2.0: лошадь, корова, овца, коза, свинья, рыба — свои виды", () => {
+	for (const sp of ["horse", "cattle", "sheep", "goat", "pig", "fish"])
+		assert.deepEqual(validate(doc(breed({ id: `${sp}-a`, species: sp, kind: "species", fci: null, rkf: null, name_ru: "А", name_en: "A" }))), [], sp);
+});
 test("вид в id не совпадает со species", () => has(validate(doc(breed({ id: "cat-german-spitz" }))), "id prefix"));
 test("variety без parent", () =>
 	has(validate(doc(breed({ id: "dog-german-spitz-pomeranian", kind: "variety", fci: null, name_ru: "Померанский шпиц", name_en: "Pomeranian" }))), "variety needs parent"));

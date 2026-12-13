@@ -27,7 +27,7 @@ from normalize import canon  # noqa: E402
 
 BUILD, CUR, DATA = ROOT / "build", ROOT / "curated", ROOT / "data"
 HEALTH = ROOT.parent / "breed-health-reference" / "data" / "breed-health.json"
-VERSION = "1.2.0"
+VERSION = "2.0.0"
 WD = "https://www.wikidata.org/wiki/"
 SMALL = {"of", "de", "du", "da", "do", "del", "della", "dell", "di", "and", "et", "the", "a", "von", "van", "des", "la", "le"}
 ELISION = {"l", "d", "dell"}
@@ -161,8 +161,10 @@ def apply_additions(recs, add, todo):
             todo.append({"type": "update-unknown-id", "update": u})
             continue
         r["clubs"] = {**r["clubs"], **u.get("clubs", {})}
-        for f in ("wikidata", "latin", "vbo", "status", "name_ru", "country"):
-            if u.get(f) and not r.get(f):
+        if u.get("deprecated"):  # запись переехала (другой вид, склейка): номер остаётся и ведёт на новый
+            r["deprecated"], r["replaced_by"] = True, u.get("replaced_by")
+        for f in ("wikidata", "latin", "vbo", "status", "name_ru", "country", "parent"):
+            if u.get(f) and (not r.get(f) or f in u.get("replace", ())):  # replace — исправление ошибки, с новым источником
                 r[f] = u[f]
                 if (u.get("sources") or {}).get(f):
                     r["sources"][f] = u["sources"][f]

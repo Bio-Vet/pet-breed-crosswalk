@@ -417,6 +417,64 @@
    "aliases_en": [],
    "deprecated": false,
    "replaced_by": null
+  },
+  {
+   "id": "reptile-snake",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Змея",
+   "name_en": "Snake",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "reptile-cat-eyed-snake",
+   "kind": "species",
+   "species": "reptile",
+   "name_ru": "Бойга",
+   "name_en": "Cat-eyed snake",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [
+    "Cat snake"
+   ],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "other-raccoon",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Енот",
+   "name_en": "Raccoon",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
+  },
+  {
+   "id": "other-raccoon-dog",
+   "kind": "species",
+   "species": "other",
+   "name_ru": "Енотовидная собака",
+   "name_en": "Raccoon dog",
+   "parent": null,
+   "members": [],
+   "parents": [],
+   "aliases_ru": [],
+   "aliases_en": [],
+   "deprecated": false,
+   "replaced_by": null
   }
  ]
 }

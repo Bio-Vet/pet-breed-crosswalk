@@ -55,7 +55,8 @@ def _index(data):
         for how, names in (("exact", [b.get("name_ru"), b.get("name_en"), b.get("name_orig")]), ("alias", (b.get("aliases_ru") or []) + (b.get("aliases_en") or []))):
             for n in names:
                 c = canon(n)
-                for k in {c, _strip(c)}:
+                # «кошка», «dog» снимаются только у собак и кошек: у «Cat snake» и «Raccoon dog» это часть названия
+                for k in ({c, _strip(c)} if target["species"] in ("dog", "cat") else {c}):
                     if k and (target["id"], how) not in spell.setdefault(k, []) and not any(i == target["id"] for i, _ in spell[k]):
                         spell[k].append((target["id"], how))
     glued = {}                                            # «буль терьер» = «бультерьер»: те же буквы без пробелов

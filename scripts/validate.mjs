@@ -4,8 +4,8 @@ import { fileURLToPath } from "node:url";
 import { canon } from "../normalize.mjs";
 
 const KINDS = new Set(["breed", "variety", "group", "designer", "species", "mix", "unknown"]);
-const SPECIES = new Set(["dog", "cat", "rabbit", "small_pet", "ferret", "bird", "reptile", "other"]);
-const ID = /^(dog|cat|rabbit|small_pet|ferret|bird|reptile|other)-[a-z0-9]+(-[a-z0-9]+)*$/;
+const SPECIES = new Set(["dog", "cat", "rabbit", "small_pet", "ferret", "bird", "reptile", "horse", "cattle", "sheep", "goat", "pig", "fish", "other"]);
+const ID = new RegExp(`^(${[...SPECIES].join("|")})-[a-z0-9]+(-[a-z0-9]+)*$`);
 const SPECIAL = new Set(["mix", "unknown"]); // ids без вида: подходят любому виду
 const FORBIDDEN = ["lifespan", "weight", "predispositions", "size_tag", "size", "diseases", "health"]; // медицина живёт в breed-health-reference
 const SOURCED = ["name_ru", "name_en", "name_orig", "fci", "rkf", "cat_registries", "country", "wikidata", "vbo", "latin"];

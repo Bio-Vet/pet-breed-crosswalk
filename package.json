@@ -1,7 +1,7 @@
 {
   "name": "pet-breed-crosswalk",
-  "version": "1.2.0",
-  "description": "Breed crosswalk for dogs and cats: one stable id per breed with FCI number, RKF and cat-registry recognition, Wikidata QID, Russian and English names and common spellings; plus a normalizer",
+  "version": "2.0.0",
+  "description": "Breed and species crosswalk for veterinary data: one stable id per breed, morph or species of pets, farm animals, birds, reptiles and fish, with FCI number, RKF and cat-registry recognition, national clubs, Wikidata QID, Russian and English names and common spellings; plus a normalizer",
   "type": "module",
   "main": "normalize.mjs",
   "exports": { ".": "./normalize.mjs", "./data": "./data/breeds.json" },
@@ -10,7 +10,7 @@
     "validate": "node scripts/validate.mjs",
     "test": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'"
   },
-  "keywords": ["pets", "veterinary", "dog-breeds", "cat-breeds", "fci", "wikidata", "normalization", "open-data"],
+  "keywords": ["pets", "veterinary", "dog-breeds", "cat-breeds", "livestock-breeds", "horse-breeds", "reptile-morphs", "aquarium-fish", "fci", "wikidata", "normalization", "open-data"],
   "license": "CC-BY-4.0 AND MIT",
   "repository": { "type": "git", "url": "https://github.com/Bio-Vet/pet-breed-crosswalk.git" }
 }

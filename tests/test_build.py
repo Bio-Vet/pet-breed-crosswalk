@@ -79,6 +79,22 @@ class Small(unittest.TestCase):
         recs2 = [B._rec(id="bird-wild-bird", kind="species", species="bird", name_ru="Дикая птица", aliases_ru=["снегирь", "грач"])]
         B.apply_additions(recs2, {"updates": [{"id": "bird-wild-bird", "remove_aliases_ru": ["Снегирь"]}]}, [])
         self.assertEqual(recs2[0]["aliases_ru"], ["грач"])
+        # запись переезжает в другой вид: старый номер остаётся, помечен deprecated и ведёт на новый
+        recs4 = [B._rec(id="other-horse", kind="species", species="other", name_en="Horse"), B._rec(id="horse-horse", kind="species", species="horse", name_en="Horse")]
+        B.apply_additions(recs4, {"updates": [{"id": "other-horse", "deprecated": True, "replaced_by": "horse-horse"}]}, [])
+        self.assertEqual((recs4[0]["deprecated"], recs4[0]["replaced_by"]), (True, "horse-horse"))
+        # родитель задаётся записи, у которой его не было; заданный не перебивается
+        recs3 = [B._rec(id="reptile-a", kind="species", species="reptile", name_en="A"),
+                 B._rec(id="reptile-b", kind="species", species="reptile", name_en="B", parent="reptile-x")]
+        B.apply_additions(recs3, {"updates": [{"id": "reptile-a", "parent": "reptile-c"}, {"id": "reptile-b", "parent": "reptile-c"}]}, [])
+        self.assertEqual([r["parent"] for r in recs3], ["reptile-c", "reptile-x"])
+        # заданное название не перебивается, кроме явной замены (ошибка: название другого вида) — с новым источником
+        recs5 = [B._rec(id="bird-a", kind="species", species="bird", name_en="A", name_ru="Старое"),
+                 B._rec(id="bird-b", kind="species", species="bird", name_en="B", name_ru="Своё")]
+        recs5[0]["sources"]["name_ru"] = "https://old"
+        B.apply_additions(recs5, {"updates": [{"id": "bird-a", "name_ru": "Новое", "replace": ["name_ru"], "sources": {"name_ru": "https://new"}},
+                                              {"id": "bird-b", "name_ru": "Чужое"}]}, [])
+        self.assertEqual([(r["name_ru"], r["sources"].get("name_ru")) for r in recs5], [("Новое", "https://new"), ("Своё", None)])
         with self.assertRaises(SystemExit):  # новая запись не может занять выданный id
             B.apply_additions(recs, {"records": [{"id": "dog-a", "species": "dog", "name_en": "A2"}]}, [])
 
@@ -219,7 +235,9 @@ class Built(unittest.TestCase):
         bare = [i for i, b in self.by.items() if not b["name_ru"] and (b["species"] in ("dog", "cat") or b["kind"] != "species")]
         # с 1.2: породы птиц (голуби, куры) без русского названия остаются, только если их ведёт клуб или о них есть элемент
         # Wikidata — английское название и номер у них надёжны; остальные без названия в набор не входят
-        birds = [i for i in bare if self.by[i]["species"] == "bird"]
+        # с 2.0: то же для скота, овец, коз, свиней и лошадей; морфы без русского названия в набор не входят вовсе
+        birds = [i for i in bare if self.by[i]["species"] in ("bird", "cattle", "sheep", "goat", "pig", "horse")]
+        self.assertEqual([i for i in bare if self.by[i]["kind"] == "variety" and self.by[i]["species"] not in ("dog", "cat")], [])
         self.assertEqual([i for i in birds if not (self.by[i]["clubs"] or self.by[i]["wikidata"])], [])
         bare = [i for i in bare if i not in birds]
         self.assertLessEqual(len(bare), 20, bare)

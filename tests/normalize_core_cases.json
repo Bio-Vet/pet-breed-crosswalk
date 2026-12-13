@@ -472,5 +472,29 @@
   "species": "dog",
   "id": "dog-chihuahua",
   "how": "fuzzy"
+ },
+ {
+  "text": "Snake",
+  "species": "reptile",
+  "id": "reptile-snake",
+  "how": "exact"
+ },
+ {
+  "text": "Cat snake",
+  "species": "reptile",
+  "id": "reptile-cat-eyed-snake",
+  "how": "alias"
+ },
+ {
+  "text": "Raccoon",
+  "species": "other",
+  "id": "other-raccoon",
+  "how": "exact"
+ },
+ {
+  "text": "Raccoon dog",
+  "species": "other",
+  "id": "other-raccoon-dog",
+  "how": "exact"
  }
 ]

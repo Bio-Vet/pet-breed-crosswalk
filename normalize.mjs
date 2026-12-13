@@ -44,7 +44,8 @@ function index(data) {
 		for (const [how, names] of [["exact", [b.name_ru, b.name_en, b.name_orig].filter(Boolean)], ["alias", [...(b.aliases_ru ?? []), ...(b.aliases_en ?? [])]]]) {
 			for (const n of names) {
 				const c = canon(n);
-				for (const k of new Set([c, strip(c)])) {
+				// «кошка», «dog» снимаются только у собак и кошек: у «Cat snake» и «Raccoon dog» это часть названия
+				for (const k of new Set(target.species === "dog" || target.species === "cat" ? [c, strip(c)] : [c])) {
 					if (!k) continue;
 					if (!spell.has(k)) spell.set(k, []);
 					if (!spell.get(k).some(([i]) => i === target.id)) spell.get(k).push([target.id, how]);
