@@ -7,7 +7,7 @@
 
 Правила:
   • собаки — от официального списка FCI (id от английского названия FCI), русское название — РКФ по номеру FCI;
-  • породы, признанные только РКФ, — отдельные записи (rkf.national);
+  • породы, признанные только РКФ, — отдельные записи; rkf.national — «признана РКФ, но не FCI», а не «российская»;
   • кошки — от таблицы WCF EMS Code; признание FIFe сверяется со списком самой FIFe;
   • Wikidata привязывается автоматически только при единственном совпадении названия; остальное — решения
     curated/match_decisions.json (каждое проверено вторым проходом);
@@ -27,8 +27,11 @@ from normalize import canon  # noqa: E402
 
 BUILD, CUR, DATA = ROOT / "build", ROOT / "curated", ROOT / "data"
 HEALTH = ROOT.parent / "breed-health-reference" / "data" / "breed-health.json"
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 WD = "https://www.wikidata.org/wiki/"
+# списки, которые сверялись вручную: решения registry и rkf в curated/match_decisions.json
+TICA = "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
+RKF_LIST = "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram"
 SMALL = {"of", "de", "du", "da", "do", "del", "della", "dell", "di", "and", "et", "the", "a", "von", "van", "des", "la", "le"}
 ELISION = {"l", "d", "dell"}
 # Цветовые «разновидности» FCI записями не становятся: окрас породу не уточняет.
@@ -434,6 +437,9 @@ def build(extra_decisions=()):
             r["cat_registries"][d["registry"]] = d["value"]
             if d.get("source") and d["source"] not in r["sources"].get("cat_registries", ""):
                 r["sources"]["cat_registries"] = " ; ".join(x for x in (r["sources"].get("cat_registries"), d["source"]) if x)
+        elif d.get("type") == "rkf" and d.get("id") in by_id:  # порода есть в номенклатуре РКФ, а страницы стандарта нет
+            by_id[d["id"]]["rkf"] = {"listed": d["listed"], "national": d["national"]}
+            by_id[d["id"]]["sources"]["rkf"] = d["source"]
 
     # ── народные написания, ссылка на breed-health-reference ────────────────────────────────────────────
     by_id = {r["id"]: r for r in recs}
@@ -494,13 +500,17 @@ def build(extra_decisions=()):
         raise SystemExit("одинаковый id у нескольких записей: %s" % ", ".join(dup))
     recs.sort(key=lambda r: r["id"])
     doc = {"meta": {"name": "pet-breed-crosswalk", "version": VERSION, "license": "CC-BY-4.0",
-                    "generated": max(fci["fetched"], rkf["fetched"], wd["fetched"], cats["fetched"]),
+                    "generated": max(fci["fetched"], rkf["fetched"], wd["fetched"], cats["fetched"], "2026-12-22"),
                     "sources": [{"name": "FCI breeds nomenclature", "url": fci["source"], "fetched": fci["fetched"]},
                                 {"name": "РКФ, стандарты пород", "url": rkf["source"], "fetched": rkf["fetched"]},
                                 {"name": "Wikidata", "url": wd["source"], "fetched": wd["fetched"]},
                                 {"name": "WCF EMS Code", "url": wcf_url, "fetched": cats["fetched"], "table_date": cats.get("wcf_table_date")},
                                 {"name": "FIFe breeds", "url": fife_url, "fetched": cats["fetched"]},
-                                {"name": "CFA breeds", "url": cats["sources"]["cfa"], "fetched": cats["fetched"]}]},
+                                {"name": "CFA breeds", "url": cats["sources"]["cfa"], "fetched": cats["fetched"]},
+                                {"name": "TICA Standing Rules, 13 June 2024, 701.4", "url": TICA, "fetched": "2026-12-22"},
+                                {"name": "РКФ, номенклатура пород (Приложение № 1 к Положению о племенной работе)", "url": RKF_LIST, "fetched": "2026-12-22"},
+                                {"name": "breed-health-reference", "url": "https://github.com/Bio-Vet/breed-health-reference",
+                                 "version": _load(HEALTH, {"meta": {}})["meta"].get("version")}]},
            "breeds": [{k: r[k] for k in FIELDS} for r in recs]}
     return doc, {"todo": todo}
 

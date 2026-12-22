@@ -20073,14 +20073,14 @@
     "name_ru": "translated by BioVet",
     "wikidata": "https://www.wikidata.org/wiki/Q17998065",
     "status": "https://nebula.wsimg.com/c0abc2a1882581fcbea13fdfc5004136?AccessKeyId=F22F1F8D8B63838B28C5&disposition=0&alloworigin=1",
-    "cat_registries": "https://nebula.wsimg.com/c0abc2a1882581fcbea13fdfc5004136?AccessKeyId=F22F1F8D8B63838B28C5&disposition=0&alloworigin=1"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Американский рингтейл",
    "wikidata": "Q17998065",
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20129,7 +20129,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q9667",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Бамбино",
    "country": "US",
@@ -20137,7 +20137,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20220,10 +20220,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Felid_hybrids",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Бристоль",
    "cat_registries": {
@@ -20288,11 +20288,11 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Калифорнийская_сияющая_кошка",
     "wikidata": "https://www.wikidata.org/wiki/Q42556",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Калифорнийская сияющая кошка",
    "wikidata": "Q42556",
@@ -20365,11 +20365,11 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://lapkins.ru/cat/shantili-tiffani/",
     "wikidata": "https://www.wikidata.org/wiki/Q392693",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Chantilly-Tiffany",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Шантильи-тиффани",
    "wikidata": "Q392693",
@@ -20416,10 +20416,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Китайский арлекин",
    "cat_registries": {
@@ -20507,10 +20507,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Коппер",
    "cat_registries": {
@@ -20700,7 +20700,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q16889351",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Двельф",
    "country": "US",
@@ -20708,7 +20708,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20737,14 +20737,14 @@
     "name_ru": "https://ru.wikipedia.org/wiki/Эльф_(порода_кошек)",
     "wikidata": "https://www.wikidata.org/wiki/Q16722061",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Эльф",
    "wikidata": "Q16722061",
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20798,7 +20798,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q17632871",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Фолдекс",
    "country": "CA",
@@ -20806,7 +20806,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20828,14 +20828,14 @@
     "name_ru": "translated by BioVet",
     "country": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
     "status": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
-    "cat_registries": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Фолдекс длинношёрстный",
    "country": "CA",
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -20895,12 +20895,12 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://hvost.news/animals/cats-care/koshki-xxi-veka-porody-zaregistrirovannye-v-tica-posle-2000-goda/",
-    "country": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "country": "https://www.wikidata.org/wiki/Q25471053",
     "wikidata": "https://www.wikidata.org/wiki/Q25471053",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Хайлендер",
    "country": "US",
@@ -20926,10 +20926,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Хайлендер короткошёрстный",
    "cat_registries": {
@@ -21175,7 +21175,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q25395892",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Мандалай",
    "country": "NZ",
@@ -21249,7 +21249,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q3039052",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Минскин",
    "country": "US",
@@ -21393,12 +21393,12 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
-    "country": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "country": "https://en.wikipedia.org/wiki/Ojos_Azules",
     "wikidata": "https://www.wikidata.org/wiki/Q42640",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Ojos_Azules",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Охос азулес",
    "country": "US",
@@ -21424,10 +21424,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Ojos_Azules",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Охос азулес длинношёрстный",
    "cat_registries": {
@@ -21547,10 +21547,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Раффл",
    "cat_registries": {
@@ -21578,7 +21578,7 @@
     "name_ru": "https://kot-pes.com/koshka-safari/",
     "wikidata": "https://www.wikidata.org/wiki/Q42704",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Сафари",
    "wikidata": "Q42704",
@@ -21671,7 +21671,7 @@
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "wikidata": "https://www.wikidata.org/wiki/Q3486361",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Скукум",
    "country": "US",
@@ -21679,7 +21679,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -21701,13 +21701,13 @@
     "name_en": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
     "name_ru": "translated by BioVet",
     "status": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf"
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Скукум короткошёрстный",
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    }
   },
@@ -21876,11 +21876,11 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://hvost.news/animals/cats-care/koshki-xxi-veka-porody-zaregistrirovannye-v-tica-posle-2000-goda/",
     "wikidata": "https://www.wikidata.org/wiki/Q25456853",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Теннесси-рекс",
    "wikidata": "Q25456853",
@@ -21903,10 +21903,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Теннесси-рекс короткошёрстный",
    "cat_registries": {
@@ -21948,15 +21948,15 @@
    "aliases_en": [
     {
      "alias": "Toybob Longhair",
-     "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+     "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
     }
    ],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Скиф-той-боб длинношёрстный",
    "cat_registries": {
@@ -22020,10 +22020,10 @@
    "aliases_en": [],
    "aliases_ru": [],
    "sources": {
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "name_ru": "Венский лес",
    "cat_registries": {
@@ -407740,6 +407740,10 @@
    "id": "cat-ragamuffin",
    "aliases_en": [
     {
+     "alias": "Cherubim",
+     "source": "https://en.wikipedia.org/wiki/Ragamuffin_cat"
+    },
+    {
      "alias": "raggamuffin",
      "source": "Yandex search queries leading to https://lapkins.ru/cat/ragamaffin/ (Keys.so, December 2026)"
     },
@@ -407777,10 +407781,6 @@
     "LOOF": "https://web.archive.org/web/20260207230832/https://loof.asso.fr/sites/default/files/2026-01/03_liste_races_20260101%20OKK.pdf"
    },
    "aliases_en": [
-    {
-     "alias": "Cherubim",
-     "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
-    },
     {
      "alias": "rag doll",
      "source": "Yandex search queries leading to https://lapkins.ru/cat/regdoll/ (Keys.so, December 2026)"

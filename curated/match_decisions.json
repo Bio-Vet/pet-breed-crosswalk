@@ -3577,288 +3577,288 @@
   "id": "cat-himalayan",
   "registry": "tica",
   "value": true,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: в списке пород TICA (чемпионская или Advanced New Breed)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Himalayan» — чемпионская порода, п. 701.4.1"
  },
  {
   "type": "registry",
   "id": "cat-serengeti",
   "registry": "tica",
   "value": true,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: в списке пород TICA (чемпионская или Advanced New Breed)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Serengeti» — новая порода (Advanced / Preliminary New Breed), п. 701.4.3"
  },
  {
   "type": "registry",
   "id": "cat-toy-bob",
   "registry": "tica",
   "value": true,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: в списке пород TICA (чемпионская или Advanced New Breed)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Toybob» — новая порода (Advanced / Preliminary New Breed), п. 701.4.3"
  },
  {
   "type": "registry",
   "id": "cat-aphrodites-giant-longhair",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Aphrodite LH» — новая порода (Preliminary New Breed), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-aphrodites-giant-shorthair",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Aphrodite SH» — новая порода (Preliminary New Breed), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-asian",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Asian Shorthair» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-asian-longhair",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Asian Longhair (Tiffanie)» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-burmese-european",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «European Burmese» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-burmese-longhair",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": null,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024, п. 701.4.4: в списке есть «TF Tiffany (RE)»; WCF называет эту породу «Burmese Longhair (Tiffany)», но в том же списке TICA отдельно стоит Chantilly — какая из двух пород записана как Tiffany, правила не говорят"
  },
  {
   "type": "registry",
   "id": "cat-ceylon",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Ceylon» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-european-shorthair",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «European Shorthair» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-german-rex",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «German Rex» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-ragamuffin",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Ragamuffin» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-sokoke",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «Sokoke» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-york-chocolate",
   "registry": "tica",
-  "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "value": true,
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: «York Chocolate» — принята к регистрации (RE), п. 701.4.4"
  },
  {
   "type": "registry",
   "id": "cat-mekong-bobtail",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-tonkinese-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-anatoli",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-arabian-mau",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-aztek",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-brazilian-shorthair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-chinchilla-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-colourpoint-shorthair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-cornish-rex-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-deutsch-langhaar",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-kanaani",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-karelian-bobtail",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-karelian-bobtail-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-konja",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-neva-masquerade",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-original-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-suphalak",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-transylvanian",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-ural-rex",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-ural-rex-longhair",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "registry",
   "id": "cat-ukrainian-levkoy",
   "registry": "tica",
   "value": false,
-  "source": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-  "note": "TICA Standing Rules, June 2025: нет в списке пород TICA (только регистрация или отсутствует)"
+  "source": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+  "note": "TICA Standing Rules, 13 June 2024: в списке пород (п. 701.4) такой породы нет"
  },
  {
   "type": "health",
@@ -3867,5 +3867,261 @@
    "reptile-central-asian-tortoise"
   ],
   "reason": "статья «Сухопутная (среднеазиатская) черепаха» — о среднеазиатской; у обобщённой «Черепахи» ссылки нет"
+ },
+ {
+  "type": "health",
+  "health": "maltipu",
+  "ids": [
+   "dog-designer-maltipoo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "kavapu",
+  "ids": [
+   "dog-designer-cavapoo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "pomski",
+  "ids": [
+   "dog-designer-pomsky"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "pomchi",
+  "ids": [
+   "dog-designer-pomchi"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "kokapu",
+  "ids": [
+   "dog-designer-cockapoo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "pomapu",
+  "ids": [
+   "dog-designer-pomapoo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "bernedudl",
+  "ids": [
+   "dog-designer-bernedoodle"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "labradudl",
+  "ids": [
+   "dog-designer-labradoodle"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "yorkipu",
+  "ids": [
+   "dog-designer-yorkiepoo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "shipu",
+  "ids": [
+   "dog-designer-shih-poo"
+  ],
+  "reason": "та же помесь"
+ },
+ {
+  "type": "health",
+  "health": "papilon",
+  "ids": [
+   "dog-continental-toy-spaniel",
+   "dog-continental-toy-spaniel-papillon",
+   "dog-continental-toy-spaniel-phalene"
+  ],
+  "reason": "статья о породе FCI № 77: папильон и фален — её разновидности по форме ушей"
+ },
+ {
+  "type": "health",
+  "health": "satinovyy-krolik",
+  "ids": [
+   "rabbit-satin"
+  ],
+  "reason": "та же порода: сатин — по блеску шерсти"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-satinovaya",
+  "ids": [
+   "small_pet-guinea-pig-satin"
+  ],
+  "reason": "та же разновидность: сатиновая шерсть"
+ },
+ {
+  "type": "health",
+  "health": "krolik-reks",
+  "ids": [
+   "rabbit-rex"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "krolik-babochka",
+  "ids": [
+   "rabbit-english-spot"
+  ],
+  "reason": "та же порода: бабочка — English Spot"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-abissinskaya",
+  "ids": [
+   "small_pet-guinea-pig-abyssinian"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-peruanskaya",
+  "ids": [
+   "small_pet-guinea-pig-peruvian"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-shelti",
+  "ids": [
+   "small_pet-guinea-pig-silkie"
+  ],
+  "reason": "та же порода: шелти — Silkie у американских клубов"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-skinni",
+  "ids": [
+   "small_pet-guinea-pig-skinny"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-teddi",
+  "ids": [
+   "small_pet-guinea-pig-teddy"
+  ],
+  "reason": "та же порода"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-self",
+  "ids": [
+   "small_pet-guinea-pig-american"
+  ],
+  "reason": "статья «Морская свинка селф (гладкошёрстная)»: селф — однотонная гладкошёрстная, запись набора — «Гладкошёрстная»"
+ },
+ {
+  "type": "health",
+  "health": "homyak-kempbella",
+  "ids": [
+   "small_pet-campbells-dwarf-hamster"
+  ],
+  "reason": "тот же вид"
+ },
+ {
+  "type": "health",
+  "health": "homyak-kitayskiy",
+  "ids": [
+   "small_pet-chinese-hamster"
+  ],
+  "reason": "тот же вид"
+ },
+ {
+  "type": "health",
+  "health": "homyak-roborovskogo",
+  "ids": [
+   "small_pet-roborovski-dwarf-hamster"
+  ],
+  "reason": "тот же вид"
+ },
+ {
+  "type": "health",
+  "health": "peschanka-mongolskaya",
+  "ids": [
+   "small_pet-mongolian-gerbil"
+  ],
+  "reason": "тот же вид"
+ },
+ {
+  "type": "health",
+  "health": "leopardovyy-gekkon",
+  "ids": [
+   "reptile-leopard-gecko"
+  ],
+  "reason": "тот же вид: леопардовый геккон — эублефар"
+ },
+ {
+  "type": "health",
+  "health": "morskaya-svinka-rozetochnaya",
+  "ids": [],
+  "reason": "розеточная и абиссинская — одна запись набора, её ссылка ведёт на статью об абиссинской"
+ },
+ {
+  "type": "health",
+  "health": "krysa-standart",
+  "ids": [],
+  "reason": "обычная форма декоративной крысы; отдельной записи в наборе нет"
+ },
+ {
+  "type": "health",
+  "health": "baran-vislouhiy",
+  "ids": [],
+  "reason": "статья о вислоухих кроликах вообще, в наборе это десяток пород"
+ },
+ {
+  "type": "health",
+  "health": "karlikovyy-krolik",
+  "ids": [],
+  "reason": "статья о карликовых кроликах вообще, в наборе это несколько пород"
+ },
+ {
+  "type": "health",
+  "health": "cvetnoy-karlik",
+  "ids": [],
+  "reason": "статья не называет породу по международному списку; с нидерландским карликовым кроликом не связываем без источника"
+ },
+ {
+  "type": "rkf",
+  "id": "dog-finnish-spitz",
+  "listed": true,
+  "national": false,
+  "source": "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram",
+  "reason": "номенклатура РКФ (Приложение № 1 к Положению о племенной работе): «ФИНСКИЙ ШПИЦ / FINNISH SPITZ (49)»; страницы стандарта на сайте РКФ нет, поэтому сверка по номеру FCI породу не нашла"
+ },
+ {
+  "type": "rkf",
+  "id": "dog-karelian-laika",
+  "listed": true,
+  "national": true,
+  "source": "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram",
+  "reason": "номенклатура РКФ, красным — «породы, признанные РКФ и не признанные FCI»: «КАРЕЛЬСКАЯ ЛАЙКА / KARELSKAYA LAIKA (KARELIAN LAIKA)»; страницы стандарта на сайте РКФ нет"
  }
 ]

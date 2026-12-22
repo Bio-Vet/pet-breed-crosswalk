@@ -1,9 +1,9 @@
 {
  "meta": {
   "name": "pet-breed-crosswalk",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-11",
+  "generated": "2026-12-22",
   "sources": [
    {
     "name": "FCI breeds nomenclature",
@@ -35,6 +35,21 @@
     "name": "CFA breeds",
     "url": "https://cfa.org/breed-sitemap.xml",
     "fetched": "2026-12-11"
+   },
+   {
+    "name": "TICA Standing Rules, 13 June 2024, 701.4",
+    "url": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "fetched": "2026-12-22"
+   },
+   {
+    "name": "РКФ, номенклатура пород (Приложение № 1 к Положению о племенной работе)",
+    "url": "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram",
+    "fetched": "2026-12-22"
+   },
+   {
+    "name": "breed-health-reference",
+    "url": "https://github.com/Bio-Vet/breed-health-reference",
+    "version": "1.2.0"
    }
   ]
  },
@@ -115998,7 +116013,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -116013,7 +116028,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://nebula.wsimg.com/c0abc2a1882581fcbea13fdfc5004136?AccessKeyId=F22F1F8D8B63838B28C5&disposition=0&alloworigin=1",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://nebula.wsimg.com/c0abc2a1882581fcbea13fdfc5004136?AccessKeyId=F22F1F8D8B63838B28C5&disposition=0&alloworigin=1",
     "name_ru": "translated by BioVet",
     "status": "https://nebula.wsimg.com/c0abc2a1882581fcbea13fdfc5004136?AccessKeyId=F22F1F8D8B63838B28C5&disposition=0&alloworigin=1",
@@ -116132,11 +116147,11 @@
    "wikidata": "Q42539",
    "vbo": "VBO:0100022",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "anatoliyskaya-koshka",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Анатолийская_кошка",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100022",
@@ -116160,7 +116175,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -116177,7 +116192,7 @@
     "Aphrodite's Giant"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q5200515",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
@@ -116202,7 +116217,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -116217,7 +116232,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100026"
@@ -116258,7 +116273,7 @@
    ],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Аравийский_мау",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100027",
@@ -116282,7 +116297,7 @@
    "cat_registries": {
     "wcf": false,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -116299,7 +116314,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Азиатская_табби",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100028",
@@ -116323,7 +116338,7 @@
    "cat_registries": {
     "wcf": false,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -116345,7 +116360,7 @@
     "Tiffanie"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q7986",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
@@ -116463,7 +116478,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100035"
@@ -116543,7 +116558,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -116558,11 +116573,11 @@
    "wikidata": "Q9667",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "bambino",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://ru.wikipedia.org/wiki/Бамбино_(порода_кошек)",
@@ -116831,7 +116846,7 @@
     "Brasilian Shorthair"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q29280",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Бразильская_короткошёрстная_кошка",
@@ -116871,10 +116886,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Felid_hybrids"
    },
    "deprecated": false,
    "replaced_by": null
@@ -117087,7 +117102,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": true,
-    "tica": false,
+    "tica": true,
     "cfa": true
    },
    "status": "recognized",
@@ -117112,7 +117127,7 @@
     "Foreign Burmese"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/european-burmese/ ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed/european-burmese/ ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q2928528",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
@@ -117137,7 +117152,7 @@
    "cat_registries": {
     "wcf": false,
     "fife": false,
-    "tica": false,
+    "tica": null,
     "cfa": false
    },
    "status": "recognized",
@@ -117155,7 +117170,7 @@
     "Tiffany"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100055"
@@ -117274,10 +117289,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Калифорнийская_сияющая_кошка",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "wikidata": "https://www.wikidata.org/wiki/Q42556"
    },
    "deprecated": false,
@@ -117410,7 +117425,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -117425,7 +117440,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q2947192",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Цейлонская_кошка",
@@ -117466,10 +117481,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://lapkins.ru/cat/shantili-tiffani/",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "status": "https://en.wikipedia.org/wiki/Chantilly-Tiffany",
     "wikidata": "https://www.wikidata.org/wiki/Q392693"
    },
    "deprecated": false,
@@ -117628,7 +117643,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100069"
@@ -117666,10 +117681,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -117802,7 +117817,7 @@
     "Colorpoint Shorthair"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/colorpoint-shorthair/ ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/colorpoint-shorthair/ ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100074",
@@ -117841,10 +117856,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -117921,7 +117936,7 @@
     "Californian Rex"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100078",
@@ -118175,7 +118190,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100083",
@@ -118362,7 +118377,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -118378,7 +118393,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://ru.wikipedia.org/wiki/Двельф",
@@ -118419,7 +118434,7 @@
    "wikidata": "Q7295",
    "vbo": "VBO:0100090",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "egipetskiy-mau",
    "aliases_ru": [
     "египетская мау",
     "египетский мао"
@@ -118451,7 +118466,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -118464,13 +118479,13 @@
    "wikidata": "Q16722061",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "elf",
    "aliases_ru": [],
    "aliases_en": [
     "Elf Cat"
    ],
    "sources": {
-    "cat_registries": "https://www.cfsa.co.za/_files/ugd/5a378b_c34bd60594364390bd71b12ba2377b90.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://ru.wikipedia.org/wiki/Эльф_(порода_кошек)",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
@@ -118494,7 +118509,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": true,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -118516,7 +118531,7 @@
     "Celtic"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q20793",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Европейская_кошка",
@@ -118627,7 +118642,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -118645,7 +118660,7 @@
     "Exotic Fold"
    ],
    "sources": {
-    "cat_registries": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "translated by BioVet",
@@ -118670,7 +118685,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -118685,7 +118700,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
     "name_en": "https://www.cca-afc.com/documents/BreedStandards/FOLDEX_20260612_175932.pdf",
     "name_ru": "translated by BioVet",
@@ -118740,7 +118755,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": true,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -118757,7 +118772,7 @@
    ],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q42551",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Немецкий_рекс",
@@ -119168,11 +119183,11 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "country": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "country": "https://www.wikidata.org/wiki/Q25471053",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://hvost.news/animals/cats-care/koshki-xxi-veka-porody-zaregistrirovannye-v-tica-posle-2000-goda/",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "wikidata": "https://www.wikidata.org/wiki/Q25471053"
    },
    "deprecated": false,
@@ -119208,10 +119223,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -119256,7 +119271,7 @@
     "Himalayan Non-Pointed"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://www.wikidata.org/wiki/Q42959",
     "name_ru": "https://ru.wikipedia.org/wiki/Гималайская_кошка",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100117",
@@ -119538,7 +119553,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Канаани_(порода_кошек)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100137",
@@ -119575,7 +119590,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q4214935",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Карельский_бобтейл",
@@ -119613,7 +119628,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100139"
@@ -119721,7 +119736,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100145"
@@ -120080,7 +120095,7 @@
    "wikidata": "Q16913794",
    "vbo": "VBO:0100153",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "likoy",
    "aliases_ru": [],
    "aliases_en": [
     "werewolf cat"
@@ -120260,7 +120275,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "translated by BioVet",
@@ -120418,7 +120433,7 @@
    ],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Меконгский_бобтейл",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100161",
@@ -120457,7 +120472,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://ru.wikipedia.org/wiki/Минскин",
@@ -120759,7 +120774,7 @@
    "wikidata": "Q42647",
    "vbo": "VBO:0100172",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "nibelung",
    "aliases_ru": [
     "Русская голубая длинношёрстная",
     "небелунга",
@@ -120822,7 +120837,7 @@
     "Siberian Pointed"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/Neva_Masquerade",
     "name_en": "https://fifeweb.org/cats/breeds/",
     "name_ru": "https://ru.wikipedia.org/wiki/Невская_маскарадная_кошка",
@@ -121031,11 +121046,11 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "country": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "country": "https://en.wikipedia.org/wiki/Ojos_Azules",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "status": "https://en.wikipedia.org/wiki/Ojos_Azules",
     "wikidata": "https://www.wikidata.org/wiki/Q42640"
    },
    "deprecated": false,
@@ -121071,10 +121086,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://en.wikipedia.org/wiki/Ojos_Azules"
    },
    "deprecated": false,
    "replaced_by": null
@@ -121210,7 +121225,7 @@
     "Traditional Longhair"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100185",
@@ -121548,7 +121563,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": true
    },
    "status": "recognized",
@@ -121567,11 +121582,12 @@
     "рагомафин"
    ],
    "aliases_en": [
+    "Cherubim",
     "ragamuffins",
     "raggamuffin"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/ragamuffin/ ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/ragamuffin/ ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q42637",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Рагамаффин",
@@ -121618,7 +121634,6 @@
     "рэгдоллы"
    ],
    "aliases_en": [
-    "Cherubim",
     "rag doll"
    ],
    "sources": {
@@ -121662,10 +121677,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -121741,7 +121756,7 @@
    "wikidata": "Q42563",
    "vbo": "VBO:0100204",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "birmanskaya",
    "aliases_ru": [
     "бирма",
     "бирманец кот",
@@ -121795,7 +121810,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://kot-pes.com/koshka-safari/",
     "status": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
@@ -122115,11 +122130,11 @@
    "wikidata": "Q7308",
    "vbo": "VBO:0100218",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "serengeti",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q7308",
     "name_en": "https://www.wikidata.org/wiki/Q7308",
     "name_ru": "https://ru.wikipedia.org/wiki/Серенгети_(порода_кошек)",
@@ -122319,7 +122334,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -122338,7 +122353,7 @@
     "Skookum (Shorthair / Longhair)"
    ],
    "sources": {
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_en": "https://en.wikipedia.org/wiki/List_of_experimental_cat_breeds",
     "name_ru": "https://ajo-pet.ru/blog/skukum/",
@@ -122363,7 +122378,7 @@
    "cat_registries": {
     "wcf": null,
     "fife": null,
-    "tica": true,
+    "tica": false,
     "cfa": null
    },
    "status": "recognized",
@@ -122379,7 +122394,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf",
     "name_ru": "translated by BioVet",
     "status": "https://catzinc.org/wp-content/uploads/2018/09/Breed-Numbers.pdf"
@@ -122448,7 +122463,7 @@
    "cat_registries": {
     "wcf": false,
     "fife": true,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -122468,7 +122483,7 @@
    ],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://fifeweb.org/cats/breeds/ ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Сококе",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100228",
@@ -122611,7 +122626,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q21002394",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
@@ -122817,10 +122832,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "https://hvost.news/animals/cats-care/koshki-xxi-veka-porody-zaregistrirovannye-v-tica-posle-2000-goda/",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "wikidata": "https://www.wikidata.org/wiki/Q25456853"
    },
    "deprecated": false,
@@ -122854,10 +122869,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -122889,7 +122904,7 @@
    "wikidata": "Q42732",
    "vbo": "VBO:0100235",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "tayskaya",
    "aliases_ru": [
     "тайка",
     "тайки"
@@ -123021,7 +123036,7 @@
     "Tibetan"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100242"
@@ -123053,7 +123068,7 @@
    "wikidata": "Q30595152",
    "vbo": "VBO:0100244",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "skif-toy-bob",
    "aliases_ru": [
     "Скиф-тай-дон",
     "той-боб"
@@ -123062,7 +123077,7 @@
     "Scythian-Tai-Don"
    ],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/toybob/ ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed/toybob/ ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q30595152",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Скиф-той-боб",
@@ -123104,10 +123119,10 @@
     "Toybob Longhair"
    ],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -123182,7 +123197,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "translated by BioVet (no published Russian name found)",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100247"
@@ -123336,11 +123351,11 @@
    "wikidata": "Q2642315",
    "vbo": "VBO:0100252",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "ukrainskiy-levkoy",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q2642315",
     "name_en": "https://www.wikidata.org/wiki/Q2642315",
     "name_ru": "https://ru.wikipedia.org/wiki/Украинский_левкой",
@@ -123374,14 +123389,14 @@
    "wikidata": "Q42706",
    "vbo": "VBO:0100253",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "uralskiy-reks",
    "aliases_ru": [
     "урал рекс",
     "уральский рэкс"
    ],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Уральский_рекс",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100253",
@@ -123418,7 +123433,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Список_пород_кошек",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0100254"
@@ -123488,10 +123503,10 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
-    "name_en": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
+    "name_en": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "name_ru": "translated by BioVet",
-    "status": "https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf"
+    "status": "https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf"
    },
    "deprecated": false,
    "replaced_by": null
@@ -123511,7 +123526,7 @@
    "cat_registries": {
     "wcf": true,
     "fife": false,
-    "tica": false,
+    "tica": true,
     "cfa": false
    },
    "status": "recognized",
@@ -123526,7 +123541,7 @@
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
-    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20250714120931/https://tica.org/wp-content/uploads/2025/06/Standing-Rules-Version-C-4-June-2025.pdf",
+    "cat_registries": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf ; https://cfa.org/breed-sitemap.xml ; https://web.archive.org/web/20241106103829/https://tica.org/wp-content/uploads/2024/08/Standing-Rules-Version-C-13-June-2024.pdf",
     "country": "https://www.wikidata.org/wiki/Q2166017",
     "name_en": "https://wcf.de/pdf-en/WCF-EMS_EN.pdf",
     "name_ru": "https://ru.wikipedia.org/wiki/Йоркская_шоколадная_кошка",
@@ -142785,7 +142800,7 @@
    "wikidata": "Q7254",
    "vbo": "VBO:0200003",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "affenpincher",
    "aliases_ru": [
     "Аффен-пинчер",
     "афен пинчер",
@@ -143096,7 +143111,7 @@
    "wikidata": "Q38175",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "akbash",
    "aliases_ru": [],
    "aliases_en": [
     "Akbash",
@@ -143353,7 +143368,7 @@
    "wikidata": "Q38152",
    "vbo": "VBO:0200016",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "alyaskinskiy-kli-kay",
    "aliases_ru": [
     "Кли-кай",
     "аляскинский кли",
@@ -143689,7 +143704,7 @@
    "wikidata": "Q37534",
    "vbo": "VBO:0200027",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "amerikanskaya-akita",
    "aliases_ru": [
     "Большая японская собака",
     "акита американка",
@@ -143795,7 +143810,7 @@
    "wikidata": "Q5570",
    "vbo": "VBO:0200036",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "amerikanskiy-bulli",
    "aliases_ru": [
     "Булли",
     "ам булли",
@@ -144181,7 +144196,7 @@
    "wikidata": "Q37508",
    "vbo": "VBO:0200049",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "amerikanskiy-golyy-terer",
    "aliases_ru": [
     "Американский безволосый терьер",
     "агт",
@@ -144486,7 +144501,7 @@
    "wikidata": "Q37541",
    "vbo": "VBO:0200062",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "anatoliyskaya-ovcharka",
    "aliases_ru": [],
    "aliases_en": [
     "Anadolu çoban köpeği",
@@ -144573,7 +144588,7 @@
    "wikidata": "Q10411807",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russkaya-pegaya-gonchaya",
    "aliases_ru": [
     "англо-русская гончая",
     "рпг",
@@ -144918,7 +144933,7 @@
    "wikidata": "Q38219",
    "vbo": "VBO:0200077",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "gampr",
    "aliases_ru": [
     "Армянский Гампр",
     "Армянский волкодав",
@@ -145147,7 +145162,7 @@
    "wikidata": "Q37595",
    "vbo": "VBO:0200088",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "avstraliyskaya-pastushya-sobaka",
    "aliases_ru": [
     "Австралийский кеттл дог",
     "Австралийский хилер",
@@ -145216,7 +145231,7 @@
    "wikidata": "Q37520",
    "vbo": "VBO:0200090",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "avstraliyskiy-kelpi",
    "aliases_ru": [
     "австралийская келпи",
     "австралийский келли",
@@ -145443,7 +145458,7 @@
    "wikidata": "Q37530",
    "vbo": "VBO:0200098",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "avstraliyskiy-terer",
    "aliases_ru": [
     "австралийского терьера"
    ],
@@ -146500,7 +146515,7 @@
    "wikidata": "Q37619",
    "vbo": "VBO:0200134",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "borodatyy-kolli",
    "aliases_ru": [
     "Биардид колли",
     "Бирди",
@@ -146559,7 +146574,7 @@
    "wikidata": "Q37720",
    "vbo": "VBO:0200155",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "boseron",
    "aliases_ru": [
     "басерон",
     "басероны",
@@ -146751,7 +146766,7 @@
    "wikidata": "Q37624",
    "vbo": "VBO:0200144",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "belgiyskaya-ovcharka",
    "aliases_ru": [
     "бельгийские овчарки",
     "бельгийских овчарок",
@@ -146909,7 +146924,7 @@
    "wikidata": "Q38494",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "malinua",
    "aliases_ru": [
     "бельгийская малинуа",
     "бельгийская овчарка малинуа",
@@ -147222,7 +147237,7 @@
    "wikidata": "Q37575",
    "vbo": "VBO:0200165",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "biver-terer",
    "aliases_ru": [
     "Бивер",
     "Бивер-йорк",
@@ -148035,7 +148050,7 @@
    "wikidata": "Q37558",
    "vbo": "VBO:0200194",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "border-terer",
    "aliases_ru": [
     "борд терьер",
     "бордтерьер",
@@ -148835,7 +148850,7 @@
    "wikidata": "Q37821",
    "vbo": "VBO:0200234",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "briar",
    "aliases_ru": [
     "бреар",
     "бриара",
@@ -149004,7 +149019,7 @@
    "wikidata": "Q38156",
    "vbo": "VBO:0200239",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "bretonskiy-epanol",
    "aliases_ru": [
     "Бретон",
     "Бретонский спаниель",
@@ -151516,7 +151531,7 @@
    "wikidata": "Q37673",
    "vbo": "VBO:0200357",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "chuncin",
    "aliases_ru": [
     "Китайский чунцин"
    ],
@@ -151559,7 +151574,7 @@
    "wikidata": "Q37678",
    "vbo": "VBO:0200360",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "hortaya-borzaya",
    "aliases_ru": [
     "Український хорт",
     "Хортая"
@@ -151868,7 +151883,7 @@
    "wikidata": "Q37851",
    "vbo": "VBO:0200366",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "klamber-spaniel",
    "aliases_ru": [],
    "aliases_en": [
     "Spaniel (Clumber)"
@@ -152180,7 +152195,7 @@
    "wikidata": "Q38115",
    "vbo": "VBO:0200381",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "papilon",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -152277,7 +152292,7 @@
    "wikidata": "Q39254",
    "vbo": "VBO:0201015",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "papilon",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -152390,7 +152405,7 @@
    "wikidata": "Q38295",
    "vbo": "VBO:0200389",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "koton-de-tulear",
    "aliases_ru": [
     "катон де тулеар",
     "кото де тулеар",
@@ -152774,7 +152789,7 @@
    "wikidata": "Q38651",
    "vbo": "VBO:0200402",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "chehoslovackaya-volchya-sobaka",
    "aliases_ru": [
     "Чехословацкий влчак",
     "влчак",
@@ -153181,7 +153196,7 @@
    "wikidata": "Q38336",
    "vbo": "VBO:0200429",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "dendi-dinmont-terer",
    "aliases_ru": [
     "денди даймонд терьер",
     "денди динмонт",
@@ -153301,7 +153316,7 @@
    "wikidata": "Q29127",
    "vbo": "VBO:0000663",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "datsko-shvedskaya-fermerskaya-sobaka",
    "aliases_ru": [],
    "aliases_en": [
     "Danish Pincher"
@@ -154536,7 +154551,7 @@
    "wikidata": "Q20819303",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "bernedudl",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -155692,7 +155707,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "kavapu",
    "aliases_ru": [
     "Кавудель",
     "Кавудл"
@@ -156407,7 +156422,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "kokapu",
    "aliases_ru": [
     "какапу",
     "кока пу",
@@ -158484,7 +158499,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "labradudl",
    "aliases_ru": [
     "Лабрадудель",
     "лабрадудл",
@@ -158851,7 +158866,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "maltipu",
    "aliases_ru": [
     "малипу",
     "мультипу"
@@ -159374,7 +159389,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pomapu",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -159406,7 +159421,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pomchi",
    "aliases_ru": [],
    "aliases_en": [
     "Chipom",
@@ -159538,7 +159553,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pomski",
    "aliases_ru": [
     "памски",
     "помаски",
@@ -160513,7 +160528,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "shipu",
    "aliases_ru": [],
    "aliases_en": [
     "Shihpoo"
@@ -161224,7 +161239,7 @@
    "wikidata": "Q8055643",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "yorkipu",
    "aliases_ru": [],
    "aliases_en": [
     "Yorkipoo"
@@ -161537,7 +161552,7 @@
    "wikidata": "Q37909",
    "vbo": "VBO:0200445",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "argentinskiy-dog",
    "aliases_ru": [
     "Дого аргентино",
     "аргентина дог",
@@ -162019,7 +162034,7 @@
    "wikidata": "Q29114",
    "vbo": "VBO:0200463",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "gollandskaya-ovcharka",
    "aliases_ru": [
     "Голландский хердер",
     "Хердер",
@@ -162589,7 +162604,7 @@
    "wikidata": "Q38309",
    "vbo": "VBO:0200495",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "angliyskiy-setter",
    "aliases_ru": [
     "английские сеттеры",
     "английского сеттера",
@@ -162633,7 +162648,7 @@
    "wikidata": "Q37830",
    "vbo": "VBO:0200496",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "angliyskaya-ovcharka",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -162783,7 +162798,7 @@
    "wikidata": "Q37986",
    "vbo": "VBO:0200503",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "entlebuher-zennenhund",
    "aliases_ru": [
     "энтельбухер",
     "энтлебухер",
@@ -162835,7 +162850,7 @@
    "wikidata": "Q38729",
    "vbo": "VBO:0200508",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "estonskaya-gonchaya",
    "aliases_ru": [
     "эстонка",
     "эстонские гончие",
@@ -163150,7 +163165,7 @@
    "wikidata": "Q29177",
    "vbo": "VBO:0200519",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "fild-spaniel",
    "aliases_ru": [],
    "aliases_en": [
     "Spaniel (Field)"
@@ -163333,7 +163348,10 @@
     "section": 2,
     "status": "definitive"
    },
-   "rkf": null,
+   "rkf": {
+    "listed": true,
+    "national": false
+   },
    "cat_registries": null,
    "status": "recognized",
    "clubs": {
@@ -163348,7 +163366,7 @@
    "wikidata": "Q29195",
    "vbo": "VBO:0200526",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "finskiy-shpic",
    "aliases_ru": [
     "Карело-финская лайка"
    ],
@@ -163366,6 +163384,7 @@
     "name_en": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
     "name_orig": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html",
     "name_ru": "https://ru.wikipedia.org/wiki/Финский_шпиц",
+    "rkf": "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram",
     "vbo": "http://purl.obolibrary.org/obo/VBO_0200526",
     "wikidata": "https://www.wikidata.org/wiki/Q29195"
    },
@@ -164384,7 +164403,7 @@
    "wikidata": "Q37899",
    "vbo": "VBO:0200568",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "nemeckiy-ohotnichiy-terer",
    "aliases_ru": [
     "Немецкий ягдтерьер",
     "Ягдтерьер",
@@ -164450,7 +164469,7 @@
    "wikidata": "Q37793",
    "vbo": "VBO:0201454",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "nemetskiy-pincher",
    "aliases_ru": [
     "нем пинчер",
     "немецкие пинчеры",
@@ -164770,7 +164789,7 @@
    "wikidata": "Q38655",
    "vbo": "VBO:0200585",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "nemetskiy-shpic",
    "aliases_ru": [
     "Миниатюрный шпиц",
     "германский шпиц",
@@ -165863,7 +165882,7 @@
    "wikidata": "Q38121",
    "vbo": "VBO:0200631",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "bolshoy-shveycarskiy-zennenhund",
    "aliases_ru": [
     "бшз",
     "гросс зенненхунд",
@@ -166098,7 +166117,7 @@
    "wikidata": "Q38055",
    "vbo": "VBO:0200640",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "belgiyskiy-griffon",
    "aliases_ru": [
     "бельгий грифон",
     "бельгий гриффон",
@@ -166154,7 +166173,7 @@
    "wikidata": "Q26272045",
    "vbo": "VBO:0200642",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "bryusselskiy-griffon",
    "aliases_ru": [
     "брюссель грифон",
     "брюссельский грифон",
@@ -167735,7 +167754,7 @@
    "wikidata": "Q38449",
    "vbo": "VBO:0200662",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "havanez",
    "aliases_ru": [
     "Гаванская болонка",
     "Гаванский бишон",
@@ -168022,7 +168041,7 @@
    "wikidata": "Q3343819",
    "vbo": "VBO:0200264",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "hotosho",
    "aliases_ru": [
     "Банхар",
     "Бурят-монгольский волкодав",
@@ -168160,7 +168179,7 @@
    "wikidata": "Q38368",
    "vbo": "VBO:0200674",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "hovavart",
    "aliases_ru": [
     "хаварт",
     "ховаварта",
@@ -168629,7 +168648,7 @@
    "wikidata": "Q37755",
    "vbo": "VBO:0200689",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "podenko-ibicenko",
    "aliases_ru": [
     "ибиценко",
     "ибицкая борзая",
@@ -169242,7 +169261,7 @@
    "wikidata": "Q38644",
    "vbo": "VBO:0200704",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "irlandskiy-terer",
    "aliases_ru": [
     "ирландские терьеры",
     "ирландского терьера"
@@ -169296,7 +169315,7 @@
    "wikidata": "Q38162",
    "vbo": "VBO:0200705",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "irlandskiy-vodyanoy-spaniel",
    "aliases_ru": [
     "Ирландский водный спаниель",
     "ирландские водяные спаниели"
@@ -170388,7 +170407,7 @@
    "wikidata": "Q38223",
    "vbo": "VBO:0200747",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "kai",
    "aliases_ru": [],
    "aliases_en": [
     "Kai Ken",
@@ -170776,7 +170795,7 @@
    "wikidata": "Q37950",
    "vbo": "VBO:0200754",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "karelskaya-medvezhya-sobaka",
    "aliases_ru": [
     "карело медвежья лайка",
     "карельская медвежья",
@@ -170807,7 +170826,10 @@
    "members": [],
    "parents": [],
    "fci": null,
-   "rkf": null,
+   "rkf": {
+    "listed": true,
+    "national": true
+   },
    "cat_registries": null,
    "status": "recognized",
    "clubs": {},
@@ -170824,6 +170846,7 @@
     "country": "https://fi.wikipedia.org/wiki/Karelskaja_laika",
     "name_en": "https://fi.wikipedia.org/wiki/Karelskaja_laika",
     "name_ru": "https://ru.wikipedia.org/wiki/Карельская_лайка",
+    "rkf": "https://help.rkf.online/ru/knowledge_base/art/611/cat/487/prilozenie--1-nomenklatura-porod-priznannih-fci-i-rkf-s-klassifikaciej-po-razmeram",
     "status": "https://fi.wikipedia.org/wiki/Karelskaja_laika",
     "wikidata": "https://www.wikidata.org/wiki/Q4214929"
    },
@@ -171007,7 +171030,7 @@
    "wikidata": "Q38092",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "tazy",
    "aliases_ru": [
     "Казахская борзая",
     "Среднеазиатская борзая"
@@ -171090,7 +171113,7 @@
    "wikidata": "Q38025",
    "vbo": "VBO:0200764",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "kerri-blyu-terer",
    "aliases_ru": [
     "кериблютерьер",
     "керри терьер",
@@ -171309,7 +171332,7 @@
    "wikidata": "Q38342",
    "vbo": "VBO:0200774",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "kisyu",
    "aliases_ru": [],
    "aliases_en": [
     "Kishu Hound",
@@ -172526,7 +172549,7 @@
    "wikidata": "Q38110",
    "vbo": "VBO:0200807",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "leyklend-terer",
    "aliases_ru": [
     "лейкленд",
     "лейкленд терьера",
@@ -172580,7 +172603,7 @@
    "wikidata": "Q37972",
    "vbo": "VBO:0200808",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "lankashirskiy-hiler",
    "aliases_ru": [
     "ланкаширский хиллер"
    ],
@@ -172630,7 +172653,7 @@
    "wikidata": "Q38950",
    "vbo": "VBO:0200810",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "landsir",
    "aliases_ru": [
     "лансир"
    ],
@@ -173069,7 +173092,7 @@
    "wikidata": "Q38027",
    "vbo": "VBO:0200836",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "malaya-lvinaya-sobaka",
    "aliases_ru": [
     "Львиная собачка",
     "Лёвхен"
@@ -174089,7 +174112,7 @@
    "wikidata": "Q38418",
    "vbo": "VBO:0200867",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "mastif",
    "aliases_ru": [
     "Английский мастиф",
     "англ мастиф",
@@ -174536,7 +174559,7 @@
    "wikidata": "Q6865130",
    "vbo": "VBO:0200880",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "miniatyurnaya-amerikanskaya-ovcharka",
    "aliases_ru": [
     "Мини аусси",
     "Миниатюрная австралийская овчарка"
@@ -174967,7 +174990,7 @@
    "wikidata": "Q38518",
    "vbo": "VBO:0200912",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "moskovskaya-storozhevaya",
    "aliases_ru": [
     "московские сторожевые",
     "московский сторожевой",
@@ -175160,7 +175183,7 @@
    "wikidata": "Q38690",
    "vbo": "VBO:0200921",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "mudi",
    "aliases_ru": [
     "венгерская муди",
     "венгерская овчарка муди",
@@ -175280,7 +175303,7 @@
    "wikidata": "Q38529",
    "vbo": "VBO:0200930",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "neapolitanskiy-mastif",
    "aliases_ru": [
     "мастино",
     "мастино наполетано",
@@ -175697,7 +175720,7 @@
    "wikidata": "Q38940",
    "vbo": "VBO:0200945",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "norfolk-terer",
    "aliases_ru": [
     "норфолк",
     "норфолкский терьер"
@@ -176266,7 +176289,7 @@
    "wikidata": "Q38824",
    "vbo": "VBO:0200964",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "novoshotlandskiy-retriver",
    "aliases_ru": [
     "Толлер",
     "новошотландский толлер",
@@ -176805,7 +176828,7 @@
    "wikidata": "Q38880",
    "vbo": "VBO:0200987",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "parson-rassel-terer",
    "aliases_ru": [
     "паркер рассел терьер",
     "парсел рассел",
@@ -177362,7 +177385,7 @@
    "wikidata": "Q38874",
    "vbo": "VBO:0201004",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "peruanskaya-golaya-sobaka",
    "aliases_ru": [
     "виринго",
     "орхидея инков",
@@ -177564,7 +177587,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "peterburgskaya-orhideya",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -177660,7 +177683,7 @@
    "wikidata": "Q13631411",
    "vbo": "VBO:0201011",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pti-brabanson",
    "aliases_ru": [
     "Брабансон",
     "Брабантский гриффон",
@@ -177725,7 +177748,7 @@
    "wikidata": "Q38808",
    "vbo": "VBO:0201016",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "faraonova-sobaka",
    "aliases_ru": [
     "Кельб таль-фенек",
     "фараонова гончая",
@@ -179250,7 +179273,7 @@
    "wikidata": "Q38559",
    "vbo": "VBO:0201077",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "portugalskaya-vodyanaya-sobaka",
    "aliases_ru": [
     "кан диагуа",
     "португальская водная",
@@ -179485,7 +179508,7 @@
    "wikidata": "Q38906",
    "vbo": "VBO:0201084",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "prazhskiy-krysarik",
    "aliases_ru": [
     "Либеньская серночка",
     "крысарик",
@@ -179798,7 +179821,7 @@
    "wikidata": "Q38864",
    "vbo": "VBO:0201102",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "puli",
    "aliases_ru": [
     "венгерский пули",
     "пулли"
@@ -179883,7 +179906,7 @@
    "wikidata": "Q38919",
    "vbo": "VBO:0201105",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pumi",
    "aliases_ru": [
     "венгерский пуми"
    ],
@@ -180024,7 +180047,7 @@
    "wikidata": "Q37803",
    "vbo": "VBO:0200629",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "pireneyskaya-gornaya-sobaka",
    "aliases_ru": [
     "Пиренейский волкодав",
     "великий пиреней",
@@ -180628,7 +180651,7 @@
    "wikidata": "Q38910",
    "vbo": "VBO:0201137",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "lagotto-romanolo",
    "aliases_ru": [
     "Итальянская водяная собака",
     "Лаготто",
@@ -180990,7 +181013,7 @@
    "wikidata": "Q39332",
    "vbo": "VBO:0201155",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russko-evropeyskaya-layka",
    "aliases_ru": [
     "лайка рел",
     "рел",
@@ -181043,7 +181066,7 @@
    "wikidata": "Q10657975",
    "vbo": "VBO:0201149",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russkaya-gonchaya",
    "aliases_ru": [
     "русска гончая",
     "русские гончие",
@@ -181092,7 +181115,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russkaya-salonnaya-sobaka",
    "aliases_ru": [
     "русалка",
     "салонная русалка"
@@ -181166,7 +181189,7 @@
    "wikidata": "Q39103",
    "vbo": "VBO:0201150",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russkiy-ohotnichiy-spaniel",
    "aliases_ru": [
     "Русский спаниель",
     "рос спаниель",
@@ -181390,7 +181413,7 @@
    "wikidata": "Q38263",
    "vbo": "VBO:0201154",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "russkaya-cvetnaya-bolonka",
    "aliases_ru": [
     "Цветная болонка",
     "цветной болонки"
@@ -181936,7 +181959,7 @@
    "wikidata": "Q39108",
    "vbo": "VBO:0201171",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "salyuki",
    "aliases_ru": [
     "Персидская борзая",
     "салуки",
@@ -183366,7 +183389,7 @@
    "wikidata": "Q39315",
    "vbo": "VBO:0201220",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "siba-inu",
    "aliases_ru": [
     "Шиба-ину",
     "сиба ину",
@@ -183556,7 +183579,7 @@
    "wikidata": "Q39147",
    "vbo": "VBO:0201225",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "sikoku",
    "aliases_ru": [
     "коти ину",
     "коти кен",
@@ -183838,7 +183861,7 @@
    "wikidata": "Q39052",
    "vbo": "VBO:0201240",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "skay-terer",
    "aliases_ru": [
     "скай терьера",
     "скайтерьер"
@@ -184418,7 +184441,7 @@
    "wikidata": "Q38546",
    "vbo": "VBO:0201264",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "yuzhnorusskaya-ovcharka",
    "aliases_ru": [
     "ЮРО",
     "южак",
@@ -184606,7 +184629,7 @@
    "wikidata": "Q37939",
    "vbo": "VBO:0201278",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "ispanskiy-mastif",
    "aliases_ru": [
     "испанский мастив",
     "испанский мастифф",
@@ -184659,7 +184682,7 @@
    "wikidata": "Q39200",
    "vbo": "VBO:0201280",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "ispanskaya-vodyanaya-sobaka",
    "aliases_ru": [],
    "aliases_en": [
     "Turkish Dog"
@@ -185280,7 +185303,7 @@
    "wikidata": "Q39075",
    "vbo": "VBO:0201316",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "shvedskiy-valhund",
    "aliases_ru": [
     "Вестготский шпиц"
    ],
@@ -185631,7 +185654,7 @@
    "wikidata": "Q39239",
    "vbo": "VBO:0201331",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "taygan",
    "aliases_ru": [
     "Киргизская борзая"
    ],
@@ -186264,7 +186287,7 @@
    "wikidata": "Q39172",
    "vbo": "VBO:0201348",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "tayskiy-ridzhbek",
    "aliases_ru": [
     "таиландский риджбек",
     "тайские риджбеки",
@@ -186475,7 +186498,7 @@
    "wikidata": "Q39181",
    "vbo": "VBO:0201352",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "tibetskiy-spaniel",
    "aliases_ru": [
     "тибби",
     "тибетского спаниеля"
@@ -186529,7 +186552,7 @@
    "wikidata": "Q38796",
    "vbo": "VBO:0201353",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "tibetskiy-terer",
    "aliases_ru": [
     "тибетские терьеры",
     "тибетского терьера",
@@ -186668,7 +186691,7 @@
    "wikidata": "Q37510",
    "vbo": "VBO:0201361",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "toy-foksterer",
    "aliases_ru": [
     "амертой"
    ],
@@ -188117,7 +188140,7 @@
    "wikidata": "Q39435",
    "vbo": "VBO:0201416",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "zapadnosibirskaya-layka",
    "aliases_ru": [
     "ЗСЛ",
     "Западно-сибирская лайка",
@@ -188422,7 +188445,7 @@
    "wikidata": "Q37934",
    "vbo": "VBO:0201423",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "belaya-shveycarskaya-ovcharka",
    "aliases_ru": [
     "Американо-канадская белая овчарка",
     "БШО",
@@ -188701,7 +188724,7 @@
    "wikidata": "Q38856",
    "vbo": "VBO:0201436",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "ksoloitckuintli",
    "aliases_ru": [
     "ксоло",
     "ксолоитскуинтли",
@@ -188929,7 +188952,7 @@
    "wikidata": "Q38020",
    "vbo": "VBO:0201442",
    "latin": null,
-   "health_ref": null,
+   "health_ref": "yakutskaya-layka",
    "aliases_ru": [
     "якутские лайки",
     "якутской лайки",
@@ -401606,7 +401629,7 @@
    "wikidata": "Q656138",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "krolik-babochka",
    "aliases_ru": [
     "Английский пёстрый"
    ],
@@ -405328,7 +405351,7 @@
    "wikidata": "Q1971061",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "krolik-reks",
    "aliases_ru": [
     "Рекс далматинский"
    ],
@@ -405759,7 +405782,7 @@
    "wikidata": "Q655886",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "satinovyy-krolik",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -446249,7 +446272,7 @@
    "wikidata": "Q256860",
    "vbo": null,
    "latin": "Eublepharis macularius",
-   "health_ref": null,
+   "health_ref": "leopardovyy-gekkon",
    "aliases_ru": [
     "Пятнистый эублефар"
    ],
@@ -501223,7 +501246,7 @@
    "wikidata": "Q838784",
    "vbo": null,
    "latin": "Phodopus campbelli",
-   "health_ref": null,
+   "health_ref": "homyak-kempbella",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -502340,7 +502363,7 @@
    "wikidata": "Q2539773",
    "vbo": null,
    "latin": "Cricetulus griseus",
-   "health_ref": null,
+   "health_ref": "homyak-kitayskiy",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -505120,7 +505143,7 @@
    "wikidata": "Q11849663",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-abissinskaya",
    "aliases_ru": [
     "Розеточная"
    ],
@@ -505222,7 +505245,7 @@
    "wikidata": "Q117313955",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-self",
    "aliases_ru": [],
    "aliases_en": [
     "Glatthaarmeerschweinchen"
@@ -505962,7 +505985,7 @@
    "wikidata": "Q97195827",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-peruanskaya",
    "aliases_ru": [],
    "aliases_en": [
     "Peruaner",
@@ -506100,7 +506123,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-satinovaya",
    "aliases_ru": [],
    "aliases_en": [
     "American Satin"
@@ -506165,7 +506188,7 @@
    "wikidata": "Q11893275",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-shelti",
    "aliases_ru": [],
    "aliases_en": [
     "Sheltie"
@@ -506231,7 +506254,7 @@
    "wikidata": "Q2030855",
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-skinni",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -506329,7 +506352,7 @@
    "wikidata": null,
    "vbo": null,
    "latin": null,
-   "health_ref": null,
+   "health_ref": "morskaya-svinka-teddi",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -509270,7 +509293,7 @@
    "wikidata": "Q649817",
    "vbo": null,
    "latin": "Meriones unguiculatus",
-   "health_ref": null,
+   "health_ref": "peschanka-mongolskaya",
    "aliases_ru": [],
    "aliases_en": [],
    "sources": {
@@ -516163,7 +516186,7 @@
    "wikidata": "Q729420",
    "vbo": null,
    "latin": "Phodopus roborovskii",
-   "health_ref": null,
+   "health_ref": "homyak-roborovskogo",
    "aliases_ru": [],
    "aliases_en": [
     "Roborovski hamster",

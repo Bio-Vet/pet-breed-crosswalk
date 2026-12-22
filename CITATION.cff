@@ -1,4 +1,4 @@
-cff-version: 2.0.0
+cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: "pet-breed-crosswalk: one id per animal breed, morph and species — pets, farm animals, birds, reptiles and fish — across FCI, RKF, national kennel, cat and livestock clubs, state breed registers, Wikidata and VBO, with Russian and English spellings"
 type: dataset
@@ -8,5 +8,5 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/Bio-Vet/pet-breed-crosswalk"
 url: "https://bio.vet"
-version: 2.0.0
-date-released: 2026-12-13
+version: 2.1.0
+date-released: 2026-12-23

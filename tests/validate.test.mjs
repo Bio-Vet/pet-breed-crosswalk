@@ -45,6 +45,10 @@ test("fci: плохие поля и дубль номера", () => {
 	has(validate(doc(breed({ fci: { number: 0, group: 5, section: 4, status: "definitive" } }))), "bad fci");
 	has(validate(doc(breed(), breed({ id: "dog-other", name_ru: "Другая", name_en: "Other" }))), "duplicate fci number");
 });
+test("rkf.national — только у породы без номера FCI, и у такой — обязательно", () => {
+	has(validate(doc(breed({ rkf: { listed: true, national: true } }))), "rkf.national");
+	has(validate(doc(breed({ fci: null }))), "rkf.national");
+});
 test("одно написание у двух записей одного вида", () => {
 	const a = breed({ aliases_ru: ["шпиц"] });
 	const b = breed({ id: "dog-japanese-spitz", name_ru: "Японский шпиц", name_en: "Japanese Spitz", fci: { number: 262, group: 5, section: 5, status: "definitive" }, aliases_ru: ["Шпиц"] });

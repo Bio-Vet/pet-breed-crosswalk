@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, pathlib, subprocess, sys, unittest
+import json, pathlib, re, subprocess, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build as B
@@ -145,6 +145,16 @@ class Built(unittest.TestCase):
         self.assertGreaterEqual(len(nat), 25)
         self.assertTrue(all(b["fci"] is None and b["name_ru"] for b in nat))
 
+    def test_rkf_nomenclature_without_standard_page(self):
+        # в номенклатуре РКФ порода есть, а страницы стандарта на её сайте нет — признание по решению
+        f, k = self.by["dog-finnish-spitz"], self.by["dog-karelian-laika"]
+        self.assertEqual((f["fci"]["number"], f["rkf"]), (49, {"listed": True, "national": False}))
+        self.assertEqual((k["fci"], k["rkf"]), (None, {"listed": True, "national": True}))
+        self.assertEqual({f["sources"]["rkf"], k["sources"]["rkf"]}, {B.RKF_LIST})
+        # все породы FCI есть и у РКФ; national — «признана РКФ, но не FCI», а не «российская»: чунцин — из Китая
+        self.assertEqual([i for i, b in self.by.items() if b["fci"] and b["kind"] == "breed" and not b["rkf"]], [])
+        self.assertEqual((self.by["dog-chongqing-dog"]["rkf"]["national"], self.by["dog-chongqing-dog"]["country"]), (True, "CN"))
+
     def test_cats(self):
         m = self.by["cat-maine-coon"]
         self.assertTrue(m["wikidata"] and m["wikidata"].startswith("Q"))
@@ -163,14 +173,22 @@ class Built(unittest.TestCase):
             self.assertIs(reg(i)["cfa"], True, i)
             self.assertIn("https://cfa.org/breed/", self.by[i]["sources"]["cat_registries"], i)
         self.assertIs(reg("cat-kurilian-bobtail")["cfa"], False)
-        # TICA: с версии 1.1 — по её собственному списку пород (Standing Rules, июнь 2025, копия в веб-архиве);
-        # «нет» ставится только по этому списку, молчание таблицы WCF по-прежнему «неизвестно»
-        self.assertIs(reg("cat-toy-bob")["tica"], True)
-        self.assertIs(reg("cat-asian")["tica"], False)
-        self.assertIn("tica.org", self.by["cat-asian"]["sources"]["cat_registries"])
+        # TICA: по списку пород её правил (Standing Rules, 13.06.2024, п. 701.4, копия в веб-архиве). «Да» — порода в списке в любом
+        # статусе: чемпионская, новая (ANB, PNB) или принятая только к регистрации (RE); «нет» — в списке её нет;
+        # молчание таблицы WCF по-прежнему «неизвестно»
+        for i in """cat-toy-bob cat-toy-bob-longhair cat-highlander cat-highlander-shorthair cat-serengeti cat-aphrodites-giant-longhair
+                    cat-aphrodites-giant-shorthair cat-asian cat-asian-longhair cat-bristol cat-california-spangled cat-ceylon cat-chantilly
+                    cat-chinese-harlequin cat-copper cat-burmese-european cat-european-shorthair cat-german-rex cat-mandalay cat-minskin
+                    cat-ojos-azules cat-ojos-azules-longhair cat-ragamuffin cat-ruffle cat-safari cat-sokoke cat-vienna-woods
+                    cat-york-chocolate""".split():
+            self.assertIs(reg(i)["tica"], True, i)
+            self.assertIn(B.TICA, self.by[i]["sources"]["cat_registries"], i)
+        for i in ("cat-elf", "cat-bambino", "cat-dwelf", "cat-american-ringtail", "cat-foldex", "cat-foldex-longhair", "cat-skookum",
+                  "cat-skookum-shorthair", "cat-ukrainian-levkoy"):
+            self.assertIs(reg(i)["tica"], False, i)
         for b in self.doc["breeds"]:
             if (b["cat_registries"] or {}).get("tica") is False:
-                self.assertIn("tica.org", b["sources"]["cat_registries"], b["id"])
+                self.assertIn(B.TICA, b["sources"]["cat_registries"], b["id"])
         # таблица WCF и список стандартов WCF противоречат друг другу
         self.assertIsNone(reg("cat-egyptian-mau")["wcf"])
         self.assertIs(reg("cat-sokoke")["wcf"], False)
@@ -200,6 +218,17 @@ class Built(unittest.TestCase):
         self.assertEqual(h("rabbit-rabbit"), "dekorativnyy-krolik")
         self.assertIsNone(h("reptile-turtle"))  # обобщённая «Черепаха» — ни к одной статье
         self.assertEqual((h("reptile-pond-slider"), h("reptile-central-asian-tortoise")), ("krasnouhaya-cherepaha", "suhoputnaya-cherepaha"))
+        self.assertEqual((h("dog-designer-maltipoo"), h("dog-continental-toy-spaniel-phalene"), h("rabbit-satin")), ("maltipu", "papilon", "satinovyy-krolik"))
+        self.assertEqual((h("small_pet-guinea-pig"), h("small_pet-guinea-pig-abyssinian")), (None, "morskaya-svinka-abissinskaya"))
+
+    @unittest.skipUnless(B.HEALTH.exists(), "рядом нет breed-health-reference")
+    def test_every_health_record_is_linked_or_explained(self):
+        # запись справочника здоровья либо привязана, либо в решениях сказано, почему нет (ids: [])
+        dec = json.loads((ROOT / "curated" / "match_decisions.json").read_text(encoding="utf-8"))
+        no = {d["health"] for d in dec if d["type"] == "health" and not d["ids"]}
+        ids = {b["id"] for b in json.loads(B.HEALTH.read_text(encoding="utf-8"))["breeds"]}
+        used = {b["health_ref"] for b in self.doc["breeds"] if b["health_ref"]}
+        self.assertEqual((ids - used, used - ids), (no, set()))
 
     def test_groups_and_species_after_review(self):
         self.assertEqual(len(self.by["dog-group-swiss-mountain-dog"]["members"]), 4)
@@ -331,6 +360,34 @@ class Built(unittest.TestCase):
         r = subprocess.run(["node", str(ROOT / "scripts" / "validate.mjs"), str(tmp)], capture_output=True, text=True)
         tmp.unlink()
         self.assertEqual(r.returncode, 0, r.stderr[-1500:])
+
+
+class Released(unittest.TestCase):
+    """Готовые файлы: числа и версии сходятся между собой. Папка build/ не нужна — идёт и в CI."""
+    @classmethod
+    def setUpClass(cls):
+        cls.doc = json.loads((ROOT / "data" / "breeds.json").read_text(encoding="utf-8"))
+        cls.readme = (ROOT / "README.md").read_text(encoding="utf-8")
+
+    def test_versions_agree(self):
+        v = self.doc["meta"]["version"]
+        cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        self.assertEqual({B.VERSION, json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["version"],
+                          re.search(r"^version: (\S+)$", cff, re.M).group(1)}, {v})
+        self.assertTrue(cff.startswith("cff-version: 1.2.0\n"))  # версия формата CFF, а не набора
+        self.assertIn("## Что изменилось в %s\n" % v, self.readme)
+
+    def test_readme_numbers(self):
+        b = self.doc["breeds"]
+        live = [x for x in b if not x["deprecated"]]  # заменённые записи в счёт не идут
+        num = lambda n: "{:,}".format(n).replace(",", " ")  # noqa: E731
+        health = next(s for s in self.doc["meta"]["sources"] if s["name"] == "breed-health-reference")["version"]
+        for text in ("%s записей" % num(len(b)), "остальные %s" % num(len(live)), "%d пород, признанных только РКФ" % sum(1 for x in b if x["rkf"] and x["rkf"]["national"]),
+                     "их %s;" % num(sum("translated by BioVet" in x["sources"].get("name_ru", "") for x in live)),
+                     "у %d записей русского названия нет" % sum(not x["name_ru"] for x in live),
+                     "%d записей набора; сверено с её выпуском %s" % (sum(bool(x["health_ref"]) for x in b), health)):
+            self.assertIn(text.lower(), self.readme.lower())
+        self.assertIn("{:,} records in version {}".format(len(b), self.doc["meta"]["version"].rsplit(".", 1)[0]), self.readme)
 
 
 if __name__ == "__main__":

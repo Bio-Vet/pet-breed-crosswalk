@@ -1,6 +1,6 @@
 {
   "name": "pet-breed-crosswalk",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Breed and species crosswalk for veterinary data: one stable id per breed, morph or species of pets, farm animals, birds, reptiles and fish, with FCI number, RKF and cat-registry recognition, national clubs, Wikidata QID, Russian and English names and common spellings; plus a normalizer",
   "type": "module",
   "main": "normalize.mjs",

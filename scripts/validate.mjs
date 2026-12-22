@@ -58,6 +58,8 @@ export function validate(d) {
 				fciSeen.set(f.number, b.id);
 			}
 		}
+		// national — «признана РКФ, но не FCI»: с номером FCI несовместимо, без него обязательно
+		if (b.rkf != null && b.rkf.national !== (b.fci == null)) err(`${at}: rkf.national must be true exactly when there is no FCI number`);
 		if (b.cat_registries != null)
 			for (const r of REGISTRIES) if (![true, false, null].includes(b.cat_registries[r])) err(`${at}: bad cat_registries.${r}`);
 		if (b.country != null && !/^[A-Z]{2}$/.test(b.country)) err(`${at}: country must be ISO 3166-1 alpha-2`);
